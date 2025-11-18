@@ -1,0 +1,201 @@
+# Documentation: BetaMessageBatchIndividualResponse.cs
+
+## File Metadata
+
+| Property | Value |
+|----------|-------|
+| **Source Path** | `./src/Anthropic/Models/Beta/Messages/Batches/BetaMessageBatchIndividualResponse.cs` |
+| **File Name** | `BetaMessageBatchIndividualResponse.cs` |
+| **Extension** | `.cs` |
+| **Size** | 3908 bytes |
+| **Lines** | 115 |
+| **Characters** | 3794 |
+| **Truncated** | No |
+
+---
+
+## Original Source Code
+
+```csharp
+using System;
+using System.Collections.Frozen;
+using System.Collections.Generic;
+using System.Diagnostics.CodeAnalysis;
+using System.Text.Json;
+using System.Text.Json.Serialization;
+using Anthropic.Core;
+using Anthropic.Exceptions;
+
+namespace Anthropic.Models.Beta.Messages.Batches;
+
+/// <summary>
+/// This is a single line in the response `.jsonl` file and does not represent the
+/// response as a whole.
+/// </summary>
+[JsonConverter(typeof(ModelConverter<BetaMessageBatchIndividualResponse>))]
+public sealed record class BetaMessageBatchIndividualResponse
+    : ModelBase,
+        IFromRaw<BetaMessageBatchIndividualResponse>
+{
+    /// <summary>
+    /// Developer-provided ID created for each request in a Message Batch. Useful
+    /// for matching results to requests, as results may be given out of request order.
+    ///
+    /// <para>Must be unique for each request within the Message Batch.</para>
+    /// </summary>
+    public required string CustomID
+    {
+        get
+        {
+            if (!this._properties.TryGetValue("custom_id", out JsonElement element))
+                throw new AnthropicInvalidDataException(
+                    "'custom_id' cannot be null",
+                    new ArgumentOutOfRangeException("custom_id", "Missing required argument")
+                );
+
+            return JsonSerializer.Deserialize<string>(element, ModelBase.SerializerOptions)
+                ?? throw new AnthropicInvalidDataException(
+                    "'custom_id' cannot be null",
+                    new ArgumentNullException("custom_id")
+                );
+        }
+        init
+        {
+            this._properties["custom_id"] = JsonSerializer.SerializeToElement(
+                value,
+                ModelBase.SerializerOptions
+            );
+        }
+    }
+
+    /// <summary>
+    /// Processing result for this request.
+    ///
+    /// <para>Contains a Message output if processing was successful, an error response
+    /// if processing failed, or the reason why processing was not attempted, such
+    /// as cancellation or expiration.</para>
+    /// </summary>
+    public required BetaMessageBatchResult Result
+    {
+        get
+        {
+            if (!this._properties.TryGetValue("result", out JsonElement element))
+                throw new AnthropicInvalidDataException(
+                    "'result' cannot be null",
+                    new ArgumentOutOfRangeException("result", "Missing required argument")
+                );
+
+            return JsonSerializer.Deserialize<BetaMessageBatchResult>(
+                    element,
+                    ModelBase.SerializerOptions
+                )
+                ?? throw new AnthropicInvalidDataException(
+                    "'result' cannot be null",
+                    new ArgumentNullException("result")
+                );
+        }
+        init
+        {
+            this._properties["result"] = JsonSerializer.SerializeToElement(
+                value,
+                ModelBase.SerializerOptions
+            );
+        }
+    }
+
+    public override void Validate()
+    {
+        _ = this.CustomID;
+        this.Result.Validate();
+    }
+
+    public BetaMessageBatchIndividualResponse() { }
+
+    public BetaMessageBatchIndividualResponse(IReadOnlyDictionary<string, JsonElement> properties)
+    {
+        this._properties = [.. properties];
+    }
+
+#pragma warning disable CS8618
+    [SetsRequiredMembers]
+    BetaMessageBatchIndividualResponse(FrozenDictionary<string, JsonElement> properties)
+    {
+        this._properties = [.. properties];
+    }
+#pragma warning restore CS8618
+
+    public static BetaMessageBatchIndividualResponse FromRawUnchecked(
+        IReadOnlyDictionary<string, JsonElement> properties
+    )
+    {
+        return new(FrozenDictionary.ToFrozenDictionary(properties));
+    }
+}
+
+```
+
+---
+
+## High-Level Overview
+
+This C# file defines classes that are part of the Anthropic SDK.
+
+Defines exception or error handling logic.
+
+---
+
+## Detailed Analysis
+
+### C# File Structure
+
+**Namespace(s):** Anthropic.Models.Beta.Messages.Batches
+
+**Classes:** BetaMessageBatchIndividualResponse
+
+**Public Methods (2):** Validate, FromRawUnchecked
+
+
+---
+
+## Related Files
+
+Related files will be linked here based on dependencies and imports.
+
+**Dependencies (using statements):**
+
+- `System`
+- `System.Collections.Frozen`
+- `System.Collections.Generic`
+- `System.Diagnostics.CodeAnalysis`
+- `System.Text.Json`
+- `System.Text.Json.Serialization`
+- `Anthropic.Core`
+- `Anthropic.Exceptions`
+
+
+---
+
+## Usage and Examples
+
+**Public API Methods:**
+
+- `FromRawUnchecked()`
+
+
+---
+
+## Security and Performance Notes
+
+No immediate security concerns identified.
+
+
+---
+
+## Testing
+
+Corresponding test file may be located at: `./src/Anthropic.Tests/Models/Beta/Messages/Batches/BetaMessageBatchIndividualResponseTest.cs`
+
+
+---
+
+*Documentation generated by World's Best Repo Book Generator v1.0.0*

@@ -1,0 +1,227 @@
+# Documentation: ModelListPageResponse.cs
+
+## File Metadata
+
+| Property | Value |
+|----------|-------|
+| **Source Path** | `./src/Anthropic/Models/Models/ModelListPageResponse.cs` |
+| **File Name** | `ModelListPageResponse.cs` |
+| **Extension** | `.cs` |
+| **Size** | 4227 bytes |
+| **Lines** | 139 |
+| **Characters** | 4089 |
+| **Truncated** | No |
+
+---
+
+## Original Source Code
+
+```csharp
+using System;
+using System.Collections.Frozen;
+using System.Collections.Generic;
+using System.Diagnostics.CodeAnalysis;
+using System.Text.Json;
+using System.Text.Json.Serialization;
+using Anthropic.Core;
+using Anthropic.Exceptions;
+
+namespace Anthropic.Models.Models;
+
+[JsonConverter(typeof(ModelConverter<ModelListPageResponse>))]
+public sealed record class ModelListPageResponse : ModelBase, IFromRaw<ModelListPageResponse>
+{
+    public required List<ModelInfo> Data
+    {
+        get
+        {
+            if (!this._properties.TryGetValue("data", out JsonElement element))
+                throw new AnthropicInvalidDataException(
+                    "'data' cannot be null",
+                    new ArgumentOutOfRangeException("data", "Missing required argument")
+                );
+
+            return JsonSerializer.Deserialize<List<ModelInfo>>(element, ModelBase.SerializerOptions)
+                ?? throw new AnthropicInvalidDataException(
+                    "'data' cannot be null",
+                    new ArgumentNullException("data")
+                );
+        }
+        init
+        {
+            this._properties["data"] = JsonSerializer.SerializeToElement(
+                value,
+                ModelBase.SerializerOptions
+            );
+        }
+    }
+
+    /// <summary>
+    /// First ID in the `data` list. Can be used as the `before_id` for the previous page.
+    /// </summary>
+    public required string? FirstID
+    {
+        get
+        {
+            if (!this._properties.TryGetValue("first_id", out JsonElement element))
+                return null;
+
+            return JsonSerializer.Deserialize<string?>(element, ModelBase.SerializerOptions);
+        }
+        init
+        {
+            this._properties["first_id"] = JsonSerializer.SerializeToElement(
+                value,
+                ModelBase.SerializerOptions
+            );
+        }
+    }
+
+    /// <summary>
+    /// Indicates if there are more results in the requested page direction.
+    /// </summary>
+    public required bool HasMore
+    {
+        get
+        {
+            if (!this._properties.TryGetValue("has_more", out JsonElement element))
+                throw new AnthropicInvalidDataException(
+                    "'has_more' cannot be null",
+                    new ArgumentOutOfRangeException("has_more", "Missing required argument")
+                );
+
+            return JsonSerializer.Deserialize<bool>(element, ModelBase.SerializerOptions);
+        }
+        init
+        {
+            this._properties["has_more"] = JsonSerializer.SerializeToElement(
+                value,
+                ModelBase.SerializerOptions
+            );
+        }
+    }
+
+    /// <summary>
+    /// Last ID in the `data` list. Can be used as the `after_id` for the next page.
+    /// </summary>
+    public required string? LastID
+    {
+        get
+        {
+            if (!this._properties.TryGetValue("last_id", out JsonElement element))
+                return null;
+
+            return JsonSerializer.Deserialize<string?>(element, ModelBase.SerializerOptions);
+        }
+        init
+        {
+            this._properties["last_id"] = JsonSerializer.SerializeToElement(
+                value,
+                ModelBase.SerializerOptions
+            );
+        }
+    }
+
+    public override void Validate()
+    {
+        foreach (var item in this.Data)
+        {
+            item.Validate();
+        }
+        _ = this.FirstID;
+        _ = this.HasMore;
+        _ = this.LastID;
+    }
+
+    public ModelListPageResponse() { }
+
+    public ModelListPageResponse(IReadOnlyDictionary<string, JsonElement> properties)
+    {
+        this._properties = [.. properties];
+    }
+
+#pragma warning disable CS8618
+    [SetsRequiredMembers]
+    ModelListPageResponse(FrozenDictionary<string, JsonElement> properties)
+    {
+        this._properties = [.. properties];
+    }
+#pragma warning restore CS8618
+
+    public static ModelListPageResponse FromRawUnchecked(
+        IReadOnlyDictionary<string, JsonElement> properties
+    )
+    {
+        return new(FrozenDictionary.ToFrozenDictionary(properties));
+    }
+}
+
+```
+
+---
+
+## High-Level Overview
+
+This C# file defines classes that are part of the Anthropic SDK.
+
+Defines exception or error handling logic.
+
+Defines data models and DTOs.
+
+---
+
+## Detailed Analysis
+
+### C# File Structure
+
+**Namespace(s):** Anthropic.Models.Models
+
+**Classes:** ModelListPageResponse
+
+**Public Methods (2):** Validate, FromRawUnchecked
+
+
+---
+
+## Related Files
+
+Related files will be linked here based on dependencies and imports.
+
+**Dependencies (using statements):**
+
+- `System`
+- `System.Collections.Frozen`
+- `System.Collections.Generic`
+- `System.Diagnostics.CodeAnalysis`
+- `System.Text.Json`
+- `System.Text.Json.Serialization`
+- `Anthropic.Core`
+- `Anthropic.Exceptions`
+
+
+---
+
+## Usage and Examples
+
+**Public API Methods:**
+
+- `FromRawUnchecked()`
+
+
+---
+
+## Security and Performance Notes
+
+No immediate security concerns identified.
+
+
+---
+
+## Testing
+
+Corresponding test file may be located at: `./src/Anthropic.Tests/Models/Models/ModelListPageResponseTest.cs`
+
+
+---
+
+*Documentation generated by World's Best Repo Book Generator v1.0.0*

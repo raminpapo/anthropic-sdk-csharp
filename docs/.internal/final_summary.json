@@ -1,0 +1,15 @@
+{
+  "repo_source": "http://local_proxy@127.0.0.1:34220/git/raminpapo/anthropic-sdk-csharp",
+  "repo_fingerprint": "d360e126866880f1f936fa352af3f1fbbc5d98c5",
+  "files_scanned": 438,
+  "docs_created": 971,
+  "words_estimated": 238469,
+  "bytes_written": 5818026,
+  "errors": [],
+  "generation_date": "2025-11-18",
+  "generator_version": "1.0.0",
+  "coverage_percent": 97.7,
+  "unique_keywords": 1061,
+  "folders_documented": 37,
+  "status": "completed"
+}

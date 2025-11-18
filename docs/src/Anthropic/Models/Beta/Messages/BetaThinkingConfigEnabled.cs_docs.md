@@ -1,0 +1,203 @@
+# Documentation: BetaThinkingConfigEnabled.cs
+
+## File Metadata
+
+| Property | Value |
+|----------|-------|
+| **Source Path** | `./src/Anthropic/Models/Beta/Messages/BetaThinkingConfigEnabled.cs` |
+| **File Name** | `BetaThinkingConfigEnabled.cs` |
+| **Extension** | `.cs` |
+| **Size** | 3673 bytes |
+| **Lines** | 117 |
+| **Characters** | 3555 |
+| **Truncated** | No |
+
+---
+
+## Original Source Code
+
+```csharp
+using System;
+using System.Collections.Frozen;
+using System.Collections.Generic;
+using System.Diagnostics.CodeAnalysis;
+using System.Text.Json;
+using System.Text.Json.Serialization;
+using Anthropic.Core;
+using Anthropic.Exceptions;
+
+namespace Anthropic.Models.Beta.Messages;
+
+[JsonConverter(typeof(ModelConverter<BetaThinkingConfigEnabled>))]
+public sealed record class BetaThinkingConfigEnabled
+    : ModelBase,
+        IFromRaw<BetaThinkingConfigEnabled>
+{
+    /// <summary>
+    /// Determines how many tokens Claude can use for its internal reasoning process.
+    /// Larger budgets can enable more thorough analysis for complex problems, improving
+    /// response quality.
+    ///
+    /// <para>Must be ≥1024 and less than `max_tokens`.</para>
+    ///
+    /// <para>See [extended thinking](https://docs.claude.com/en/docs/build-with-claude/extended-thinking)
+    /// for details.</para>
+    /// </summary>
+    public required long BudgetTokens
+    {
+        get
+        {
+            if (!this._properties.TryGetValue("budget_tokens", out JsonElement element))
+                throw new AnthropicInvalidDataException(
+                    "'budget_tokens' cannot be null",
+                    new ArgumentOutOfRangeException("budget_tokens", "Missing required argument")
+                );
+
+            return JsonSerializer.Deserialize<long>(element, ModelBase.SerializerOptions);
+        }
+        init
+        {
+            this._properties["budget_tokens"] = JsonSerializer.SerializeToElement(
+                value,
+                ModelBase.SerializerOptions
+            );
+        }
+    }
+
+    public JsonElement Type
+    {
+        get
+        {
+            if (!this._properties.TryGetValue("type", out JsonElement element))
+                throw new AnthropicInvalidDataException(
+                    "'type' cannot be null",
+                    new ArgumentOutOfRangeException("type", "Missing required argument")
+                );
+
+            return JsonSerializer.Deserialize<JsonElement>(element, ModelBase.SerializerOptions);
+        }
+        init
+        {
+            this._properties["type"] = JsonSerializer.SerializeToElement(
+                value,
+                ModelBase.SerializerOptions
+            );
+        }
+    }
+
+    public override void Validate()
+    {
+        _ = this.BudgetTokens;
+        if (
+            !JsonElement.DeepEquals(
+                this.Type,
+                JsonSerializer.Deserialize<JsonElement>("\"enabled\"")
+            )
+        )
+        {
+            throw new AnthropicInvalidDataException("Invalid value given for constant");
+        }
+    }
+
+    public BetaThinkingConfigEnabled()
+    {
+        this.Type = JsonSerializer.Deserialize<JsonElement>("\"enabled\"");
+    }
+
+    public BetaThinkingConfigEnabled(IReadOnlyDictionary<string, JsonElement> properties)
+    {
+        this._properties = [.. properties];
+
+        this.Type = JsonSerializer.Deserialize<JsonElement>("\"enabled\"");
+    }
+
+#pragma warning disable CS8618
+    [SetsRequiredMembers]
+    BetaThinkingConfigEnabled(FrozenDictionary<string, JsonElement> properties)
+    {
+        this._properties = [.. properties];
+    }
+#pragma warning restore CS8618
+
+    public static BetaThinkingConfigEnabled FromRawUnchecked(
+        IReadOnlyDictionary<string, JsonElement> properties
+    )
+    {
+        return new(FrozenDictionary.ToFrozenDictionary(properties));
+    }
+
+    [SetsRequiredMembers]
+    public BetaThinkingConfigEnabled(long budgetTokens)
+        : this()
+    {
+        this.BudgetTokens = budgetTokens;
+    }
+}
+
+```
+
+---
+
+## High-Level Overview
+
+This C# file defines classes that are part of the Anthropic SDK.
+
+Defines exception or error handling logic.
+
+---
+
+## Detailed Analysis
+
+### C# File Structure
+
+**Namespace(s):** Anthropic.Models.Beta.Messages
+
+**Classes:** BetaThinkingConfigEnabled
+
+**Public Methods (2):** Validate, FromRawUnchecked
+
+
+---
+
+## Related Files
+
+Related files will be linked here based on dependencies and imports.
+
+**Dependencies (using statements):**
+
+- `System`
+- `System.Collections.Frozen`
+- `System.Collections.Generic`
+- `System.Diagnostics.CodeAnalysis`
+- `System.Text.Json`
+- `System.Text.Json.Serialization`
+- `Anthropic.Core`
+- `Anthropic.Exceptions`
+
+
+---
+
+## Usage and Examples
+
+**Public API Methods:**
+
+- `FromRawUnchecked()`
+
+
+---
+
+## Security and Performance Notes
+
+No immediate security concerns identified.
+
+
+---
+
+## Testing
+
+Corresponding test file may be located at: `./src/Anthropic.Tests/Models/Beta/Messages/BetaThinkingConfigEnabledTest.cs`
+
+
+---
+
+*Documentation generated by World's Best Repo Book Generator v1.0.0*

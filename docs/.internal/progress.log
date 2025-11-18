@@ -1,0 +1,879 @@
+[2025-11-18T23:14:06.536443] Starting processing of 438 files...
+[2025-11-18T23:14:06.536859] [1/438] Processing: ./.config/dotnet-tools.json
+[2025-11-18T23:14:06.537181] [2/438] Processing: ./.devcontainer/devcontainer.json
+[2025-11-18T23:14:06.537448] [3/438] Processing: ./.editorconfig
+[2025-11-18T23:14:06.537652] SKIP (binary): ./.editorconfig
+[2025-11-18T23:14:06.537800] [4/438] Processing: ./.github/CODEOWNERS
+[2025-11-18T23:14:06.538090] SKIP (binary): ./.github/CODEOWNERS
+[2025-11-18T23:14:06.538238] [5/438] Processing: ./.github/workflows/ci.yml
+[2025-11-18T23:14:06.538506] [6/438] Processing: ./.github/workflows/publish-nuget.yml
+[2025-11-18T23:14:06.538752] [7/438] Processing: ./.gitignore
+[2025-11-18T23:14:06.538973] SKIP (binary): ./.gitignore
+[2025-11-18T23:14:06.539161] [8/438] Processing: ./.release-please-manifest.json
+[2025-11-18T23:14:06.539440] [9/438] Processing: ./.stats.yml
+[2025-11-18T23:14:06.539666] [10/438] Processing: ./.vscode/extensions.json
+[2025-11-18T23:14:06.540048] [11/438] Processing: ./Anthropic.sln
+[2025-11-18T23:14:06.552040] DONE: ./Anthropic.sln -> Anthropic.sln_docs.md, Anthropic.sln_kw.md (18 keywords)
+[2025-11-18T23:14:06.552227] [12/438] Processing: ./CHANGELOG.md
+[2025-11-18T23:14:06.590439] DONE: ./CHANGELOG.md -> CHANGELOG.md_docs.md, CHANGELOG.md_kw.md (15 keywords)
+[2025-11-18T23:14:06.590864] [13/438] Processing: ./LICENSE
+[2025-11-18T23:14:06.604219] DONE: ./LICENSE -> LICENSE_docs.md, LICENSE_kw.md (45 keywords)
+[2025-11-18T23:14:06.604454] [14/438] Processing: ./README.md
+[2025-11-18T23:14:06.679163] DONE: ./README.md -> README.md_docs.md, README.md_kw.md (46 keywords)
+[2025-11-18T23:14:06.679447] [15/438] Processing: ./SECURITY.md
+[2025-11-18T23:14:06.681214] DONE: ./SECURITY.md -> SECURITY.md_docs.md, SECURITY.md_kw.md (1 keywords)
+[2025-11-18T23:14:06.681495] [16/438] Processing: ./examples/.keep
+[2025-11-18T23:14:06.683022] DONE: ./examples/.keep -> .keep_docs.md, .keep_kw.md (0 keywords)
+[2025-11-18T23:14:06.683210] [17/438] Processing: ./examples/Anthropic.Beta.ClientExample/Anthropic.Beta.ClientExample.csproj
+[2025-11-18T23:14:06.685301] DONE: ./examples/Anthropic.Beta.ClientExample/Anthropic.Beta.ClientExample.csproj -> Anthropic.Beta.ClientExample.csproj_docs.md, Anthropic.Beta.ClientExample.csproj_kw.md (10 keywords)
+[2025-11-18T23:14:06.685472] [18/438] Processing: ./examples/Anthropic.ClientExample/Anthropic.ClientExample.csproj
+[2025-11-18T23:14:06.687117] DONE: ./examples/Anthropic.ClientExample/Anthropic.ClientExample.csproj -> Anthropic.ClientExample.csproj_docs.md, Anthropic.ClientExample.csproj_kw.md (10 keywords)
+[2025-11-18T23:14:06.687258] [19/438] Processing: ./examples/Anthropic.Examples.sln
+[2025-11-18T23:14:06.691416] DONE: ./examples/Anthropic.Examples.sln -> Anthropic.Examples.sln_docs.md, Anthropic.Examples.sln_kw.md (14 keywords)
+[2025-11-18T23:14:06.691562] [20/438] Processing: ./examples/MessagesExample/MessagesExample.csproj
+[2025-11-18T23:14:06.693136] DONE: ./examples/MessagesExample/MessagesExample.csproj -> MessagesExample.csproj_docs.md, MessagesExample.csproj_kw.md (8 keywords)
+[2025-11-18T23:14:06.693427] [21/438] Processing: ./examples/MessagesExample/Program.cs
+[2025-11-18T23:14:06.696692] DONE: ./examples/MessagesExample/Program.cs -> Program.cs_docs.md, Program.cs_kw.md (5 keywords)
+[2025-11-18T23:14:06.696888] [22/438] Processing: ./examples/MessagesStreamingExample/MessagesStreamingExample.csproj
+[2025-11-18T23:14:06.698326] DONE: ./examples/MessagesStreamingExample/MessagesStreamingExample.csproj -> MessagesStreamingExample.csproj_docs.md, MessagesStreamingExample.csproj_kw.md (8 keywords)
+[2025-11-18T23:14:06.698541] [23/438] Processing: ./examples/MessagesStreamingExample/Program.cs
+[2025-11-18T23:14:06.700793] DONE: ./examples/MessagesStreamingExample/Program.cs -> Program.cs_docs.md, Program.cs_kw.md (6 keywords)
+[2025-11-18T23:14:06.701031] [24/438] Processing: ./examples/ThinkingExample/Program.cs
+[2025-11-18T23:14:06.703678] DONE: ./examples/ThinkingExample/Program.cs -> Program.cs_docs.md, Program.cs_kw.md (6 keywords)
+[2025-11-18T23:14:06.703890] [25/438] Processing: ./examples/ThinkingExample/ThinkingExample.csproj
+[2025-11-18T23:14:06.705469] DONE: ./examples/ThinkingExample/ThinkingExample.csproj -> ThinkingExample.csproj_docs.md, ThinkingExample.csproj_kw.md (8 keywords)
+[2025-11-18T23:14:06.705659] [26/438] Processing: ./examples/ThinkingStreamingExample/Program.cs
+[2025-11-18T23:14:06.707763] DONE: ./examples/ThinkingStreamingExample/Program.cs -> Program.cs_docs.md, Program.cs_kw.md (5 keywords)
+[2025-11-18T23:14:06.708031] [27/438] Processing: ./examples/ThinkingStreamingExample/ThinkingStreamingExample.csproj
+[2025-11-18T23:14:06.710148] DONE: ./examples/ThinkingStreamingExample/ThinkingStreamingExample.csproj -> ThinkingStreamingExample.csproj_docs.md, ThinkingStreamingExample.csproj_kw.md (8 keywords)
+[2025-11-18T23:14:06.710382] [28/438] Processing: ./release-please-config.json
+[2025-11-18T23:14:06.718839] DONE: ./release-please-config.json -> release-please-config.json_docs.md, release-please-config.json_kw.md (38 keywords)
+[2025-11-18T23:14:06.719101] [29/438] Processing: ./scripts/bootstrap
+[2025-11-18T23:14:06.720506] DONE: ./scripts/bootstrap -> bootstrap_docs.md, bootstrap_kw.md (0 keywords)
+[2025-11-18T23:14:06.720718] [30/438] Processing: ./scripts/build
+[2025-11-18T23:14:06.722212] DONE: ./scripts/build -> build_docs.md, build_kw.md (0 keywords)
+[2025-11-18T23:14:06.722432] [31/438] Processing: ./scripts/format
+[2025-11-18T23:14:06.723972] DONE: ./scripts/format -> format_docs.md, format_kw.md (0 keywords)
+[2025-11-18T23:14:06.724145] [32/438] Processing: ./scripts/lint
+[2025-11-18T23:14:06.725426] DONE: ./scripts/lint -> lint_docs.md, lint_kw.md (0 keywords)
+[2025-11-18T23:14:06.725563] [33/438] Processing: ./scripts/mock
+[2025-11-18T23:14:06.726961] DONE: ./scripts/mock -> mock_docs.md, mock_kw.md (1 keywords)
+[2025-11-18T23:14:06.727164] [34/438] Processing: ./scripts/test
+[2025-11-18T23:14:06.729355] DONE: ./scripts/test -> test_docs.md, test_kw.md (6 keywords)
+[2025-11-18T23:14:06.729515] [35/438] Processing: ./src/Anthropic.Foundry/Anthropic.Foundry.csproj
+[2025-11-18T23:14:06.746460] DONE: ./src/Anthropic.Foundry/Anthropic.Foundry.csproj -> Anthropic.Foundry.csproj_docs.md, Anthropic.Foundry.csproj_kw.md (39 keywords)
+[2025-11-18T23:14:06.746741] [36/438] Processing: ./src/Anthropic.Foundry/AnthropicFoundryBearerTokenCredentials.cs
+[2025-11-18T23:14:06.749124] DONE: ./src/Anthropic.Foundry/AnthropicFoundryBearerTokenCredentials.cs -> AnthropicFoundryBearerTokenCredentials.cs_docs.md, AnthropicFoundryBearerTokenCredentials.cs_kw.md (5 keywords)
+[2025-11-18T23:14:06.749349] [37/438] Processing: ./src/Anthropic.Foundry/AnthropicFoundryClient.cs
+[2025-11-18T23:14:06.751585] DONE: ./src/Anthropic.Foundry/AnthropicFoundryClient.cs -> AnthropicFoundryClient.cs_docs.md, AnthropicFoundryClient.cs_kw.md (5 keywords)
+[2025-11-18T23:14:06.751753] [38/438] Processing: ./src/Anthropic.Foundry/AnthropicFoundryIdentityTokenCredentials.cs
+[2025-11-18T23:14:06.755258] DONE: ./src/Anthropic.Foundry/AnthropicFoundryIdentityTokenCredentials.cs -> AnthropicFoundryIdentityTokenCredentials.cs_docs.md, AnthropicFoundryIdentityTokenCredentials.cs_kw.md (6 keywords)
+[2025-11-18T23:14:06.755525] [39/438] Processing: ./src/Anthropic.Foundry/AnthropicFoundryTokenCredentials.cs
+[2025-11-18T23:14:06.757674] DONE: ./src/Anthropic.Foundry/AnthropicFoundryTokenCredentials.cs -> AnthropicFoundryTokenCredentials.cs_docs.md, AnthropicFoundryTokenCredentials.cs_kw.md (5 keywords)
+[2025-11-18T23:14:06.757846] [40/438] Processing: ./src/Anthropic.Foundry/IAnthropicFoundryCredentials.cs
+[2025-11-18T23:14:06.760664] DONE: ./src/Anthropic.Foundry/IAnthropicFoundryCredentials.cs -> IAnthropicFoundryCredentials.cs_docs.md, IAnthropicFoundryCredentials.cs_kw.md (4 keywords)
+[2025-11-18T23:14:06.760930] [41/438] Processing: ./src/Anthropic.Tests/Anthropic.Tests.csproj
+[2025-11-18T23:14:06.764100] DONE: ./src/Anthropic.Tests/Anthropic.Tests.csproj -> Anthropic.Tests.csproj_docs.md, Anthropic.Tests.csproj_kw.md (16 keywords)
+[2025-11-18T23:14:06.764245] [42/438] Processing: ./src/Anthropic.Tests/AnthropicTestClients.cs
+[2025-11-18T23:14:06.768605] DONE: ./src/Anthropic.Tests/AnthropicTestClients.cs -> AnthropicTestClients.cs_docs.md, AnthropicTestClients.cs_kw.md (13 keywords)
+[2025-11-18T23:14:06.768862] [43/438] Processing: ./src/Anthropic.Tests/Services/Beta/FileServiceTest.cs
+[2025-11-18T23:14:06.772429] DONE: ./src/Anthropic.Tests/Services/Beta/FileServiceTest.cs -> FileServiceTest.cs_docs.md, FileServiceTest.cs_kw.md (8 keywords)
+[2025-11-18T23:14:06.772682] [44/438] Processing: ./src/Anthropic.Tests/Services/Beta/MessageServiceTest.cs
+[2025-11-18T23:14:06.776269] DONE: ./src/Anthropic.Tests/Services/Beta/MessageServiceTest.cs -> MessageServiceTest.cs_docs.md, MessageServiceTest.cs_kw.md (9 keywords)
+[2025-11-18T23:14:06.776522] [45/438] Processing: ./src/Anthropic.Tests/Services/Beta/Messages/BatchServiceTest.cs
+[2025-11-18T23:14:06.814380] DONE: ./src/Anthropic.Tests/Services/Beta/Messages/BatchServiceTest.cs -> BatchServiceTest.cs_docs.md, BatchServiceTest.cs_kw.md (14 keywords)
+[2025-11-18T23:14:06.814646] [46/438] Processing: ./src/Anthropic.Tests/Services/Beta/ModelServiceTest.cs
+[2025-11-18T23:14:06.816589] DONE: ./src/Anthropic.Tests/Services/Beta/ModelServiceTest.cs -> ModelServiceTest.cs_docs.md, ModelServiceTest.cs_kw.md (6 keywords)
+[2025-11-18T23:14:06.816739] [47/438] Processing: ./src/Anthropic.Tests/Services/Beta/SkillServiceTest.cs
+[2025-11-18T23:14:06.818843] DONE: ./src/Anthropic.Tests/Services/Beta/SkillServiceTest.cs -> SkillServiceTest.cs_docs.md, SkillServiceTest.cs_kw.md (8 keywords)
+[2025-11-18T23:14:06.819021] [48/438] Processing: ./src/Anthropic.Tests/Services/Beta/Skills/VersionServiceTest.cs
+[2025-11-18T23:14:06.822099] DONE: ./src/Anthropic.Tests/Services/Beta/Skills/VersionServiceTest.cs -> VersionServiceTest.cs_docs.md, VersionServiceTest.cs_kw.md (8 keywords)
+[2025-11-18T23:14:06.822297] [49/438] Processing: ./src/Anthropic.Tests/Services/MessageServiceTest.cs
+[2025-11-18T23:14:06.825831] DONE: ./src/Anthropic.Tests/Services/MessageServiceTest.cs -> MessageServiceTest.cs_docs.md, MessageServiceTest.cs_kw.md (9 keywords)
+[2025-11-18T23:14:06.826041] [50/438] Processing: ./src/Anthropic.Tests/Services/Messages/BatchServiceTest.cs
+[2025-11-18T23:14:06.847268] DONE: ./src/Anthropic.Tests/Services/Messages/BatchServiceTest.cs -> BatchServiceTest.cs_docs.md, BatchServiceTest.cs_kw.md (14 keywords)
+[2025-11-18T23:14:06.848161] Progress checkpoint: 50/438 files processed
+[2025-11-18T23:14:06.848298] [51/438] Processing: ./src/Anthropic.Tests/Services/ModelServiceTest.cs
+[2025-11-18T23:14:06.850115] DONE: ./src/Anthropic.Tests/Services/ModelServiceTest.cs -> ModelServiceTest.cs_docs.md, ModelServiceTest.cs_kw.md (6 keywords)
+[2025-11-18T23:14:06.850303] [52/438] Processing: ./src/Anthropic/Anthropic.csproj
+[2025-11-18T23:14:06.870062] DONE: ./src/Anthropic/Anthropic.csproj -> Anthropic.csproj_docs.md, Anthropic.csproj_kw.md (48 keywords)
+[2025-11-18T23:14:06.870348] [53/438] Processing: ./src/Anthropic/AnthropicClient.cs
+[2025-11-18T23:14:06.880914] DONE: ./src/Anthropic/AnthropicClient.cs -> AnthropicClient.cs_docs.md, AnthropicClient.cs_kw.md (20 keywords)
+[2025-11-18T23:14:06.881158] [54/438] Processing: ./src/Anthropic/Core/ApiEnum.cs
+[2025-11-18T23:14:06.884625] DONE: ./src/Anthropic/Core/ApiEnum.cs -> ApiEnum.cs_docs.md, ApiEnum.cs_kw.md (10 keywords)
+[2025-11-18T23:14:06.884810] [55/438] Processing: ./src/Anthropic/Core/ClientOptions.cs
+[2025-11-18T23:14:06.886722] DONE: ./src/Anthropic/Core/ClientOptions.cs -> ClientOptions.cs_docs.md, ClientOptions.cs_kw.md (7 keywords)
+[2025-11-18T23:14:06.886867] [56/438] Processing: ./src/Anthropic/Core/FreezableDictionary.cs
+[2025-11-18T23:14:06.895245] DONE: ./src/Anthropic/Core/FreezableDictionary.cs -> FreezableDictionary.cs_docs.md, FreezableDictionary.cs_kw.md (19 keywords)
+[2025-11-18T23:14:06.895500] [57/438] Processing: ./src/Anthropic/Core/HttpRequest.cs
+[2025-11-18T23:14:06.896782] DONE: ./src/Anthropic/Core/HttpRequest.cs -> HttpRequest.cs_docs.md, HttpRequest.cs_kw.md (3 keywords)
+[2025-11-18T23:14:06.896927] [58/438] Processing: ./src/Anthropic/Core/HttpResponse.cs
+[2025-11-18T23:14:06.900573] DONE: ./src/Anthropic/Core/HttpResponse.cs -> HttpResponse.cs_docs.md, HttpResponse.cs_kw.md (14 keywords)
+[2025-11-18T23:14:06.900718] [59/438] Processing: ./src/Anthropic/Core/ModelBase.cs
+[2025-11-18T23:14:06.906886] DONE: ./src/Anthropic/Core/ModelBase.cs -> ModelBase.cs_docs.md, ModelBase.cs_kw.md (10 keywords)
+[2025-11-18T23:14:06.907104] [60/438] Processing: ./src/Anthropic/Core/ModelConverter.cs
+[2025-11-18T23:14:06.909183] DONE: ./src/Anthropic/Core/ModelConverter.cs -> ModelConverter.cs_docs.md, ModelConverter.cs_kw.md (7 keywords)
+[2025-11-18T23:14:06.909407] [61/438] Processing: ./src/Anthropic/Core/ParamsBase.cs
+[2025-11-18T23:14:06.924163] DONE: ./src/Anthropic/Core/ParamsBase.cs -> ParamsBase.cs_docs.md, ParamsBase.cs_kw.md (17 keywords)
+[2025-11-18T23:14:06.924456] [62/438] Processing: ./src/Anthropic/Core/SseMessage.cs
+[2025-11-18T23:14:06.929542] DONE: ./src/Anthropic/Core/SseMessage.cs -> SseMessage.cs_docs.md, SseMessage.cs_kw.md (10 keywords)
+[2025-11-18T23:14:06.929757] [63/438] Processing: ./src/Anthropic/Core/SseState.cs
+[2025-11-18T23:14:06.934722] DONE: ./src/Anthropic/Core/SseState.cs -> SseState.cs_docs.md, SseState.cs_kw.md (4 keywords)
+[2025-11-18T23:14:06.934999] [64/438] Processing: ./src/Anthropic/Exceptions/Anthropic4xxException.cs
+[2025-11-18T23:14:06.936547] DONE: ./src/Anthropic/Exceptions/Anthropic4xxException.cs -> Anthropic4xxException.cs_docs.md, Anthropic4xxException.cs_kw.md (3 keywords)
+[2025-11-18T23:14:06.936738] [65/438] Processing: ./src/Anthropic/Exceptions/Anthropic5xxException.cs
+[2025-11-18T23:14:06.938103] DONE: ./src/Anthropic/Exceptions/Anthropic5xxException.cs -> Anthropic5xxException.cs_docs.md, Anthropic5xxException.cs_kw.md (3 keywords)
+[2025-11-18T23:14:06.938267] [66/438] Processing: ./src/Anthropic/Exceptions/AnthropicApiException.cs
+[2025-11-18T23:14:06.940078] DONE: ./src/Anthropic/Exceptions/AnthropicApiException.cs -> AnthropicApiException.cs_docs.md, AnthropicApiException.cs_kw.md (5 keywords)
+[2025-11-18T23:14:06.940285] [67/438] Processing: ./src/Anthropic/Exceptions/AnthropicBadRequestException.cs
+[2025-11-18T23:14:06.941663] DONE: ./src/Anthropic/Exceptions/AnthropicBadRequestException.cs -> AnthropicBadRequestException.cs_docs.md, AnthropicBadRequestException.cs_kw.md (3 keywords)
+[2025-11-18T23:14:06.941897] [68/438] Processing: ./src/Anthropic/Exceptions/AnthropicException.cs
+[2025-11-18T23:14:06.943299] DONE: ./src/Anthropic/Exceptions/AnthropicException.cs -> AnthropicException.cs_docs.md, AnthropicException.cs_kw.md (4 keywords)
+[2025-11-18T23:14:06.943587] [69/438] Processing: ./src/Anthropic/Exceptions/AnthropicExceptionFactory.cs
+[2025-11-18T23:14:06.946623] DONE: ./src/Anthropic/Exceptions/AnthropicExceptionFactory.cs -> AnthropicExceptionFactory.cs_docs.md, AnthropicExceptionFactory.cs_kw.md (4 keywords)
+[2025-11-18T23:14:06.946835] [70/438] Processing: ./src/Anthropic/Exceptions/AnthropicForbiddenException.cs
+[2025-11-18T23:14:06.948055] DONE: ./src/Anthropic/Exceptions/AnthropicForbiddenException.cs -> AnthropicForbiddenException.cs_docs.md, AnthropicForbiddenException.cs_kw.md (3 keywords)
+[2025-11-18T23:14:06.948248] [71/438] Processing: ./src/Anthropic/Exceptions/AnthropicIOException.cs
+[2025-11-18T23:14:06.949877] DONE: ./src/Anthropic/Exceptions/AnthropicIOException.cs -> AnthropicIOException.cs_docs.md, AnthropicIOException.cs_kw.md (4 keywords)
+[2025-11-18T23:14:06.950068] [72/438] Processing: ./src/Anthropic/Exceptions/AnthropicInvalidDataException.cs
+[2025-11-18T23:14:06.951453] DONE: ./src/Anthropic/Exceptions/AnthropicInvalidDataException.cs -> AnthropicInvalidDataException.cs_docs.md, AnthropicInvalidDataException.cs_kw.md (3 keywords)
+[2025-11-18T23:14:06.951625] [73/438] Processing: ./src/Anthropic/Exceptions/AnthropicNotFoundException.cs
+[2025-11-18T23:14:06.952882] DONE: ./src/Anthropic/Exceptions/AnthropicNotFoundException.cs -> AnthropicNotFoundException.cs_docs.md, AnthropicNotFoundException.cs_kw.md (3 keywords)
+[2025-11-18T23:14:06.953029] [74/438] Processing: ./src/Anthropic/Exceptions/AnthropicRateLimitException.cs
+[2025-11-18T23:14:06.954305] DONE: ./src/Anthropic/Exceptions/AnthropicRateLimitException.cs -> AnthropicRateLimitException.cs_docs.md, AnthropicRateLimitException.cs_kw.md (3 keywords)
+[2025-11-18T23:14:06.954493] [75/438] Processing: ./src/Anthropic/Exceptions/AnthropicSseException.cs
+[2025-11-18T23:14:06.955742] DONE: ./src/Anthropic/Exceptions/AnthropicSseException.cs -> AnthropicSseException.cs_docs.md, AnthropicSseException.cs_kw.md (3 keywords)
+[2025-11-18T23:14:06.955883] [76/438] Processing: ./src/Anthropic/Exceptions/AnthropicUnauthorizedException.cs
+[2025-11-18T23:14:06.957010] DONE: ./src/Anthropic/Exceptions/AnthropicUnauthorizedException.cs -> AnthropicUnauthorizedException.cs_docs.md, AnthropicUnauthorizedException.cs_kw.md (3 keywords)
+[2025-11-18T23:14:06.957243] [77/438] Processing: ./src/Anthropic/Exceptions/AnthropicUnexpectedStatusCodeException.cs
+[2025-11-18T23:14:06.958865] DONE: ./src/Anthropic/Exceptions/AnthropicUnexpectedStatusCodeException.cs -> AnthropicUnexpectedStatusCodeException.cs_docs.md, AnthropicUnexpectedStatusCodeException.cs_kw.md (3 keywords)
+[2025-11-18T23:14:06.959099] [78/438] Processing: ./src/Anthropic/Exceptions/AnthropicUnprocessableEntityException.cs
+[2025-11-18T23:14:06.960490] DONE: ./src/Anthropic/Exceptions/AnthropicUnprocessableEntityException.cs -> AnthropicUnprocessableEntityException.cs_docs.md, AnthropicUnprocessableEntityException.cs_kw.md (3 keywords)
+[2025-11-18T23:14:06.960632] [79/438] Processing: ./src/Anthropic/GlobalShims.cs
+[2025-11-18T23:14:07.001232] DONE: ./src/Anthropic/GlobalShims.cs -> GlobalShims.cs_docs.md, GlobalShims.cs_kw.md (32 keywords)
+[2025-11-18T23:14:07.001583] [80/438] Processing: ./src/Anthropic/IAnthropicClient.cs
+[2025-11-18T23:14:07.003717] DONE: ./src/Anthropic/IAnthropicClient.cs -> IAnthropicClient.cs_docs.md, IAnthropicClient.cs_kw.md (8 keywords)
+[2025-11-18T23:14:07.003987] [81/438] Processing: ./src/Anthropic/Models/APIErrorObject.cs
+[2025-11-18T23:14:07.009720] DONE: ./src/Anthropic/Models/APIErrorObject.cs -> APIErrorObject.cs_docs.md, APIErrorObject.cs_kw.md (13 keywords)
+[2025-11-18T23:14:07.010048] [82/438] Processing: ./src/Anthropic/Models/AuthenticationError.cs
+[2025-11-18T23:14:07.015230] DONE: ./src/Anthropic/Models/AuthenticationError.cs -> AuthenticationError.cs_docs.md, AuthenticationError.cs_kw.md (13 keywords)
+[2025-11-18T23:14:07.015538] [83/438] Processing: ./src/Anthropic/Models/Beta/AnthropicBeta.cs
+[2025-11-18T23:14:07.021512] DONE: ./src/Anthropic/Models/Beta/AnthropicBeta.cs -> AnthropicBeta.cs_docs.md, AnthropicBeta.cs_kw.md (9 keywords)
+[2025-11-18T23:14:07.021803] [84/438] Processing: ./src/Anthropic/Models/Beta/BetaAPIError.cs
+[2025-11-18T23:14:07.027857] DONE: ./src/Anthropic/Models/Beta/BetaAPIError.cs -> BetaAPIError.cs_docs.md, BetaAPIError.cs_kw.md (13 keywords)
+[2025-11-18T23:14:07.028173] [85/438] Processing: ./src/Anthropic/Models/Beta/BetaAuthenticationError.cs
+[2025-11-18T23:14:07.033726] DONE: ./src/Anthropic/Models/Beta/BetaAuthenticationError.cs -> BetaAuthenticationError.cs_docs.md, BetaAuthenticationError.cs_kw.md (13 keywords)
+[2025-11-18T23:14:07.033980] [86/438] Processing: ./src/Anthropic/Models/Beta/BetaBillingError.cs
+[2025-11-18T23:14:07.039527] DONE: ./src/Anthropic/Models/Beta/BetaBillingError.cs -> BetaBillingError.cs_docs.md, BetaBillingError.cs_kw.md (13 keywords)
+[2025-11-18T23:14:07.039755] [87/438] Processing: ./src/Anthropic/Models/Beta/BetaError.cs
+[2025-11-18T23:14:07.074288] DONE: ./src/Anthropic/Models/Beta/BetaError.cs -> BetaError.cs_docs.md, BetaError.cs_kw.md (26 keywords)
+[2025-11-18T23:14:07.074540] [88/438] Processing: ./src/Anthropic/Models/Beta/BetaErrorResponse.cs
+[2025-11-18T23:14:07.079954] DONE: ./src/Anthropic/Models/Beta/BetaErrorResponse.cs -> BetaErrorResponse.cs_docs.md, BetaErrorResponse.cs_kw.md (13 keywords)
+[2025-11-18T23:14:07.080151] [89/438] Processing: ./src/Anthropic/Models/Beta/BetaGatewayTimeoutError.cs
+[2025-11-18T23:14:07.085175] DONE: ./src/Anthropic/Models/Beta/BetaGatewayTimeoutError.cs -> BetaGatewayTimeoutError.cs_docs.md, BetaGatewayTimeoutError.cs_kw.md (13 keywords)
+[2025-11-18T23:14:07.085353] [90/438] Processing: ./src/Anthropic/Models/Beta/BetaInvalidRequestError.cs
+[2025-11-18T23:14:07.090772] DONE: ./src/Anthropic/Models/Beta/BetaInvalidRequestError.cs -> BetaInvalidRequestError.cs_docs.md, BetaInvalidRequestError.cs_kw.md (13 keywords)
+[2025-11-18T23:14:07.091036] [91/438] Processing: ./src/Anthropic/Models/Beta/BetaNotFoundError.cs
+[2025-11-18T23:14:07.096043] DONE: ./src/Anthropic/Models/Beta/BetaNotFoundError.cs -> BetaNotFoundError.cs_docs.md, BetaNotFoundError.cs_kw.md (13 keywords)
+[2025-11-18T23:14:07.096249] [92/438] Processing: ./src/Anthropic/Models/Beta/BetaOverloadedError.cs
+[2025-11-18T23:14:07.101557] DONE: ./src/Anthropic/Models/Beta/BetaOverloadedError.cs -> BetaOverloadedError.cs_docs.md, BetaOverloadedError.cs_kw.md (13 keywords)
+[2025-11-18T23:14:07.101733] [93/438] Processing: ./src/Anthropic/Models/Beta/BetaPermissionError.cs
+[2025-11-18T23:14:07.106597] DONE: ./src/Anthropic/Models/Beta/BetaPermissionError.cs -> BetaPermissionError.cs_docs.md, BetaPermissionError.cs_kw.md (13 keywords)
+[2025-11-18T23:14:07.106763] [94/438] Processing: ./src/Anthropic/Models/Beta/BetaRateLimitError.cs
+[2025-11-18T23:14:07.111636] DONE: ./src/Anthropic/Models/Beta/BetaRateLimitError.cs -> BetaRateLimitError.cs_docs.md, BetaRateLimitError.cs_kw.md (13 keywords)
+[2025-11-18T23:14:07.111870] [95/438] Processing: ./src/Anthropic/Models/Beta/Files/DeletedFile.cs
+[2025-11-18T23:14:07.119244] DONE: ./src/Anthropic/Models/Beta/Files/DeletedFile.cs -> DeletedFile.cs_docs.md, DeletedFile.cs_kw.md (15 keywords)
+[2025-11-18T23:14:07.119582] [96/438] Processing: ./src/Anthropic/Models/Beta/Files/FileDeleteParams.cs
+[2025-11-18T23:14:07.126753] DONE: ./src/Anthropic/Models/Beta/Files/FileDeleteParams.cs -> FileDeleteParams.cs_docs.md, FileDeleteParams.cs_kw.md (13 keywords)
+[2025-11-18T23:14:07.127070] [97/438] Processing: ./src/Anthropic/Models/Beta/Files/FileDownloadParams.cs
+[2025-11-18T23:14:07.132430] DONE: ./src/Anthropic/Models/Beta/Files/FileDownloadParams.cs -> FileDownloadParams.cs_docs.md, FileDownloadParams.cs_kw.md (13 keywords)
+[2025-11-18T23:14:07.132706] [98/438] Processing: ./src/Anthropic/Models/Beta/Files/FileListPageResponse.cs
+[2025-11-18T23:14:07.140016] DONE: ./src/Anthropic/Models/Beta/Files/FileListPageResponse.cs -> FileListPageResponse.cs_docs.md, FileListPageResponse.cs_kw.md (12 keywords)
+[2025-11-18T23:14:07.140241] [99/438] Processing: ./src/Anthropic/Models/Beta/Files/FileListParams.cs
+[2025-11-18T23:14:07.148484] DONE: ./src/Anthropic/Models/Beta/Files/FileListParams.cs -> FileListParams.cs_docs.md, FileListParams.cs_kw.md (13 keywords)
+[2025-11-18T23:14:07.148689] [100/438] Processing: ./src/Anthropic/Models/Beta/Files/FileMetadata.cs
+[2025-11-18T23:14:07.160804] DONE: ./src/Anthropic/Models/Beta/Files/FileMetadata.cs -> FileMetadata.cs_docs.md, FileMetadata.cs_kw.md (13 keywords)
+[2025-11-18T23:14:07.162802] Progress checkpoint: 100/438 files processed
+[2025-11-18T23:14:07.162951] [101/438] Processing: ./src/Anthropic/Models/Beta/Files/FileRetrieveMetadataParams.cs
+[2025-11-18T23:14:07.168808] DONE: ./src/Anthropic/Models/Beta/Files/FileRetrieveMetadataParams.cs -> FileRetrieveMetadataParams.cs_docs.md, FileRetrieveMetadataParams.cs_kw.md (13 keywords)
+[2025-11-18T23:14:07.169022] [102/438] Processing: ./src/Anthropic/Models/Beta/Messages/Batches/BatchCancelParams.cs
+[2025-11-18T23:14:07.176754] DONE: ./src/Anthropic/Models/Beta/Messages/Batches/BatchCancelParams.cs -> BatchCancelParams.cs_docs.md, BatchCancelParams.cs_kw.md (13 keywords)
+[2025-11-18T23:14:07.176994] [103/438] Processing: ./src/Anthropic/Models/Beta/Messages/Batches/BatchCreateParams.cs
+[2025-11-18T23:14:07.339193] DONE: ./src/Anthropic/Models/Beta/Messages/Batches/BatchCreateParams.cs -> BatchCreateParams.cs_docs.md, BatchCreateParams.cs_kw.md (36 keywords)
+[2025-11-18T23:14:07.339570] [104/438] Processing: ./src/Anthropic/Models/Beta/Messages/Batches/BatchDeleteParams.cs
+[2025-11-18T23:14:07.345833] DONE: ./src/Anthropic/Models/Beta/Messages/Batches/BatchDeleteParams.cs -> BatchDeleteParams.cs_docs.md, BatchDeleteParams.cs_kw.md (13 keywords)
+[2025-11-18T23:14:07.346095] [105/438] Processing: ./src/Anthropic/Models/Beta/Messages/Batches/BatchListPageResponse.cs
+[2025-11-18T23:14:07.352940] DONE: ./src/Anthropic/Models/Beta/Messages/Batches/BatchListPageResponse.cs -> BatchListPageResponse.cs_docs.md, BatchListPageResponse.cs_kw.md (12 keywords)
+[2025-11-18T23:14:07.353175] [106/438] Processing: ./src/Anthropic/Models/Beta/Messages/Batches/BatchListParams.cs
+[2025-11-18T23:14:07.361476] DONE: ./src/Anthropic/Models/Beta/Messages/Batches/BatchListParams.cs -> BatchListParams.cs_docs.md, BatchListParams.cs_kw.md (13 keywords)
+[2025-11-18T23:14:07.361679] [107/438] Processing: ./src/Anthropic/Models/Beta/Messages/Batches/BatchResultsParams.cs
+[2025-11-18T23:14:07.367313] DONE: ./src/Anthropic/Models/Beta/Messages/Batches/BatchResultsParams.cs -> BatchResultsParams.cs_docs.md, BatchResultsParams.cs_kw.md (13 keywords)
+[2025-11-18T23:14:07.367571] [108/438] Processing: ./src/Anthropic/Models/Beta/Messages/Batches/BatchRetrieveParams.cs
+[2025-11-18T23:14:07.372308] DONE: ./src/Anthropic/Models/Beta/Messages/Batches/BatchRetrieveParams.cs -> BatchRetrieveParams.cs_docs.md, BatchRetrieveParams.cs_kw.md (13 keywords)
+[2025-11-18T23:14:07.372488] [109/438] Processing: ./src/Anthropic/Models/Beta/Messages/Batches/BetaDeletedMessageBatch.cs
+[2025-11-18T23:14:07.377731] DONE: ./src/Anthropic/Models/Beta/Messages/Batches/BetaDeletedMessageBatch.cs -> BetaDeletedMessageBatch.cs_docs.md, BetaDeletedMessageBatch.cs_kw.md (13 keywords)
+[2025-11-18T23:14:07.377950] [110/438] Processing: ./src/Anthropic/Models/Beta/Messages/Batches/BetaMessageBatch.cs
+[2025-11-18T23:14:07.401758] DONE: ./src/Anthropic/Models/Beta/Messages/Batches/BetaMessageBatch.cs -> BetaMessageBatch.cs_docs.md, BetaMessageBatch.cs_kw.md (17 keywords)
+[2025-11-18T23:14:07.402014] [111/438] Processing: ./src/Anthropic/Models/Beta/Messages/Batches/BetaMessageBatchCanceledResult.cs
+[2025-11-18T23:14:07.406077] DONE: ./src/Anthropic/Models/Beta/Messages/Batches/BetaMessageBatchCanceledResult.cs -> BetaMessageBatchCanceledResult.cs_docs.md, BetaMessageBatchCanceledResult.cs_kw.md (13 keywords)
+[2025-11-18T23:14:07.406246] [112/438] Processing: ./src/Anthropic/Models/Beta/Messages/Batches/BetaMessageBatchErroredResult.cs
+[2025-11-18T23:14:07.411459] DONE: ./src/Anthropic/Models/Beta/Messages/Batches/BetaMessageBatchErroredResult.cs -> BetaMessageBatchErroredResult.cs_docs.md, BetaMessageBatchErroredResult.cs_kw.md (13 keywords)
+[2025-11-18T23:14:07.411650] [113/438] Processing: ./src/Anthropic/Models/Beta/Messages/Batches/BetaMessageBatchExpiredResult.cs
+[2025-11-18T23:14:07.415797] DONE: ./src/Anthropic/Models/Beta/Messages/Batches/BetaMessageBatchExpiredResult.cs -> BetaMessageBatchExpiredResult.cs_docs.md, BetaMessageBatchExpiredResult.cs_kw.md (13 keywords)
+[2025-11-18T23:14:07.416005] [114/438] Processing: ./src/Anthropic/Models/Beta/Messages/Batches/BetaMessageBatchIndividualResponse.cs
+[2025-11-18T23:14:07.421504] DONE: ./src/Anthropic/Models/Beta/Messages/Batches/BetaMessageBatchIndividualResponse.cs -> BetaMessageBatchIndividualResponse.cs_docs.md, BetaMessageBatchIndividualResponse.cs_kw.md (12 keywords)
+[2025-11-18T23:14:07.421806] [115/438] Processing: ./src/Anthropic/Models/Beta/Messages/Batches/BetaMessageBatchRequestCounts.cs
+[2025-11-18T23:14:07.429853] DONE: ./src/Anthropic/Models/Beta/Messages/Batches/BetaMessageBatchRequestCounts.cs -> BetaMessageBatchRequestCounts.cs_docs.md, BetaMessageBatchRequestCounts.cs_kw.md (12 keywords)
+[2025-11-18T23:14:07.430109] [116/438] Processing: ./src/Anthropic/Models/Beta/Messages/Batches/BetaMessageBatchResult.cs
+[2025-11-18T23:14:07.448440] DONE: ./src/Anthropic/Models/Beta/Messages/Batches/BetaMessageBatchResult.cs -> BetaMessageBatchResult.cs_docs.md, BetaMessageBatchResult.cs_kw.md (20 keywords)
+[2025-11-18T23:14:07.448660] [117/438] Processing: ./src/Anthropic/Models/Beta/Messages/Batches/BetaMessageBatchSucceededResult.cs
+[2025-11-18T23:14:07.454011] DONE: ./src/Anthropic/Models/Beta/Messages/Batches/BetaMessageBatchSucceededResult.cs -> BetaMessageBatchSucceededResult.cs_docs.md, BetaMessageBatchSucceededResult.cs_kw.md (13 keywords)
+[2025-11-18T23:14:07.454268] [118/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaAllThinkingTurns.cs
+[2025-11-18T23:14:07.457831] DONE: ./src/Anthropic/Models/Beta/Messages/BetaAllThinkingTurns.cs -> BetaAllThinkingTurns.cs_docs.md, BetaAllThinkingTurns.cs_kw.md (13 keywords)
+[2025-11-18T23:14:07.458085] [119/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaBase64ImageSource.cs
+[2025-11-18T23:14:07.468112] DONE: ./src/Anthropic/Models/Beta/Messages/BetaBase64ImageSource.cs -> BetaBase64ImageSource.cs_docs.md, BetaBase64ImageSource.cs_kw.md (17 keywords)
+[2025-11-18T23:14:07.468388] [120/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaBase64PDFSource.cs
+[2025-11-18T23:14:07.474832] DONE: ./src/Anthropic/Models/Beta/Messages/BetaBase64PDFSource.cs -> BetaBase64PDFSource.cs_docs.md, BetaBase64PDFSource.cs_kw.md (14 keywords)
+[2025-11-18T23:14:07.475079] [121/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaBashCodeExecutionOutputBlock.cs
+[2025-11-18T23:14:07.480541] DONE: ./src/Anthropic/Models/Beta/Messages/BetaBashCodeExecutionOutputBlock.cs -> BetaBashCodeExecutionOutputBlock.cs_docs.md, BetaBashCodeExecutionOutputBlock.cs_kw.md (13 keywords)
+[2025-11-18T23:14:07.480779] [122/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaBashCodeExecutionOutputBlockParam.cs
+[2025-11-18T23:14:07.485998] DONE: ./src/Anthropic/Models/Beta/Messages/BetaBashCodeExecutionOutputBlockParam.cs -> BetaBashCodeExecutionOutputBlockParam.cs_docs.md, BetaBashCodeExecutionOutputBlockParam.cs_kw.md (13 keywords)
+[2025-11-18T23:14:07.486195] [123/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaBashCodeExecutionResultBlock.cs
+[2025-11-18T23:14:07.494582] DONE: ./src/Anthropic/Models/Beta/Messages/BetaBashCodeExecutionResultBlock.cs -> BetaBashCodeExecutionResultBlock.cs_docs.md, BetaBashCodeExecutionResultBlock.cs_kw.md (13 keywords)
+[2025-11-18T23:14:07.494825] [124/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaBashCodeExecutionResultBlockParam.cs
+[2025-11-18T23:14:07.503730] DONE: ./src/Anthropic/Models/Beta/Messages/BetaBashCodeExecutionResultBlockParam.cs -> BetaBashCodeExecutionResultBlockParam.cs_docs.md, BetaBashCodeExecutionResultBlockParam.cs_kw.md (13 keywords)
+[2025-11-18T23:14:07.504046] [125/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaBashCodeExecutionToolResultBlock.cs
+[2025-11-18T23:14:07.524755] DONE: ./src/Anthropic/Models/Beta/Messages/BetaBashCodeExecutionToolResultBlock.cs -> BetaBashCodeExecutionToolResultBlock.cs_docs.md, BetaBashCodeExecutionToolResultBlock.cs_kw.md (22 keywords)
+[2025-11-18T23:14:07.525035] [126/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaBashCodeExecutionToolResultBlockParam.cs
+[2025-11-18T23:14:07.548962] DONE: ./src/Anthropic/Models/Beta/Messages/BetaBashCodeExecutionToolResultBlockParam.cs -> BetaBashCodeExecutionToolResultBlockParam.cs_docs.md, BetaBashCodeExecutionToolResultBlockParam.cs_kw.md (22 keywords)
+[2025-11-18T23:14:07.549218] [127/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaBashCodeExecutionToolResultError.cs
+[2025-11-18T23:14:07.558502] DONE: ./src/Anthropic/Models/Beta/Messages/BetaBashCodeExecutionToolResultError.cs -> BetaBashCodeExecutionToolResultError.cs_docs.md, BetaBashCodeExecutionToolResultError.cs_kw.md (17 keywords)
+[2025-11-18T23:14:07.558750] [128/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaBashCodeExecutionToolResultErrorParam.cs
+[2025-11-18T23:14:07.568688] DONE: ./src/Anthropic/Models/Beta/Messages/BetaBashCodeExecutionToolResultErrorParam.cs -> BetaBashCodeExecutionToolResultErrorParam.cs_docs.md, BetaBashCodeExecutionToolResultErrorParam.cs_kw.md (17 keywords)
+[2025-11-18T23:14:07.568956] [129/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaCacheControlEphemeral.cs
+[2025-11-18T23:14:07.576935] DONE: ./src/Anthropic/Models/Beta/Messages/BetaCacheControlEphemeral.cs -> BetaCacheControlEphemeral.cs_docs.md, BetaCacheControlEphemeral.cs_kw.md (17 keywords)
+[2025-11-18T23:14:07.577125] [130/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaCacheCreation.cs
+[2025-11-18T23:14:07.582235] DONE: ./src/Anthropic/Models/Beta/Messages/BetaCacheCreation.cs -> BetaCacheCreation.cs_docs.md, BetaCacheCreation.cs_kw.md (12 keywords)
+[2025-11-18T23:14:07.582465] [131/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaCitationCharLocation.cs
+[2025-11-18T23:14:07.591073] DONE: ./src/Anthropic/Models/Beta/Messages/BetaCitationCharLocation.cs -> BetaCitationCharLocation.cs_docs.md, BetaCitationCharLocation.cs_kw.md (13 keywords)
+[2025-11-18T23:14:07.591306] [132/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaCitationCharLocationParam.cs
+[2025-11-18T23:14:07.599391] DONE: ./src/Anthropic/Models/Beta/Messages/BetaCitationCharLocationParam.cs -> BetaCitationCharLocationParam.cs_docs.md, BetaCitationCharLocationParam.cs_kw.md (13 keywords)
+[2025-11-18T23:14:07.599586] [133/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaCitationConfig.cs
+[2025-11-18T23:14:07.602970] DONE: ./src/Anthropic/Models/Beta/Messages/BetaCitationConfig.cs -> BetaCitationConfig.cs_docs.md, BetaCitationConfig.cs_kw.md (12 keywords)
+[2025-11-18T23:14:07.603195] [134/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaCitationContentBlockLocation.cs
+[2025-11-18T23:14:07.612336] DONE: ./src/Anthropic/Models/Beta/Messages/BetaCitationContentBlockLocation.cs -> BetaCitationContentBlockLocation.cs_docs.md, BetaCitationContentBlockLocation.cs_kw.md (13 keywords)
+[2025-11-18T23:14:07.612562] [135/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaCitationContentBlockLocationParam.cs
+[2025-11-18T23:14:07.621068] DONE: ./src/Anthropic/Models/Beta/Messages/BetaCitationContentBlockLocationParam.cs -> BetaCitationContentBlockLocationParam.cs_docs.md, BetaCitationContentBlockLocationParam.cs_kw.md (13 keywords)
+[2025-11-18T23:14:07.621353] [136/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaCitationPageLocation.cs
+[2025-11-18T23:14:07.632409] DONE: ./src/Anthropic/Models/Beta/Messages/BetaCitationPageLocation.cs -> BetaCitationPageLocation.cs_docs.md, BetaCitationPageLocation.cs_kw.md (13 keywords)
+[2025-11-18T23:14:07.632612] [137/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaCitationPageLocationParam.cs
+[2025-11-18T23:14:07.641457] DONE: ./src/Anthropic/Models/Beta/Messages/BetaCitationPageLocationParam.cs -> BetaCitationPageLocationParam.cs_docs.md, BetaCitationPageLocationParam.cs_kw.md (13 keywords)
+[2025-11-18T23:14:07.641690] [138/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaCitationSearchResultLocation.cs
+[2025-11-18T23:14:07.651590] DONE: ./src/Anthropic/Models/Beta/Messages/BetaCitationSearchResultLocation.cs -> BetaCitationSearchResultLocation.cs_docs.md, BetaCitationSearchResultLocation.cs_kw.md (13 keywords)
+[2025-11-18T23:14:07.651856] [139/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaCitationSearchResultLocationParam.cs
+[2025-11-18T23:14:07.662640] DONE: ./src/Anthropic/Models/Beta/Messages/BetaCitationSearchResultLocationParam.cs -> BetaCitationSearchResultLocationParam.cs_docs.md, BetaCitationSearchResultLocationParam.cs_kw.md (13 keywords)
+[2025-11-18T23:14:07.662848] [140/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaCitationWebSearchResultLocationParam.cs
+[2025-11-18T23:14:07.671230] DONE: ./src/Anthropic/Models/Beta/Messages/BetaCitationWebSearchResultLocationParam.cs -> BetaCitationWebSearchResultLocationParam.cs_docs.md, BetaCitationWebSearchResultLocationParam.cs_kw.md (13 keywords)
+[2025-11-18T23:14:07.671509] [141/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaCitationsConfigParam.cs
+[2025-11-18T23:14:07.675165] DONE: ./src/Anthropic/Models/Beta/Messages/BetaCitationsConfigParam.cs -> BetaCitationsConfigParam.cs_docs.md, BetaCitationsConfigParam.cs_kw.md (10 keywords)
+[2025-11-18T23:14:07.675358] [142/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaCitationsDelta.cs
+[2025-11-18T23:14:07.718062] DONE: ./src/Anthropic/Models/Beta/Messages/BetaCitationsDelta.cs -> BetaCitationsDelta.cs_docs.md, BetaCitationsDelta.cs_kw.md (26 keywords)
+[2025-11-18T23:14:07.718377] [143/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaCitationsWebSearchResultLocation.cs
+[2025-11-18T23:14:07.726328] DONE: ./src/Anthropic/Models/Beta/Messages/BetaCitationsWebSearchResultLocation.cs -> BetaCitationsWebSearchResultLocation.cs_docs.md, BetaCitationsWebSearchResultLocation.cs_kw.md (13 keywords)
+[2025-11-18T23:14:07.726575] [144/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaClearThinking20251015Edit.cs
+[2025-11-18T23:14:07.745055] DONE: ./src/Anthropic/Models/Beta/Messages/BetaClearThinking20251015Edit.cs -> BetaClearThinking20251015Edit.cs_docs.md, BetaClearThinking20251015Edit.cs_kw.md (26 keywords)
+[2025-11-18T23:14:07.745363] [145/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaClearThinking20251015EditResponse.cs
+[2025-11-18T23:14:07.751784] DONE: ./src/Anthropic/Models/Beta/Messages/BetaClearThinking20251015EditResponse.cs -> BetaClearThinking20251015EditResponse.cs_docs.md, BetaClearThinking20251015EditResponse.cs_kw.md (13 keywords)
+[2025-11-18T23:14:07.752010] [146/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaClearToolUses20250919Edit.cs
+[2025-11-18T23:14:07.789638] DONE: ./src/Anthropic/Models/Beta/Messages/BetaClearToolUses20250919Edit.cs -> BetaClearToolUses20250919Edit.cs_docs.md, BetaClearToolUses20250919Edit.cs_kw.md (28 keywords)
+[2025-11-18T23:14:07.789883] [147/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaClearToolUses20250919EditResponse.cs
+[2025-11-18T23:14:07.796189] DONE: ./src/Anthropic/Models/Beta/Messages/BetaClearToolUses20250919EditResponse.cs -> BetaClearToolUses20250919EditResponse.cs_docs.md, BetaClearToolUses20250919EditResponse.cs_kw.md (13 keywords)
+[2025-11-18T23:14:07.796469] [148/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaCodeExecutionOutputBlock.cs
+[2025-11-18T23:14:07.801252] DONE: ./src/Anthropic/Models/Beta/Messages/BetaCodeExecutionOutputBlock.cs -> BetaCodeExecutionOutputBlock.cs_docs.md, BetaCodeExecutionOutputBlock.cs_kw.md (13 keywords)
+[2025-11-18T23:14:07.801503] [149/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaCodeExecutionOutputBlockParam.cs
+[2025-11-18T23:14:07.806459] DONE: ./src/Anthropic/Models/Beta/Messages/BetaCodeExecutionOutputBlockParam.cs -> BetaCodeExecutionOutputBlockParam.cs_docs.md, BetaCodeExecutionOutputBlockParam.cs_kw.md (13 keywords)
+[2025-11-18T23:14:07.806675] [150/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaCodeExecutionResultBlock.cs
+[2025-11-18T23:14:07.814892] DONE: ./src/Anthropic/Models/Beta/Messages/BetaCodeExecutionResultBlock.cs -> BetaCodeExecutionResultBlock.cs_docs.md, BetaCodeExecutionResultBlock.cs_kw.md (13 keywords)
+[2025-11-18T23:14:07.816990] Progress checkpoint: 150/438 files processed
+[2025-11-18T23:14:07.817180] [151/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaCodeExecutionResultBlockParam.cs
+[2025-11-18T23:14:07.825345] DONE: ./src/Anthropic/Models/Beta/Messages/BetaCodeExecutionResultBlockParam.cs -> BetaCodeExecutionResultBlockParam.cs_docs.md, BetaCodeExecutionResultBlockParam.cs_kw.md (13 keywords)
+[2025-11-18T23:14:07.825629] [152/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaCodeExecutionTool20250522.cs
+[2025-11-18T23:14:07.832073] DONE: ./src/Anthropic/Models/Beta/Messages/BetaCodeExecutionTool20250522.cs -> BetaCodeExecutionTool20250522.cs_docs.md, BetaCodeExecutionTool20250522.cs_kw.md (14 keywords)
+[2025-11-18T23:14:07.832272] [153/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaCodeExecutionTool20250825.cs
+[2025-11-18T23:14:07.838686] DONE: ./src/Anthropic/Models/Beta/Messages/BetaCodeExecutionTool20250825.cs -> BetaCodeExecutionTool20250825.cs_docs.md, BetaCodeExecutionTool20250825.cs_kw.md (14 keywords)
+[2025-11-18T23:14:07.838888] [154/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaCodeExecutionToolResultBlock.cs
+[2025-11-18T23:14:07.845118] DONE: ./src/Anthropic/Models/Beta/Messages/BetaCodeExecutionToolResultBlock.cs -> BetaCodeExecutionToolResultBlock.cs_docs.md, BetaCodeExecutionToolResultBlock.cs_kw.md (13 keywords)
+[2025-11-18T23:14:07.845309] [155/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaCodeExecutionToolResultBlockContent.cs
+[2025-11-18T23:14:07.853453] DONE: ./src/Anthropic/Models/Beta/Messages/BetaCodeExecutionToolResultBlockContent.cs -> BetaCodeExecutionToolResultBlockContent.cs_docs.md, BetaCodeExecutionToolResultBlockContent.cs_kw.md (18 keywords)
+[2025-11-18T23:14:07.853676] [156/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaCodeExecutionToolResultBlockParam.cs
+[2025-11-18T23:14:07.860662] DONE: ./src/Anthropic/Models/Beta/Messages/BetaCodeExecutionToolResultBlockParam.cs -> BetaCodeExecutionToolResultBlockParam.cs_docs.md, BetaCodeExecutionToolResultBlockParam.cs_kw.md (13 keywords)
+[2025-11-18T23:14:07.860821] [157/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaCodeExecutionToolResultBlockParamContent.cs
+[2025-11-18T23:14:07.869216] DONE: ./src/Anthropic/Models/Beta/Messages/BetaCodeExecutionToolResultBlockParamContent.cs -> BetaCodeExecutionToolResultBlockParamContent.cs_docs.md, BetaCodeExecutionToolResultBlockParamContent.cs_kw.md (18 keywords)
+[2025-11-18T23:14:07.869445] [158/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaCodeExecutionToolResultError.cs
+[2025-11-18T23:14:07.876544] DONE: ./src/Anthropic/Models/Beta/Messages/BetaCodeExecutionToolResultError.cs -> BetaCodeExecutionToolResultError.cs_docs.md, BetaCodeExecutionToolResultError.cs_kw.md (13 keywords)
+[2025-11-18T23:14:07.876801] [159/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaCodeExecutionToolResultErrorCode.cs
+[2025-11-18T23:14:07.881369] DONE: ./src/Anthropic/Models/Beta/Messages/BetaCodeExecutionToolResultErrorCode.cs -> BetaCodeExecutionToolResultErrorCode.cs_docs.md, BetaCodeExecutionToolResultErrorCode.cs_kw.md (9 keywords)
+[2025-11-18T23:14:07.881547] [160/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaCodeExecutionToolResultErrorParam.cs
+[2025-11-18T23:14:07.889102] DONE: ./src/Anthropic/Models/Beta/Messages/BetaCodeExecutionToolResultErrorParam.cs -> BetaCodeExecutionToolResultErrorParam.cs_docs.md, BetaCodeExecutionToolResultErrorParam.cs_kw.md (13 keywords)
+[2025-11-18T23:14:07.889389] [161/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaContainer.cs
+[2025-11-18T23:14:07.897352] DONE: ./src/Anthropic/Models/Beta/Messages/BetaContainer.cs -> BetaContainer.cs_docs.md, BetaContainer.cs_kw.md (12 keywords)
+[2025-11-18T23:14:07.897588] [162/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaContainerParams.cs
+[2025-11-18T23:14:07.903054] DONE: ./src/Anthropic/Models/Beta/Messages/BetaContainerParams.cs -> BetaContainerParams.cs_docs.md, BetaContainerParams.cs_kw.md (10 keywords)
+[2025-11-18T23:14:07.903253] [163/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaContainerUploadBlock.cs
+[2025-11-18T23:14:07.910448] DONE: ./src/Anthropic/Models/Beta/Messages/BetaContainerUploadBlock.cs -> BetaContainerUploadBlock.cs_docs.md, BetaContainerUploadBlock.cs_kw.md (13 keywords)
+[2025-11-18T23:14:07.910617] [164/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaContainerUploadBlockParam.cs
+[2025-11-18T23:14:07.919936] DONE: ./src/Anthropic/Models/Beta/Messages/BetaContainerUploadBlockParam.cs -> BetaContainerUploadBlockParam.cs_docs.md, BetaContainerUploadBlockParam.cs_kw.md (13 keywords)
+[2025-11-18T23:14:07.920141] [165/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaContentBlock.cs
+[2025-11-18T23:14:08.000556] DONE: ./src/Anthropic/Models/Beta/Messages/BetaContentBlock.cs -> BetaContentBlock.cs_docs.md, BetaContentBlock.cs_kw.md (29 keywords)
+[2025-11-18T23:14:08.000836] [166/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaContentBlockParam.cs
+[2025-11-18T23:14:08.098351] DONE: ./src/Anthropic/Models/Beta/Messages/BetaContentBlockParam.cs -> BetaContentBlockParam.cs_docs.md, BetaContentBlockParam.cs_kw.md (33 keywords)
+[2025-11-18T23:14:08.098615] [167/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaContentBlockSource.cs
+[2025-11-18T23:14:08.115180] DONE: ./src/Anthropic/Models/Beta/Messages/BetaContentBlockSource.cs -> BetaContentBlockSource.cs_docs.md, BetaContentBlockSource.cs_kw.md (23 keywords)
+[2025-11-18T23:14:08.115471] [168/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaContextManagementConfig.cs
+[2025-11-18T23:14:08.129658] DONE: ./src/Anthropic/Models/Beta/Messages/BetaContextManagementConfig.cs -> BetaContextManagementConfig.cs_docs.md, BetaContextManagementConfig.cs_kw.md (22 keywords)
+[2025-11-18T23:14:08.129898] [169/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaContextManagementResponse.cs
+[2025-11-18T23:14:08.149172] DONE: ./src/Anthropic/Models/Beta/Messages/BetaContextManagementResponse.cs -> BetaContextManagementResponse.cs_docs.md, BetaContextManagementResponse.cs_kw.md (23 keywords)
+[2025-11-18T23:14:08.149427] [170/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaCountTokensContextManagementResponse.cs
+[2025-11-18T23:14:08.153362] DONE: ./src/Anthropic/Models/Beta/Messages/BetaCountTokensContextManagementResponse.cs -> BetaCountTokensContextManagementResponse.cs_docs.md, BetaCountTokensContextManagementResponse.cs_kw.md (12 keywords)
+[2025-11-18T23:14:08.153527] [171/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaDocumentBlock.cs
+[2025-11-18T23:14:08.176103] DONE: ./src/Anthropic/Models/Beta/Messages/BetaDocumentBlock.cs -> BetaDocumentBlock.cs_docs.md, BetaDocumentBlock.cs_kw.md (24 keywords)
+[2025-11-18T23:14:08.176304] [172/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaFileDocumentSource.cs
+[2025-11-18T23:14:08.181088] DONE: ./src/Anthropic/Models/Beta/Messages/BetaFileDocumentSource.cs -> BetaFileDocumentSource.cs_docs.md, BetaFileDocumentSource.cs_kw.md (13 keywords)
+[2025-11-18T23:14:08.181262] [173/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaFileImageSource.cs
+[2025-11-18T23:14:08.185887] DONE: ./src/Anthropic/Models/Beta/Messages/BetaFileImageSource.cs -> BetaFileImageSource.cs_docs.md, BetaFileImageSource.cs_kw.md (13 keywords)
+[2025-11-18T23:14:08.186054] [174/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaImageBlockParam.cs
+[2025-11-18T23:14:08.209796] DONE: ./src/Anthropic/Models/Beta/Messages/BetaImageBlockParam.cs -> BetaImageBlockParam.cs_docs.md, BetaImageBlockParam.cs_kw.md (23 keywords)
+[2025-11-18T23:14:08.210050] [175/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaInputJSONDelta.cs
+[2025-11-18T23:14:08.215242] DONE: ./src/Anthropic/Models/Beta/Messages/BetaInputJSONDelta.cs -> BetaInputJSONDelta.cs_docs.md, BetaInputJSONDelta.cs_kw.md (13 keywords)
+[2025-11-18T23:14:08.215525] [176/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaInputTokensClearAtLeast.cs
+[2025-11-18T23:14:08.220800] DONE: ./src/Anthropic/Models/Beta/Messages/BetaInputTokensClearAtLeast.cs -> BetaInputTokensClearAtLeast.cs_docs.md, BetaInputTokensClearAtLeast.cs_kw.md (13 keywords)
+[2025-11-18T23:14:08.220991] [177/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaInputTokensTrigger.cs
+[2025-11-18T23:14:08.225613] DONE: ./src/Anthropic/Models/Beta/Messages/BetaInputTokensTrigger.cs -> BetaInputTokensTrigger.cs_docs.md, BetaInputTokensTrigger.cs_kw.md (13 keywords)
+[2025-11-18T23:14:08.225775] [178/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaJSONOutputFormat.cs
+[2025-11-18T23:14:08.230679] DONE: ./src/Anthropic/Models/Beta/Messages/BetaJSONOutputFormat.cs -> BetaJSONOutputFormat.cs_docs.md, BetaJSONOutputFormat.cs_kw.md (13 keywords)
+[2025-11-18T23:14:08.230867] [179/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaMCPToolResultBlock.cs
+[2025-11-18T23:14:08.251202] DONE: ./src/Anthropic/Models/Beta/Messages/BetaMCPToolResultBlock.cs -> BetaMCPToolResultBlock.cs_docs.md, BetaMCPToolResultBlock.cs_kw.md (23 keywords)
+[2025-11-18T23:14:08.251480] [180/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaMCPToolUseBlock.cs
+[2025-11-18T23:14:08.260213] DONE: ./src/Anthropic/Models/Beta/Messages/BetaMCPToolUseBlock.cs -> BetaMCPToolUseBlock.cs_docs.md, BetaMCPToolUseBlock.cs_kw.md (13 keywords)
+[2025-11-18T23:14:08.260408] [181/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaMCPToolUseBlockParam.cs
+[2025-11-18T23:14:08.269620] DONE: ./src/Anthropic/Models/Beta/Messages/BetaMCPToolUseBlockParam.cs -> BetaMCPToolUseBlockParam.cs_docs.md, BetaMCPToolUseBlockParam.cs_kw.md (13 keywords)
+[2025-11-18T23:14:08.269852] [182/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaMemoryTool20250818.cs
+[2025-11-18T23:14:08.276442] DONE: ./src/Anthropic/Models/Beta/Messages/BetaMemoryTool20250818.cs -> BetaMemoryTool20250818.cs_docs.md, BetaMemoryTool20250818.cs_kw.md (14 keywords)
+[2025-11-18T23:14:08.276601] [183/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaMemoryTool20250818Command.cs
+[2025-11-18T23:14:08.306784] DONE: ./src/Anthropic/Models/Beta/Messages/BetaMemoryTool20250818Command.cs -> BetaMemoryTool20250818Command.cs_docs.md, BetaMemoryTool20250818Command.cs_kw.md (22 keywords)
+[2025-11-18T23:14:08.307032] [184/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaMemoryTool20250818CreateCommand.cs
+[2025-11-18T23:14:08.314059] DONE: ./src/Anthropic/Models/Beta/Messages/BetaMemoryTool20250818CreateCommand.cs -> BetaMemoryTool20250818CreateCommand.cs_docs.md, BetaMemoryTool20250818CreateCommand.cs_kw.md (13 keywords)
+[2025-11-18T23:14:08.314405] [185/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaMemoryTool20250818DeleteCommand.cs
+[2025-11-18T23:14:08.320007] DONE: ./src/Anthropic/Models/Beta/Messages/BetaMemoryTool20250818DeleteCommand.cs -> BetaMemoryTool20250818DeleteCommand.cs_docs.md, BetaMemoryTool20250818DeleteCommand.cs_kw.md (13 keywords)
+[2025-11-18T23:14:08.320274] [186/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaMemoryTool20250818InsertCommand.cs
+[2025-11-18T23:14:08.329220] DONE: ./src/Anthropic/Models/Beta/Messages/BetaMemoryTool20250818InsertCommand.cs -> BetaMemoryTool20250818InsertCommand.cs_docs.md, BetaMemoryTool20250818InsertCommand.cs_kw.md (13 keywords)
+[2025-11-18T23:14:08.329491] [187/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaMemoryTool20250818RenameCommand.cs
+[2025-11-18T23:14:08.336087] DONE: ./src/Anthropic/Models/Beta/Messages/BetaMemoryTool20250818RenameCommand.cs -> BetaMemoryTool20250818RenameCommand.cs_docs.md, BetaMemoryTool20250818RenameCommand.cs_kw.md (13 keywords)
+[2025-11-18T23:14:08.336293] [188/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaMemoryTool20250818StrReplaceCommand.cs
+[2025-11-18T23:14:08.344006] DONE: ./src/Anthropic/Models/Beta/Messages/BetaMemoryTool20250818StrReplaceCommand.cs -> BetaMemoryTool20250818StrReplaceCommand.cs_docs.md, BetaMemoryTool20250818StrReplaceCommand.cs_kw.md (13 keywords)
+[2025-11-18T23:14:08.344159] [189/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaMemoryTool20250818ViewCommand.cs
+[2025-11-18T23:14:08.350009] DONE: ./src/Anthropic/Models/Beta/Messages/BetaMemoryTool20250818ViewCommand.cs -> BetaMemoryTool20250818ViewCommand.cs_docs.md, BetaMemoryTool20250818ViewCommand.cs_kw.md (13 keywords)
+[2025-11-18T23:14:08.350231] [190/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaMessage.cs
+[2025-11-18T23:14:08.367718] DONE: ./src/Anthropic/Models/Beta/Messages/BetaMessage.cs -> BetaMessage.cs_docs.md, BetaMessage.cs_kw.md (15 keywords)
+[2025-11-18T23:14:08.367994] [191/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaMessageDeltaUsage.cs
+[2025-11-18T23:14:08.374692] DONE: ./src/Anthropic/Models/Beta/Messages/BetaMessageDeltaUsage.cs -> BetaMessageDeltaUsage.cs_docs.md, BetaMessageDeltaUsage.cs_kw.md (12 keywords)
+[2025-11-18T23:14:08.374905] [192/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaMessageParam.cs
+[2025-11-18T23:14:08.392782] DONE: ./src/Anthropic/Models/Beta/Messages/BetaMessageParam.cs -> BetaMessageParam.cs_docs.md, BetaMessageParam.cs_kw.md (25 keywords)
+[2025-11-18T23:14:08.393057] [193/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaMessageTokensCount.cs
+[2025-11-18T23:14:08.397295] DONE: ./src/Anthropic/Models/Beta/Messages/BetaMessageTokensCount.cs -> BetaMessageTokensCount.cs_docs.md, BetaMessageTokensCount.cs_kw.md (12 keywords)
+[2025-11-18T23:14:08.397533] [194/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaMetadata.cs
+[2025-11-18T23:14:08.400574] DONE: ./src/Anthropic/Models/Beta/Messages/BetaMetadata.cs -> BetaMetadata.cs_docs.md, BetaMetadata.cs_kw.md (10 keywords)
+[2025-11-18T23:14:08.400727] [195/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaPlainTextSource.cs
+[2025-11-18T23:14:08.406757] DONE: ./src/Anthropic/Models/Beta/Messages/BetaPlainTextSource.cs -> BetaPlainTextSource.cs_docs.md, BetaPlainTextSource.cs_kw.md (14 keywords)
+[2025-11-18T23:14:08.406969] [196/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaRawContentBlockDelta.cs
+[2025-11-18T23:14:08.428487] DONE: ./src/Anthropic/Models/Beta/Messages/BetaRawContentBlockDelta.cs -> BetaRawContentBlockDelta.cs_docs.md, BetaRawContentBlockDelta.cs_kw.md (21 keywords)
+[2025-11-18T23:14:08.428685] [197/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaRawContentBlockDeltaEvent.cs
+[2025-11-18T23:14:08.435785] DONE: ./src/Anthropic/Models/Beta/Messages/BetaRawContentBlockDeltaEvent.cs -> BetaRawContentBlockDeltaEvent.cs_docs.md, BetaRawContentBlockDeltaEvent.cs_kw.md (13 keywords)
+[2025-11-18T23:14:08.436027] [198/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaRawContentBlockStartEvent.cs
+[2025-11-18T23:14:08.514019] DONE: ./src/Anthropic/Models/Beta/Messages/BetaRawContentBlockStartEvent.cs -> BetaRawContentBlockStartEvent.cs_docs.md, BetaRawContentBlockStartEvent.cs_kw.md (33 keywords)
+[2025-11-18T23:14:08.514336] [199/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaRawContentBlockStopEvent.cs
+[2025-11-18T23:14:08.520310] DONE: ./src/Anthropic/Models/Beta/Messages/BetaRawContentBlockStopEvent.cs -> BetaRawContentBlockStopEvent.cs_docs.md, BetaRawContentBlockStopEvent.cs_kw.md (13 keywords)
+[2025-11-18T23:14:08.520490] [200/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaRawMessageDeltaEvent.cs
+[2025-11-18T23:14:08.529824] DONE: ./src/Anthropic/Models/Beta/Messages/BetaRawMessageDeltaEvent.cs -> BetaRawMessageDeltaEvent.cs_docs.md, BetaRawMessageDeltaEvent.cs_kw.md (14 keywords)
+[2025-11-18T23:14:08.532112] Progress checkpoint: 200/438 files processed
+[2025-11-18T23:14:08.532308] [201/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaRawMessageStartEvent.cs
+[2025-11-18T23:14:08.537167] DONE: ./src/Anthropic/Models/Beta/Messages/BetaRawMessageStartEvent.cs -> BetaRawMessageStartEvent.cs_docs.md, BetaRawMessageStartEvent.cs_kw.md (13 keywords)
+[2025-11-18T23:14:08.537373] [202/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaRawMessageStopEvent.cs
+[2025-11-18T23:14:08.541658] DONE: ./src/Anthropic/Models/Beta/Messages/BetaRawMessageStopEvent.cs -> BetaRawMessageStopEvent.cs_docs.md, BetaRawMessageStopEvent.cs_kw.md (13 keywords)
+[2025-11-18T23:14:08.541820] [203/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaRawMessageStreamEvent.cs
+[2025-11-18T23:14:08.567539] DONE: ./src/Anthropic/Models/Beta/Messages/BetaRawMessageStreamEvent.cs -> BetaRawMessageStreamEvent.cs_docs.md, BetaRawMessageStreamEvent.cs_kw.md (22 keywords)
+[2025-11-18T23:14:08.567738] [204/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaRedactedThinkingBlock.cs
+[2025-11-18T23:14:08.573048] DONE: ./src/Anthropic/Models/Beta/Messages/BetaRedactedThinkingBlock.cs -> BetaRedactedThinkingBlock.cs_docs.md, BetaRedactedThinkingBlock.cs_kw.md (13 keywords)
+[2025-11-18T23:14:08.573282] [205/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaRedactedThinkingBlockParam.cs
+[2025-11-18T23:14:08.578464] DONE: ./src/Anthropic/Models/Beta/Messages/BetaRedactedThinkingBlockParam.cs -> BetaRedactedThinkingBlockParam.cs_docs.md, BetaRedactedThinkingBlockParam.cs_kw.md (13 keywords)
+[2025-11-18T23:14:08.578608] [206/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaRequestDocumentBlock.cs
+[2025-11-18T23:14:08.618287] DONE: ./src/Anthropic/Models/Beta/Messages/BetaRequestDocumentBlock.cs -> BetaRequestDocumentBlock.cs_docs.md, BetaRequestDocumentBlock.cs_kw.md (25 keywords)
+[2025-11-18T23:14:08.618587] [207/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaRequestMCPServerToolConfiguration.cs
+[2025-11-18T23:14:08.622223] DONE: ./src/Anthropic/Models/Beta/Messages/BetaRequestMCPServerToolConfiguration.cs -> BetaRequestMCPServerToolConfiguration.cs_docs.md, BetaRequestMCPServerToolConfiguration.cs_kw.md (10 keywords)
+[2025-11-18T23:14:08.622442] [208/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaRequestMCPServerURLDefinition.cs
+[2025-11-18T23:14:08.629570] DONE: ./src/Anthropic/Models/Beta/Messages/BetaRequestMCPServerURLDefinition.cs -> BetaRequestMCPServerURLDefinition.cs_docs.md, BetaRequestMCPServerURLDefinition.cs_kw.md (13 keywords)
+[2025-11-18T23:14:08.629733] [209/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaRequestMCPToolResultBlockParam.cs
+[2025-11-18T23:14:08.651824] DONE: ./src/Anthropic/Models/Beta/Messages/BetaRequestMCPToolResultBlockParam.cs -> BetaRequestMCPToolResultBlockParam.cs_docs.md, BetaRequestMCPToolResultBlockParam.cs_kw.md (23 keywords)
+[2025-11-18T23:14:08.652118] [210/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaSearchResultBlockParam.cs
+[2025-11-18T23:14:08.660950] DONE: ./src/Anthropic/Models/Beta/Messages/BetaSearchResultBlockParam.cs -> BetaSearchResultBlockParam.cs_docs.md, BetaSearchResultBlockParam.cs_kw.md (13 keywords)
+[2025-11-18T23:14:08.661202] [211/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaServerToolUsage.cs
+[2025-11-18T23:14:08.666177] DONE: ./src/Anthropic/Models/Beta/Messages/BetaServerToolUsage.cs -> BetaServerToolUsage.cs_docs.md, BetaServerToolUsage.cs_kw.md (12 keywords)
+[2025-11-18T23:14:08.666437] [212/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaServerToolUseBlock.cs
+[2025-11-18T23:14:08.678205] DONE: ./src/Anthropic/Models/Beta/Messages/BetaServerToolUseBlock.cs -> BetaServerToolUseBlock.cs_docs.md, BetaServerToolUseBlock.cs_kw.md (17 keywords)
+[2025-11-18T23:14:08.678382] [213/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaServerToolUseBlockParam.cs
+[2025-11-18T23:14:08.692708] DONE: ./src/Anthropic/Models/Beta/Messages/BetaServerToolUseBlockParam.cs -> BetaServerToolUseBlockParam.cs_docs.md, BetaServerToolUseBlockParam.cs_kw.md (17 keywords)
+[2025-11-18T23:14:08.692937] [214/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaSignatureDelta.cs
+[2025-11-18T23:14:08.697828] DONE: ./src/Anthropic/Models/Beta/Messages/BetaSignatureDelta.cs -> BetaSignatureDelta.cs_docs.md, BetaSignatureDelta.cs_kw.md (13 keywords)
+[2025-11-18T23:14:08.697989] [215/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaSkill.cs
+[2025-11-18T23:14:08.706736] DONE: ./src/Anthropic/Models/Beta/Messages/BetaSkill.cs -> BetaSkill.cs_docs.md, BetaSkill.cs_kw.md (15 keywords)
+[2025-11-18T23:14:08.706908] [216/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaSkillParams.cs
+[2025-11-18T23:14:08.716183] DONE: ./src/Anthropic/Models/Beta/Messages/BetaSkillParams.cs -> BetaSkillParams.cs_docs.md, BetaSkillParams.cs_kw.md (16 keywords)
+[2025-11-18T23:14:08.716370] [217/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaStopReason.cs
+[2025-11-18T23:14:08.719449] DONE: ./src/Anthropic/Models/Beta/Messages/BetaStopReason.cs -> BetaStopReason.cs_docs.md, BetaStopReason.cs_kw.md (9 keywords)
+[2025-11-18T23:14:08.719608] [218/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaTextBlock.cs
+[2025-11-18T23:14:08.725066] DONE: ./src/Anthropic/Models/Beta/Messages/BetaTextBlock.cs -> BetaTextBlock.cs_docs.md, BetaTextBlock.cs_kw.md (13 keywords)
+[2025-11-18T23:14:08.725277] [219/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaTextBlockParam.cs
+[2025-11-18T23:14:08.731491] DONE: ./src/Anthropic/Models/Beta/Messages/BetaTextBlockParam.cs -> BetaTextBlockParam.cs_docs.md, BetaTextBlockParam.cs_kw.md (13 keywords)
+[2025-11-18T23:14:08.731704] [220/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaTextCitation.cs
+[2025-11-18T23:14:08.762282] DONE: ./src/Anthropic/Models/Beta/Messages/BetaTextCitation.cs -> BetaTextCitation.cs_docs.md, BetaTextCitation.cs_kw.md (22 keywords)
+[2025-11-18T23:14:08.762610] [221/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaTextCitationParam.cs
+[2025-11-18T23:14:08.793136] DONE: ./src/Anthropic/Models/Beta/Messages/BetaTextCitationParam.cs -> BetaTextCitationParam.cs_docs.md, BetaTextCitationParam.cs_kw.md (22 keywords)
+[2025-11-18T23:14:08.793406] [222/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaTextDelta.cs
+[2025-11-18T23:14:08.798559] DONE: ./src/Anthropic/Models/Beta/Messages/BetaTextDelta.cs -> BetaTextDelta.cs_docs.md, BetaTextDelta.cs_kw.md (13 keywords)
+[2025-11-18T23:14:08.798787] [223/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaTextEditorCodeExecutionCreateResultBlock.cs
+[2025-11-18T23:14:08.803963] DONE: ./src/Anthropic/Models/Beta/Messages/BetaTextEditorCodeExecutionCreateResultBlock.cs -> BetaTextEditorCodeExecutionCreateResultBlock.cs_docs.md, BetaTextEditorCodeExecutionCreateResultBlock.cs_kw.md (13 keywords)
+[2025-11-18T23:14:08.804116] [224/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaTextEditorCodeExecutionCreateResultBlockParam.cs
+[2025-11-18T23:14:08.809271] DONE: ./src/Anthropic/Models/Beta/Messages/BetaTextEditorCodeExecutionCreateResultBlockParam.cs -> BetaTextEditorCodeExecutionCreateResultBlockParam.cs_docs.md, BetaTextEditorCodeExecutionCreateResultBlockParam.cs_kw.md (13 keywords)
+[2025-11-18T23:14:08.809546] [225/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaTextEditorCodeExecutionStrReplaceResultBlock.cs
+[2025-11-18T23:14:08.816975] DONE: ./src/Anthropic/Models/Beta/Messages/BetaTextEditorCodeExecutionStrReplaceResultBlock.cs -> BetaTextEditorCodeExecutionStrReplaceResultBlock.cs_docs.md, BetaTextEditorCodeExecutionStrReplaceResultBlock.cs_kw.md (13 keywords)
+[2025-11-18T23:14:08.817165] [226/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaTextEditorCodeExecutionStrReplaceResultBlockParam.cs
+[2025-11-18T23:14:08.824304] DONE: ./src/Anthropic/Models/Beta/Messages/BetaTextEditorCodeExecutionStrReplaceResultBlockParam.cs -> BetaTextEditorCodeExecutionStrReplaceResultBlockParam.cs_docs.md, BetaTextEditorCodeExecutionStrReplaceResultBlockParam.cs_kw.md (13 keywords)
+[2025-11-18T23:14:08.824480] [227/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaTextEditorCodeExecutionToolResultBlock.cs
+[2025-11-18T23:14:08.854182] DONE: ./src/Anthropic/Models/Beta/Messages/BetaTextEditorCodeExecutionToolResultBlock.cs -> BetaTextEditorCodeExecutionToolResultBlock.cs_docs.md, BetaTextEditorCodeExecutionToolResultBlock.cs_kw.md (24 keywords)
+[2025-11-18T23:14:08.854476] [228/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaTextEditorCodeExecutionToolResultBlockParam.cs
+[2025-11-18T23:14:08.887450] DONE: ./src/Anthropic/Models/Beta/Messages/BetaTextEditorCodeExecutionToolResultBlockParam.cs -> BetaTextEditorCodeExecutionToolResultBlockParam.cs_docs.md, BetaTextEditorCodeExecutionToolResultBlockParam.cs_kw.md (24 keywords)
+[2025-11-18T23:14:08.887672] [229/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaTextEditorCodeExecutionToolResultError.cs
+[2025-11-18T23:14:08.898733] DONE: ./src/Anthropic/Models/Beta/Messages/BetaTextEditorCodeExecutionToolResultError.cs -> BetaTextEditorCodeExecutionToolResultError.cs_docs.md, BetaTextEditorCodeExecutionToolResultError.cs_kw.md (17 keywords)
+[2025-11-18T23:14:08.898935] [230/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaTextEditorCodeExecutionToolResultErrorParam.cs
+[2025-11-18T23:14:08.909824] DONE: ./src/Anthropic/Models/Beta/Messages/BetaTextEditorCodeExecutionToolResultErrorParam.cs -> BetaTextEditorCodeExecutionToolResultErrorParam.cs_docs.md, BetaTextEditorCodeExecutionToolResultErrorParam.cs_kw.md (17 keywords)
+[2025-11-18T23:14:08.910077] [231/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaTextEditorCodeExecutionViewResultBlock.cs
+[2025-11-18T23:14:08.922973] DONE: ./src/Anthropic/Models/Beta/Messages/BetaTextEditorCodeExecutionViewResultBlock.cs -> BetaTextEditorCodeExecutionViewResultBlock.cs_docs.md, BetaTextEditorCodeExecutionViewResultBlock.cs_kw.md (17 keywords)
+[2025-11-18T23:14:08.923156] [232/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaTextEditorCodeExecutionViewResultBlockParam.cs
+[2025-11-18T23:14:08.937007] DONE: ./src/Anthropic/Models/Beta/Messages/BetaTextEditorCodeExecutionViewResultBlockParam.cs -> BetaTextEditorCodeExecutionViewResultBlockParam.cs_docs.md, BetaTextEditorCodeExecutionViewResultBlockParam.cs_kw.md (17 keywords)
+[2025-11-18T23:14:08.937234] [233/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaThinkingBlock.cs
+[2025-11-18T23:14:08.943103] DONE: ./src/Anthropic/Models/Beta/Messages/BetaThinkingBlock.cs -> BetaThinkingBlock.cs_docs.md, BetaThinkingBlock.cs_kw.md (13 keywords)
+[2025-11-18T23:14:08.943382] [234/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaThinkingBlockParam.cs
+[2025-11-18T23:14:08.949245] DONE: ./src/Anthropic/Models/Beta/Messages/BetaThinkingBlockParam.cs -> BetaThinkingBlockParam.cs_docs.md, BetaThinkingBlockParam.cs_kw.md (13 keywords)
+[2025-11-18T23:14:08.949410] [235/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaThinkingConfigDisabled.cs
+[2025-11-18T23:14:08.953401] DONE: ./src/Anthropic/Models/Beta/Messages/BetaThinkingConfigDisabled.cs -> BetaThinkingConfigDisabled.cs_docs.md, BetaThinkingConfigDisabled.cs_kw.md (13 keywords)
+[2025-11-18T23:14:08.953573] [236/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaThinkingConfigEnabled.cs
+[2025-11-18T23:14:08.959636] DONE: ./src/Anthropic/Models/Beta/Messages/BetaThinkingConfigEnabled.cs -> BetaThinkingConfigEnabled.cs_docs.md, BetaThinkingConfigEnabled.cs_kw.md (13 keywords)
+[2025-11-18T23:14:08.959942] [237/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaThinkingConfigParam.cs
+[2025-11-18T23:14:08.971923] DONE: ./src/Anthropic/Models/Beta/Messages/BetaThinkingConfigParam.cs -> BetaThinkingConfigParam.cs_docs.md, BetaThinkingConfigParam.cs_kw.md (18 keywords)
+[2025-11-18T23:14:08.972079] [238/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaThinkingDelta.cs
+[2025-11-18T23:14:08.976823] DONE: ./src/Anthropic/Models/Beta/Messages/BetaThinkingDelta.cs -> BetaThinkingDelta.cs_docs.md, BetaThinkingDelta.cs_kw.md (13 keywords)
+[2025-11-18T23:14:08.976977] [239/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaThinkingTurns.cs
+[2025-11-18T23:14:08.981438] DONE: ./src/Anthropic/Models/Beta/Messages/BetaThinkingTurns.cs -> BetaThinkingTurns.cs_docs.md, BetaThinkingTurns.cs_kw.md (13 keywords)
+[2025-11-18T23:14:08.981684] [240/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaTool.cs
+[2025-11-18T23:14:08.999005] DONE: ./src/Anthropic/Models/Beta/Messages/BetaTool.cs -> BetaTool.cs_docs.md, BetaTool.cs_kw.md (18 keywords)
+[2025-11-18T23:14:08.999175] [241/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaToolBash20241022.cs
+[2025-11-18T23:14:09.005450] DONE: ./src/Anthropic/Models/Beta/Messages/BetaToolBash20241022.cs -> BetaToolBash20241022.cs_docs.md, BetaToolBash20241022.cs_kw.md (14 keywords)
+[2025-11-18T23:14:09.005610] [242/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaToolBash20250124.cs
+[2025-11-18T23:14:09.011677] DONE: ./src/Anthropic/Models/Beta/Messages/BetaToolBash20250124.cs -> BetaToolBash20250124.cs_docs.md, BetaToolBash20250124.cs_kw.md (14 keywords)
+[2025-11-18T23:14:09.011867] [243/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaToolChoice.cs
+[2025-11-18T23:14:09.028863] DONE: ./src/Anthropic/Models/Beta/Messages/BetaToolChoice.cs -> BetaToolChoice.cs_docs.md, BetaToolChoice.cs_kw.md (20 keywords)
+[2025-11-18T23:14:09.029035] [244/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaToolChoiceAny.cs
+[2025-11-18T23:14:09.033792] DONE: ./src/Anthropic/Models/Beta/Messages/BetaToolChoiceAny.cs -> BetaToolChoiceAny.cs_docs.md, BetaToolChoiceAny.cs_kw.md (13 keywords)
+[2025-11-18T23:14:09.034027] [245/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaToolChoiceAuto.cs
+[2025-11-18T23:14:09.038786] DONE: ./src/Anthropic/Models/Beta/Messages/BetaToolChoiceAuto.cs -> BetaToolChoiceAuto.cs_docs.md, BetaToolChoiceAuto.cs_kw.md (13 keywords)
+[2025-11-18T23:14:09.039030] [246/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaToolChoiceNone.cs
+[2025-11-18T23:14:09.042652] DONE: ./src/Anthropic/Models/Beta/Messages/BetaToolChoiceNone.cs -> BetaToolChoiceNone.cs_docs.md, BetaToolChoiceNone.cs_kw.md (13 keywords)
+[2025-11-18T23:14:09.042829] [247/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaToolChoiceTool.cs
+[2025-11-18T23:14:09.048215] DONE: ./src/Anthropic/Models/Beta/Messages/BetaToolChoiceTool.cs -> BetaToolChoiceTool.cs_docs.md, BetaToolChoiceTool.cs_kw.md (13 keywords)
+[2025-11-18T23:14:09.048415] [248/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaToolComputerUse20241022.cs
+[2025-11-18T23:14:09.057245] DONE: ./src/Anthropic/Models/Beta/Messages/BetaToolComputerUse20241022.cs -> BetaToolComputerUse20241022.cs_docs.md, BetaToolComputerUse20241022.cs_kw.md (14 keywords)
+[2025-11-18T23:14:09.057434] [249/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaToolComputerUse20250124.cs
+[2025-11-18T23:14:09.066594] DONE: ./src/Anthropic/Models/Beta/Messages/BetaToolComputerUse20250124.cs -> BetaToolComputerUse20250124.cs_docs.md, BetaToolComputerUse20250124.cs_kw.md (14 keywords)
+[2025-11-18T23:14:09.066764] [250/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaToolResultBlockParam.cs
+[2025-11-18T23:14:09.110352] DONE: ./src/Anthropic/Models/Beta/Messages/BetaToolResultBlockParam.cs -> BetaToolResultBlockParam.cs_docs.md, BetaToolResultBlockParam.cs_kw.md (29 keywords)
+[2025-11-18T23:14:09.113306] Progress checkpoint: 250/438 files processed
+[2025-11-18T23:14:09.113526] [251/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaToolTextEditor20241022.cs
+[2025-11-18T23:14:09.119889] DONE: ./src/Anthropic/Models/Beta/Messages/BetaToolTextEditor20241022.cs -> BetaToolTextEditor20241022.cs_docs.md, BetaToolTextEditor20241022.cs_kw.md (14 keywords)
+[2025-11-18T23:14:09.120071] [252/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaToolTextEditor20250124.cs
+[2025-11-18T23:14:09.126349] DONE: ./src/Anthropic/Models/Beta/Messages/BetaToolTextEditor20250124.cs -> BetaToolTextEditor20250124.cs_docs.md, BetaToolTextEditor20250124.cs_kw.md (14 keywords)
+[2025-11-18T23:14:09.126555] [253/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaToolTextEditor20250429.cs
+[2025-11-18T23:14:09.132920] DONE: ./src/Anthropic/Models/Beta/Messages/BetaToolTextEditor20250429.cs -> BetaToolTextEditor20250429.cs_docs.md, BetaToolTextEditor20250429.cs_kw.md (14 keywords)
+[2025-11-18T23:14:09.133137] [254/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaToolTextEditor20250728.cs
+[2025-11-18T23:14:09.140419] DONE: ./src/Anthropic/Models/Beta/Messages/BetaToolTextEditor20250728.cs -> BetaToolTextEditor20250728.cs_docs.md, BetaToolTextEditor20250728.cs_kw.md (14 keywords)
+[2025-11-18T23:14:09.140630] [255/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaToolUnion.cs
+[2025-11-18T23:14:09.201083] DONE: ./src/Anthropic/Models/Beta/Messages/BetaToolUnion.cs -> BetaToolUnion.cs_docs.md, BetaToolUnion.cs_kw.md (29 keywords)
+[2025-11-18T23:14:09.201305] [256/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaToolUseBlock.cs
+[2025-11-18T23:14:09.208497] DONE: ./src/Anthropic/Models/Beta/Messages/BetaToolUseBlock.cs -> BetaToolUseBlock.cs_docs.md, BetaToolUseBlock.cs_kw.md (13 keywords)
+[2025-11-18T23:14:09.208682] [257/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaToolUseBlockParam.cs
+[2025-11-18T23:14:09.216365] DONE: ./src/Anthropic/Models/Beta/Messages/BetaToolUseBlockParam.cs -> BetaToolUseBlockParam.cs_docs.md, BetaToolUseBlockParam.cs_kw.md (13 keywords)
+[2025-11-18T23:14:09.216578] [258/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaToolUsesKeep.cs
+[2025-11-18T23:14:09.220869] DONE: ./src/Anthropic/Models/Beta/Messages/BetaToolUsesKeep.cs -> BetaToolUsesKeep.cs_docs.md, BetaToolUsesKeep.cs_kw.md (13 keywords)
+[2025-11-18T23:14:09.221099] [259/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaToolUsesTrigger.cs
+[2025-11-18T23:14:09.225373] DONE: ./src/Anthropic/Models/Beta/Messages/BetaToolUsesTrigger.cs -> BetaToolUsesTrigger.cs_docs.md, BetaToolUsesTrigger.cs_kw.md (13 keywords)
+[2025-11-18T23:14:09.225515] [260/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaURLImageSource.cs
+[2025-11-18T23:14:09.229931] DONE: ./src/Anthropic/Models/Beta/Messages/BetaURLImageSource.cs -> BetaURLImageSource.cs_docs.md, BetaURLImageSource.cs_kw.md (13 keywords)
+[2025-11-18T23:14:09.230084] [261/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaURLPDFSource.cs
+[2025-11-18T23:14:09.234655] DONE: ./src/Anthropic/Models/Beta/Messages/BetaURLPDFSource.cs -> BetaURLPDFSource.cs_docs.md, BetaURLPDFSource.cs_kw.md (13 keywords)
+[2025-11-18T23:14:09.234831] [262/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaUsage.cs
+[2025-11-18T23:14:09.248130] DONE: ./src/Anthropic/Models/Beta/Messages/BetaUsage.cs -> BetaUsage.cs_docs.md, BetaUsage.cs_kw.md (16 keywords)
+[2025-11-18T23:14:09.248328] [263/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaWebFetchBlock.cs
+[2025-11-18T23:14:09.254745] DONE: ./src/Anthropic/Models/Beta/Messages/BetaWebFetchBlock.cs -> BetaWebFetchBlock.cs_docs.md, BetaWebFetchBlock.cs_kw.md (13 keywords)
+[2025-11-18T23:14:09.254963] [264/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaWebFetchBlockParam.cs
+[2025-11-18T23:14:09.261721] DONE: ./src/Anthropic/Models/Beta/Messages/BetaWebFetchBlockParam.cs -> BetaWebFetchBlockParam.cs_docs.md, BetaWebFetchBlockParam.cs_kw.md (13 keywords)
+[2025-11-18T23:14:09.261874] [265/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaWebFetchTool20250910.cs
+[2025-11-18T23:14:09.272802] DONE: ./src/Anthropic/Models/Beta/Messages/BetaWebFetchTool20250910.cs -> BetaWebFetchTool20250910.cs_docs.md, BetaWebFetchTool20250910.cs_kw.md (14 keywords)
+[2025-11-18T23:14:09.273041] [266/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaWebFetchToolResultBlock.cs
+[2025-11-18T23:14:09.294780] DONE: ./src/Anthropic/Models/Beta/Messages/BetaWebFetchToolResultBlock.cs -> BetaWebFetchToolResultBlock.cs_docs.md, BetaWebFetchToolResultBlock.cs_kw.md (22 keywords)
+[2025-11-18T23:14:09.295071] [267/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaWebFetchToolResultBlockParam.cs
+[2025-11-18T23:14:09.317451] DONE: ./src/Anthropic/Models/Beta/Messages/BetaWebFetchToolResultBlockParam.cs -> BetaWebFetchToolResultBlockParam.cs_docs.md, BetaWebFetchToolResultBlockParam.cs_kw.md (22 keywords)
+[2025-11-18T23:14:09.317750] [268/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaWebFetchToolResultErrorBlock.cs
+[2025-11-18T23:14:09.322921] DONE: ./src/Anthropic/Models/Beta/Messages/BetaWebFetchToolResultErrorBlock.cs -> BetaWebFetchToolResultErrorBlock.cs_docs.md, BetaWebFetchToolResultErrorBlock.cs_kw.md (13 keywords)
+[2025-11-18T23:14:09.323096] [269/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaWebFetchToolResultErrorBlockParam.cs
+[2025-11-18T23:14:09.328097] DONE: ./src/Anthropic/Models/Beta/Messages/BetaWebFetchToolResultErrorBlockParam.cs -> BetaWebFetchToolResultErrorBlockParam.cs_docs.md, BetaWebFetchToolResultErrorBlockParam.cs_kw.md (13 keywords)
+[2025-11-18T23:14:09.328302] [270/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaWebFetchToolResultErrorCode.cs
+[2025-11-18T23:14:09.331969] DONE: ./src/Anthropic/Models/Beta/Messages/BetaWebFetchToolResultErrorCode.cs -> BetaWebFetchToolResultErrorCode.cs_docs.md, BetaWebFetchToolResultErrorCode.cs_kw.md (9 keywords)
+[2025-11-18T23:14:09.332140] [271/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaWebSearchResultBlock.cs
+[2025-11-18T23:14:09.340135] DONE: ./src/Anthropic/Models/Beta/Messages/BetaWebSearchResultBlock.cs -> BetaWebSearchResultBlock.cs_docs.md, BetaWebSearchResultBlock.cs_kw.md (13 keywords)
+[2025-11-18T23:14:09.340345] [272/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaWebSearchResultBlockParam.cs
+[2025-11-18T23:14:09.347985] DONE: ./src/Anthropic/Models/Beta/Messages/BetaWebSearchResultBlockParam.cs -> BetaWebSearchResultBlockParam.cs_docs.md, BetaWebSearchResultBlockParam.cs_kw.md (13 keywords)
+[2025-11-18T23:14:09.348208] [273/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaWebSearchTool20250305.cs
+[2025-11-18T23:14:09.361134] DONE: ./src/Anthropic/Models/Beta/Messages/BetaWebSearchTool20250305.cs -> BetaWebSearchTool20250305.cs_docs.md, BetaWebSearchTool20250305.cs_kw.md (15 keywords)
+[2025-11-18T23:14:09.361349] [274/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaWebSearchToolRequestError.cs
+[2025-11-18T23:14:09.366080] DONE: ./src/Anthropic/Models/Beta/Messages/BetaWebSearchToolRequestError.cs -> BetaWebSearchToolRequestError.cs_docs.md, BetaWebSearchToolRequestError.cs_kw.md (13 keywords)
+[2025-11-18T23:14:09.366248] [275/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaWebSearchToolResultBlock.cs
+[2025-11-18T23:14:09.372657] DONE: ./src/Anthropic/Models/Beta/Messages/BetaWebSearchToolResultBlock.cs -> BetaWebSearchToolResultBlock.cs_docs.md, BetaWebSearchToolResultBlock.cs_kw.md (13 keywords)
+[2025-11-18T23:14:09.372886] [276/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaWebSearchToolResultBlockContent.cs
+[2025-11-18T23:14:09.381448] DONE: ./src/Anthropic/Models/Beta/Messages/BetaWebSearchToolResultBlockContent.cs -> BetaWebSearchToolResultBlockContent.cs_docs.md, BetaWebSearchToolResultBlockContent.cs_kw.md (18 keywords)
+[2025-11-18T23:14:09.381651] [277/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaWebSearchToolResultBlockParam.cs
+[2025-11-18T23:14:09.388683] DONE: ./src/Anthropic/Models/Beta/Messages/BetaWebSearchToolResultBlockParam.cs -> BetaWebSearchToolResultBlockParam.cs_docs.md, BetaWebSearchToolResultBlockParam.cs_kw.md (13 keywords)
+[2025-11-18T23:14:09.388894] [278/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaWebSearchToolResultBlockParamContent.cs
+[2025-11-18T23:14:09.398036] DONE: ./src/Anthropic/Models/Beta/Messages/BetaWebSearchToolResultBlockParamContent.cs -> BetaWebSearchToolResultBlockParamContent.cs_docs.md, BetaWebSearchToolResultBlockParamContent.cs_kw.md (18 keywords)
+[2025-11-18T23:14:09.398190] [279/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaWebSearchToolResultError.cs
+[2025-11-18T23:14:09.403200] DONE: ./src/Anthropic/Models/Beta/Messages/BetaWebSearchToolResultError.cs -> BetaWebSearchToolResultError.cs_docs.md, BetaWebSearchToolResultError.cs_kw.md (13 keywords)
+[2025-11-18T23:14:09.403422] [280/438] Processing: ./src/Anthropic/Models/Beta/Messages/BetaWebSearchToolResultErrorCode.cs
+[2025-11-18T23:14:09.406938] DONE: ./src/Anthropic/Models/Beta/Messages/BetaWebSearchToolResultErrorCode.cs -> BetaWebSearchToolResultErrorCode.cs_docs.md, BetaWebSearchToolResultErrorCode.cs_kw.md (9 keywords)
+[2025-11-18T23:14:09.407187] [281/438] Processing: ./src/Anthropic/Models/Beta/Messages/MessageBetaContentBlockSourceContent.cs
+[2025-11-18T23:14:09.418800] DONE: ./src/Anthropic/Models/Beta/Messages/MessageBetaContentBlockSourceContent.cs -> MessageBetaContentBlockSourceContent.cs_docs.md, MessageBetaContentBlockSourceContent.cs_kw.md (18 keywords)
+[2025-11-18T23:14:09.418981] [282/438] Processing: ./src/Anthropic/Models/Beta/Messages/MessageCountTokensParams.cs
+[2025-11-18T23:14:09.640558] DONE: ./src/Anthropic/Models/Beta/Messages/MessageCountTokensParams.cs -> MessageCountTokensParams.cs_docs.md, MessageCountTokensParams.cs_kw.md (43 keywords)
+[2025-11-18T23:14:09.640857] [283/438] Processing: ./src/Anthropic/Models/Beta/Messages/MessageCreateParams.cs
+[2025-11-18T23:14:09.785787] DONE: ./src/Anthropic/Models/Beta/Messages/MessageCreateParams.cs -> MessageCreateParams.cs_docs.md, MessageCreateParams.cs_kw.md (33 keywords)
+[2025-11-18T23:14:09.786125] [284/438] Processing: ./src/Anthropic/Models/Beta/Models/BetaModelInfo.cs
+[2025-11-18T23:14:09.793379] DONE: ./src/Anthropic/Models/Beta/Models/BetaModelInfo.cs -> BetaModelInfo.cs_docs.md, BetaModelInfo.cs_kw.md (13 keywords)
+[2025-11-18T23:14:09.793622] [285/438] Processing: ./src/Anthropic/Models/Beta/Models/ModelListPageResponse.cs
+[2025-11-18T23:14:09.799794] DONE: ./src/Anthropic/Models/Beta/Models/ModelListPageResponse.cs -> ModelListPageResponse.cs_docs.md, ModelListPageResponse.cs_kw.md (12 keywords)
+[2025-11-18T23:14:09.800019] [286/438] Processing: ./src/Anthropic/Models/Beta/Models/ModelListParams.cs
+[2025-11-18T23:14:09.807684] DONE: ./src/Anthropic/Models/Beta/Models/ModelListParams.cs -> ModelListParams.cs_docs.md, ModelListParams.cs_kw.md (12 keywords)
+[2025-11-18T23:14:09.807871] [287/438] Processing: ./src/Anthropic/Models/Beta/Models/ModelRetrieveParams.cs
+[2025-11-18T23:14:09.812824] DONE: ./src/Anthropic/Models/Beta/Models/ModelRetrieveParams.cs -> ModelRetrieveParams.cs_docs.md, ModelRetrieveParams.cs_kw.md (12 keywords)
+[2025-11-18T23:14:09.813005] [288/438] Processing: ./src/Anthropic/Models/Beta/Skills/SkillCreateParams.cs
+[2025-11-18T23:14:09.820816] DONE: ./src/Anthropic/Models/Beta/Skills/SkillCreateParams.cs -> SkillCreateParams.cs_docs.md, SkillCreateParams.cs_kw.md (14 keywords)
+[2025-11-18T23:14:09.821006] [289/438] Processing: ./src/Anthropic/Models/Beta/Skills/SkillCreateResponse.cs
+[2025-11-18T23:14:09.831104] DONE: ./src/Anthropic/Models/Beta/Skills/SkillCreateResponse.cs -> SkillCreateResponse.cs_docs.md, SkillCreateResponse.cs_kw.md (12 keywords)
+[2025-11-18T23:14:09.831311] [290/438] Processing: ./src/Anthropic/Models/Beta/Skills/SkillDeleteParams.cs
+[2025-11-18T23:14:09.835959] DONE: ./src/Anthropic/Models/Beta/Skills/SkillDeleteParams.cs -> SkillDeleteParams.cs_docs.md, SkillDeleteParams.cs_kw.md (13 keywords)
+[2025-11-18T23:14:09.836164] [291/438] Processing: ./src/Anthropic/Models/Beta/Skills/SkillDeleteResponse.cs
+[2025-11-18T23:14:09.840962] DONE: ./src/Anthropic/Models/Beta/Skills/SkillDeleteResponse.cs -> SkillDeleteResponse.cs_docs.md, SkillDeleteResponse.cs_kw.md (12 keywords)
+[2025-11-18T23:14:09.841139] [292/438] Processing: ./src/Anthropic/Models/Beta/Skills/SkillListPageResponse.cs
+[2025-11-18T23:14:09.853048] DONE: ./src/Anthropic/Models/Beta/Skills/SkillListPageResponse.cs -> SkillListPageResponse.cs_docs.md, SkillListPageResponse.cs_kw.md (14 keywords)
+[2025-11-18T23:14:09.853260] [293/438] Processing: ./src/Anthropic/Models/Beta/Skills/SkillListParams.cs
+[2025-11-18T23:14:09.860683] DONE: ./src/Anthropic/Models/Beta/Skills/SkillListParams.cs -> SkillListParams.cs_docs.md, SkillListParams.cs_kw.md (13 keywords)
+[2025-11-18T23:14:09.860881] [294/438] Processing: ./src/Anthropic/Models/Beta/Skills/SkillRetrieveParams.cs
+[2025-11-18T23:14:09.865500] DONE: ./src/Anthropic/Models/Beta/Skills/SkillRetrieveParams.cs -> SkillRetrieveParams.cs_docs.md, SkillRetrieveParams.cs_kw.md (13 keywords)
+[2025-11-18T23:14:09.865679] [295/438] Processing: ./src/Anthropic/Models/Beta/Skills/SkillRetrieveResponse.cs
+[2025-11-18T23:14:09.875471] DONE: ./src/Anthropic/Models/Beta/Skills/SkillRetrieveResponse.cs -> SkillRetrieveResponse.cs_docs.md, SkillRetrieveResponse.cs_kw.md (12 keywords)
+[2025-11-18T23:14:09.875665] [296/438] Processing: ./src/Anthropic/Models/Beta/Skills/Versions/VersionCreateParams.cs
+[2025-11-18T23:14:09.882123] DONE: ./src/Anthropic/Models/Beta/Skills/Versions/VersionCreateParams.cs -> VersionCreateParams.cs_docs.md, VersionCreateParams.cs_kw.md (14 keywords)
+[2025-11-18T23:14:09.882295] [297/438] Processing: ./src/Anthropic/Models/Beta/Skills/Versions/VersionCreateResponse.cs
+[2025-11-18T23:14:09.894467] DONE: ./src/Anthropic/Models/Beta/Skills/Versions/VersionCreateResponse.cs -> VersionCreateResponse.cs_docs.md, VersionCreateResponse.cs_kw.md (12 keywords)
+[2025-11-18T23:14:09.894632] [298/438] Processing: ./src/Anthropic/Models/Beta/Skills/Versions/VersionDeleteParams.cs
+[2025-11-18T23:14:09.899561] DONE: ./src/Anthropic/Models/Beta/Skills/Versions/VersionDeleteParams.cs -> VersionDeleteParams.cs_docs.md, VersionDeleteParams.cs_kw.md (13 keywords)
+[2025-11-18T23:14:09.899750] [299/438] Processing: ./src/Anthropic/Models/Beta/Skills/Versions/VersionDeleteResponse.cs
+[2025-11-18T23:14:09.904661] DONE: ./src/Anthropic/Models/Beta/Skills/Versions/VersionDeleteResponse.cs -> VersionDeleteResponse.cs_docs.md, VersionDeleteResponse.cs_kw.md (12 keywords)
+[2025-11-18T23:14:09.904860] [300/438] Processing: ./src/Anthropic/Models/Beta/Skills/Versions/VersionListPageResponse.cs
+[2025-11-18T23:14:09.917076] DONE: ./src/Anthropic/Models/Beta/Skills/Versions/VersionListPageResponse.cs -> VersionListPageResponse.cs_docs.md, VersionListPageResponse.cs_kw.md (13 keywords)
+[2025-11-18T23:14:09.920246] Progress checkpoint: 300/438 files processed
+[2025-11-18T23:14:09.920447] [301/438] Processing: ./src/Anthropic/Models/Beta/Skills/Versions/VersionListParams.cs
+[2025-11-18T23:14:09.927139] DONE: ./src/Anthropic/Models/Beta/Skills/Versions/VersionListParams.cs -> VersionListParams.cs_docs.md, VersionListParams.cs_kw.md (13 keywords)
+[2025-11-18T23:14:09.927365] [302/438] Processing: ./src/Anthropic/Models/Beta/Skills/Versions/VersionRetrieveParams.cs
+[2025-11-18T23:14:09.932307] DONE: ./src/Anthropic/Models/Beta/Skills/Versions/VersionRetrieveParams.cs -> VersionRetrieveParams.cs_docs.md, VersionRetrieveParams.cs_kw.md (13 keywords)
+[2025-11-18T23:14:09.932495] [303/438] Processing: ./src/Anthropic/Models/Beta/Skills/Versions/VersionRetrieveResponse.cs
+[2025-11-18T23:14:09.944783] DONE: ./src/Anthropic/Models/Beta/Skills/Versions/VersionRetrieveResponse.cs -> VersionRetrieveResponse.cs_docs.md, VersionRetrieveResponse.cs_kw.md (12 keywords)
+[2025-11-18T23:14:09.944958] [304/438] Processing: ./src/Anthropic/Models/BillingError.cs
+[2025-11-18T23:14:09.949418] DONE: ./src/Anthropic/Models/BillingError.cs -> BillingError.cs_docs.md, BillingError.cs_kw.md (13 keywords)
+[2025-11-18T23:14:09.949560] [305/438] Processing: ./src/Anthropic/Models/ErrorObject.cs
+[2025-11-18T23:14:09.981727] DONE: ./src/Anthropic/Models/ErrorObject.cs -> ErrorObject.cs_docs.md, ErrorObject.cs_kw.md (26 keywords)
+[2025-11-18T23:14:09.981995] [306/438] Processing: ./src/Anthropic/Models/ErrorResponse.cs
+[2025-11-18T23:14:09.987244] DONE: ./src/Anthropic/Models/ErrorResponse.cs -> ErrorResponse.cs_docs.md, ErrorResponse.cs_kw.md (13 keywords)
+[2025-11-18T23:14:09.987432] [307/438] Processing: ./src/Anthropic/Models/GatewayTimeoutError.cs
+[2025-11-18T23:14:09.992014] DONE: ./src/Anthropic/Models/GatewayTimeoutError.cs -> GatewayTimeoutError.cs_docs.md, GatewayTimeoutError.cs_kw.md (13 keywords)
+[2025-11-18T23:14:09.992174] [308/438] Processing: ./src/Anthropic/Models/InvalidRequestError.cs
+[2025-11-18T23:14:09.996663] DONE: ./src/Anthropic/Models/InvalidRequestError.cs -> InvalidRequestError.cs_docs.md, InvalidRequestError.cs_kw.md (13 keywords)
+[2025-11-18T23:14:09.996828] [309/438] Processing: ./src/Anthropic/Models/Messages/Base64ImageSource.cs
+[2025-11-18T23:14:10.006087] DONE: ./src/Anthropic/Models/Messages/Base64ImageSource.cs -> Base64ImageSource.cs_docs.md, Base64ImageSource.cs_kw.md (17 keywords)
+[2025-11-18T23:14:10.006262] [310/438] Processing: ./src/Anthropic/Models/Messages/Base64PDFSource.cs
+[2025-11-18T23:14:10.012408] DONE: ./src/Anthropic/Models/Messages/Base64PDFSource.cs -> Base64PDFSource.cs_docs.md, Base64PDFSource.cs_kw.md (14 keywords)
+[2025-11-18T23:14:10.012605] [311/438] Processing: ./src/Anthropic/Models/Messages/Batches/BatchCancelParams.cs
+[2025-11-18T23:14:10.017203] DONE: ./src/Anthropic/Models/Messages/Batches/BatchCancelParams.cs -> BatchCancelParams.cs_docs.md, BatchCancelParams.cs_kw.md (12 keywords)
+[2025-11-18T23:14:10.017378] [312/438] Processing: ./src/Anthropic/Models/Messages/Batches/BatchCreateParams.cs
+[2025-11-18T23:14:10.136539] DONE: ./src/Anthropic/Models/Messages/Batches/BatchCreateParams.cs -> BatchCreateParams.cs_docs.md, BatchCreateParams.cs_kw.md (31 keywords)
+[2025-11-18T23:14:10.136765] [313/438] Processing: ./src/Anthropic/Models/Messages/Batches/BatchDeleteParams.cs
+[2025-11-18T23:14:10.141056] DONE: ./src/Anthropic/Models/Messages/Batches/BatchDeleteParams.cs -> BatchDeleteParams.cs_docs.md, BatchDeleteParams.cs_kw.md (12 keywords)
+[2025-11-18T23:14:10.141252] [314/438] Processing: ./src/Anthropic/Models/Messages/Batches/BatchListPageResponse.cs
+[2025-11-18T23:14:10.147551] DONE: ./src/Anthropic/Models/Messages/Batches/BatchListPageResponse.cs -> BatchListPageResponse.cs_docs.md, BatchListPageResponse.cs_kw.md (12 keywords)
+[2025-11-18T23:14:10.147807] [315/438] Processing: ./src/Anthropic/Models/Messages/Batches/BatchListParams.cs
+[2025-11-18T23:14:10.154343] DONE: ./src/Anthropic/Models/Messages/Batches/BatchListParams.cs -> BatchListParams.cs_docs.md, BatchListParams.cs_kw.md (12 keywords)
+[2025-11-18T23:14:10.154533] [316/438] Processing: ./src/Anthropic/Models/Messages/Batches/BatchResultsParams.cs
+[2025-11-18T23:14:10.158615] DONE: ./src/Anthropic/Models/Messages/Batches/BatchResultsParams.cs -> BatchResultsParams.cs_docs.md, BatchResultsParams.cs_kw.md (12 keywords)
+[2025-11-18T23:14:10.158812] [317/438] Processing: ./src/Anthropic/Models/Messages/Batches/BatchRetrieveParams.cs
+[2025-11-18T23:14:10.162343] DONE: ./src/Anthropic/Models/Messages/Batches/BatchRetrieveParams.cs -> BatchRetrieveParams.cs_docs.md, BatchRetrieveParams.cs_kw.md (12 keywords)
+[2025-11-18T23:14:10.162485] [318/438] Processing: ./src/Anthropic/Models/Messages/Batches/DeletedMessageBatch.cs
+[2025-11-18T23:14:10.167114] DONE: ./src/Anthropic/Models/Messages/Batches/DeletedMessageBatch.cs -> DeletedMessageBatch.cs_docs.md, DeletedMessageBatch.cs_kw.md (13 keywords)
+[2025-11-18T23:14:10.167250] [319/438] Processing: ./src/Anthropic/Models/Messages/Batches/MessageBatch.cs
+[2025-11-18T23:14:10.190880] DONE: ./src/Anthropic/Models/Messages/Batches/MessageBatch.cs -> MessageBatch.cs_docs.md, MessageBatch.cs_kw.md (17 keywords)
+[2025-11-18T23:14:10.191129] [320/438] Processing: ./src/Anthropic/Models/Messages/Batches/MessageBatchCanceledResult.cs
+[2025-11-18T23:14:10.194747] DONE: ./src/Anthropic/Models/Messages/Batches/MessageBatchCanceledResult.cs -> MessageBatchCanceledResult.cs_docs.md, MessageBatchCanceledResult.cs_kw.md (13 keywords)
+[2025-11-18T23:14:10.194900] [321/438] Processing: ./src/Anthropic/Models/Messages/Batches/MessageBatchErroredResult.cs
+[2025-11-18T23:14:10.199601] DONE: ./src/Anthropic/Models/Messages/Batches/MessageBatchErroredResult.cs -> MessageBatchErroredResult.cs_docs.md, MessageBatchErroredResult.cs_kw.md (13 keywords)
+[2025-11-18T23:14:10.199751] [322/438] Processing: ./src/Anthropic/Models/Messages/Batches/MessageBatchExpiredResult.cs
+[2025-11-18T23:14:10.203343] DONE: ./src/Anthropic/Models/Messages/Batches/MessageBatchExpiredResult.cs -> MessageBatchExpiredResult.cs_docs.md, MessageBatchExpiredResult.cs_kw.md (13 keywords)
+[2025-11-18T23:14:10.203546] [323/438] Processing: ./src/Anthropic/Models/Messages/Batches/MessageBatchIndividualResponse.cs
+[2025-11-18T23:14:10.209126] DONE: ./src/Anthropic/Models/Messages/Batches/MessageBatchIndividualResponse.cs -> MessageBatchIndividualResponse.cs_docs.md, MessageBatchIndividualResponse.cs_kw.md (12 keywords)
+[2025-11-18T23:14:10.209347] [324/438] Processing: ./src/Anthropic/Models/Messages/Batches/MessageBatchRequestCounts.cs
+[2025-11-18T23:14:10.216620] DONE: ./src/Anthropic/Models/Messages/Batches/MessageBatchRequestCounts.cs -> MessageBatchRequestCounts.cs_docs.md, MessageBatchRequestCounts.cs_kw.md (12 keywords)
+[2025-11-18T23:14:10.216832] [325/438] Processing: ./src/Anthropic/Models/Messages/Batches/MessageBatchResult.cs
+[2025-11-18T23:14:10.234092] DONE: ./src/Anthropic/Models/Messages/Batches/MessageBatchResult.cs -> MessageBatchResult.cs_docs.md, MessageBatchResult.cs_kw.md (20 keywords)
+[2025-11-18T23:14:10.234263] [326/438] Processing: ./src/Anthropic/Models/Messages/Batches/MessageBatchSucceededResult.cs
+[2025-11-18T23:14:10.239273] DONE: ./src/Anthropic/Models/Messages/Batches/MessageBatchSucceededResult.cs -> MessageBatchSucceededResult.cs_docs.md, MessageBatchSucceededResult.cs_kw.md (13 keywords)
+[2025-11-18T23:14:10.239469] [327/438] Processing: ./src/Anthropic/Models/Messages/CacheControlEphemeral.cs
+[2025-11-18T23:14:10.247016] DONE: ./src/Anthropic/Models/Messages/CacheControlEphemeral.cs -> CacheControlEphemeral.cs_docs.md, CacheControlEphemeral.cs_kw.md (17 keywords)
+[2025-11-18T23:14:10.247171] [328/438] Processing: ./src/Anthropic/Models/Messages/CacheCreation.cs
+[2025-11-18T23:14:10.252748] DONE: ./src/Anthropic/Models/Messages/CacheCreation.cs -> CacheCreation.cs_docs.md, CacheCreation.cs_kw.md (12 keywords)
+[2025-11-18T23:14:10.252977] [329/438] Processing: ./src/Anthropic/Models/Messages/CitationCharLocation.cs
+[2025-11-18T23:14:10.261147] DONE: ./src/Anthropic/Models/Messages/CitationCharLocation.cs -> CitationCharLocation.cs_docs.md, CitationCharLocation.cs_kw.md (13 keywords)
+[2025-11-18T23:14:10.261446] [330/438] Processing: ./src/Anthropic/Models/Messages/CitationCharLocationParam.cs
+[2025-11-18T23:14:10.269757] DONE: ./src/Anthropic/Models/Messages/CitationCharLocationParam.cs -> CitationCharLocationParam.cs_docs.md, CitationCharLocationParam.cs_kw.md (13 keywords)
+[2025-11-18T23:14:10.269963] [331/438] Processing: ./src/Anthropic/Models/Messages/CitationContentBlockLocation.cs
+[2025-11-18T23:14:10.278588] DONE: ./src/Anthropic/Models/Messages/CitationContentBlockLocation.cs -> CitationContentBlockLocation.cs_docs.md, CitationContentBlockLocation.cs_kw.md (13 keywords)
+[2025-11-18T23:14:10.278824] [332/438] Processing: ./src/Anthropic/Models/Messages/CitationContentBlockLocationParam.cs
+[2025-11-18T23:14:10.286831] DONE: ./src/Anthropic/Models/Messages/CitationContentBlockLocationParam.cs -> CitationContentBlockLocationParam.cs_docs.md, CitationContentBlockLocationParam.cs_kw.md (13 keywords)
+[2025-11-18T23:14:10.286996] [333/438] Processing: ./src/Anthropic/Models/Messages/CitationPageLocation.cs
+[2025-11-18T23:14:10.295346] DONE: ./src/Anthropic/Models/Messages/CitationPageLocation.cs -> CitationPageLocation.cs_docs.md, CitationPageLocation.cs_kw.md (13 keywords)
+[2025-11-18T23:14:10.295583] [334/438] Processing: ./src/Anthropic/Models/Messages/CitationPageLocationParam.cs
+[2025-11-18T23:14:10.303645] DONE: ./src/Anthropic/Models/Messages/CitationPageLocationParam.cs -> CitationPageLocationParam.cs_docs.md, CitationPageLocationParam.cs_kw.md (13 keywords)
+[2025-11-18T23:14:10.303875] [335/438] Processing: ./src/Anthropic/Models/Messages/CitationSearchResultLocationParam.cs
+[2025-11-18T23:14:10.313060] DONE: ./src/Anthropic/Models/Messages/CitationSearchResultLocationParam.cs -> CitationSearchResultLocationParam.cs_docs.md, CitationSearchResultLocationParam.cs_kw.md (13 keywords)
+[2025-11-18T23:14:10.313271] [336/438] Processing: ./src/Anthropic/Models/Messages/CitationWebSearchResultLocationParam.cs
+[2025-11-18T23:14:10.320908] DONE: ./src/Anthropic/Models/Messages/CitationWebSearchResultLocationParam.cs -> CitationWebSearchResultLocationParam.cs_docs.md, CitationWebSearchResultLocationParam.cs_kw.md (13 keywords)
+[2025-11-18T23:14:10.321093] [337/438] Processing: ./src/Anthropic/Models/Messages/CitationsConfigParam.cs
+[2025-11-18T23:14:10.324022] DONE: ./src/Anthropic/Models/Messages/CitationsConfigParam.cs -> CitationsConfigParam.cs_docs.md, CitationsConfigParam.cs_kw.md (10 keywords)
+[2025-11-18T23:14:10.324222] [338/438] Processing: ./src/Anthropic/Models/Messages/CitationsDelta.cs
+[2025-11-18T23:14:10.361253] DONE: ./src/Anthropic/Models/Messages/CitationsDelta.cs -> CitationsDelta.cs_docs.md, CitationsDelta.cs_kw.md (26 keywords)
+[2025-11-18T23:14:10.361581] [339/438] Processing: ./src/Anthropic/Models/Messages/CitationsSearchResultLocation.cs
+[2025-11-18T23:14:10.370941] DONE: ./src/Anthropic/Models/Messages/CitationsSearchResultLocation.cs -> CitationsSearchResultLocation.cs_docs.md, CitationsSearchResultLocation.cs_kw.md (13 keywords)
+[2025-11-18T23:14:10.371204] [340/438] Processing: ./src/Anthropic/Models/Messages/CitationsWebSearchResultLocation.cs
+[2025-11-18T23:14:10.378616] DONE: ./src/Anthropic/Models/Messages/CitationsWebSearchResultLocation.cs -> CitationsWebSearchResultLocation.cs_docs.md, CitationsWebSearchResultLocation.cs_kw.md (13 keywords)
+[2025-11-18T23:14:10.378798] [341/438] Processing: ./src/Anthropic/Models/Messages/ContentBlock.cs
+[2025-11-18T23:14:10.400821] DONE: ./src/Anthropic/Models/Messages/ContentBlock.cs -> ContentBlock.cs_docs.md, ContentBlock.cs_kw.md (22 keywords)
+[2025-11-18T23:14:10.401066] [342/438] Processing: ./src/Anthropic/Models/Messages/ContentBlockParam.cs
+[2025-11-18T23:14:10.444848] DONE: ./src/Anthropic/Models/Messages/ContentBlockParam.cs -> ContentBlockParam.cs_docs.md, ContentBlockParam.cs_kw.md (26 keywords)
+[2025-11-18T23:14:10.445049] [343/438] Processing: ./src/Anthropic/Models/Messages/ContentBlockSource.cs
+[2025-11-18T23:14:10.459763] DONE: ./src/Anthropic/Models/Messages/ContentBlockSource.cs -> ContentBlockSource.cs_docs.md, ContentBlockSource.cs_kw.md (23 keywords)
+[2025-11-18T23:14:10.459965] [344/438] Processing: ./src/Anthropic/Models/Messages/ContentBlockSourceContent.cs
+[2025-11-18T23:14:10.471423] DONE: ./src/Anthropic/Models/Messages/ContentBlockSourceContent.cs -> ContentBlockSourceContent.cs_docs.md, ContentBlockSourceContent.cs_kw.md (18 keywords)
+[2025-11-18T23:14:10.471645] [345/438] Processing: ./src/Anthropic/Models/Messages/DocumentBlockParam.cs
+[2025-11-18T23:14:10.504467] DONE: ./src/Anthropic/Models/Messages/DocumentBlockParam.cs -> DocumentBlockParam.cs_docs.md, DocumentBlockParam.cs_kw.md (24 keywords)
+[2025-11-18T23:14:10.504729] [346/438] Processing: ./src/Anthropic/Models/Messages/ImageBlockParam.cs
+[2025-11-18T23:14:10.524039] DONE: ./src/Anthropic/Models/Messages/ImageBlockParam.cs -> ImageBlockParam.cs_docs.md, ImageBlockParam.cs_kw.md (22 keywords)
+[2025-11-18T23:14:10.524226] [347/438] Processing: ./src/Anthropic/Models/Messages/InputJSONDelta.cs
+[2025-11-18T23:14:10.528988] DONE: ./src/Anthropic/Models/Messages/InputJSONDelta.cs -> InputJSONDelta.cs_docs.md, InputJSONDelta.cs_kw.md (13 keywords)
+[2025-11-18T23:14:10.529189] [348/438] Processing: ./src/Anthropic/Models/Messages/Message.cs
+[2025-11-18T23:14:10.543210] DONE: ./src/Anthropic/Models/Messages/Message.cs -> Message.cs_docs.md, Message.cs_kw.md (14 keywords)
+[2025-11-18T23:14:10.543447] [349/438] Processing: ./src/Anthropic/Models/Messages/MessageCountTokensParams.cs
+[2025-11-18T23:14:10.607283] DONE: ./src/Anthropic/Models/Messages/MessageCountTokensParams.cs -> MessageCountTokensParams.cs_docs.md, MessageCountTokensParams.cs_kw.md (26 keywords)
+[2025-11-18T23:14:10.607543] [350/438] Processing: ./src/Anthropic/Models/Messages/MessageCountTokensTool.cs
+[2025-11-18T23:14:10.625570] DONE: ./src/Anthropic/Models/Messages/MessageCountTokensTool.cs -> MessageCountTokensTool.cs_docs.md, MessageCountTokensTool.cs_kw.md (21 keywords)
+[2025-11-18T23:14:10.629119] Progress checkpoint: 350/438 files processed
+[2025-11-18T23:14:10.629242] [351/438] Processing: ./src/Anthropic/Models/Messages/MessageCreateParams.cs
+[2025-11-18T23:14:10.734246] DONE: ./src/Anthropic/Models/Messages/MessageCreateParams.cs -> MessageCreateParams.cs_docs.md, MessageCreateParams.cs_kw.md (29 keywords)
+[2025-11-18T23:14:10.734479] [352/438] Processing: ./src/Anthropic/Models/Messages/MessageDeltaUsage.cs
+[2025-11-18T23:14:10.740708] DONE: ./src/Anthropic/Models/Messages/MessageDeltaUsage.cs -> MessageDeltaUsage.cs_docs.md, MessageDeltaUsage.cs_kw.md (12 keywords)
+[2025-11-18T23:14:10.740921] [353/438] Processing: ./src/Anthropic/Models/Messages/MessageParam.cs
+[2025-11-18T23:14:10.757442] DONE: ./src/Anthropic/Models/Messages/MessageParam.cs -> MessageParam.cs_docs.md, MessageParam.cs_kw.md (25 keywords)
+[2025-11-18T23:14:10.757632] [354/438] Processing: ./src/Anthropic/Models/Messages/MessageTokensCount.cs
+[2025-11-18T23:14:10.761098] DONE: ./src/Anthropic/Models/Messages/MessageTokensCount.cs -> MessageTokensCount.cs_docs.md, MessageTokensCount.cs_kw.md (12 keywords)
+[2025-11-18T23:14:10.761302] [355/438] Processing: ./src/Anthropic/Models/Messages/Metadata.cs
+[2025-11-18T23:14:10.764592] DONE: ./src/Anthropic/Models/Messages/Metadata.cs -> Metadata.cs_docs.md, Metadata.cs_kw.md (10 keywords)
+[2025-11-18T23:14:10.764795] [356/438] Processing: ./src/Anthropic/Models/Messages/Model.cs
+[2025-11-18T23:14:10.771090] DONE: ./src/Anthropic/Models/Messages/Model.cs -> Model.cs_docs.md, Model.cs_kw.md (9 keywords)
+[2025-11-18T23:14:10.771259] [357/438] Processing: ./src/Anthropic/Models/Messages/PlainTextSource.cs
+[2025-11-18T23:14:10.777165] DONE: ./src/Anthropic/Models/Messages/PlainTextSource.cs -> PlainTextSource.cs_docs.md, PlainTextSource.cs_kw.md (14 keywords)
+[2025-11-18T23:14:10.777440] [358/438] Processing: ./src/Anthropic/Models/Messages/RawContentBlockDelta.cs
+[2025-11-18T23:14:10.795535] DONE: ./src/Anthropic/Models/Messages/RawContentBlockDelta.cs -> RawContentBlockDelta.cs_docs.md, RawContentBlockDelta.cs_kw.md (21 keywords)
+[2025-11-18T23:14:10.795779] [359/438] Processing: ./src/Anthropic/Models/Messages/RawContentBlockDeltaEvent.cs
+[2025-11-18T23:14:10.801436] DONE: ./src/Anthropic/Models/Messages/RawContentBlockDeltaEvent.cs -> RawContentBlockDeltaEvent.cs_docs.md, RawContentBlockDeltaEvent.cs_kw.md (13 keywords)
+[2025-11-18T23:14:10.801642] [360/438] Processing: ./src/Anthropic/Models/Messages/RawContentBlockStartEvent.cs
+[2025-11-18T23:14:10.838215] DONE: ./src/Anthropic/Models/Messages/RawContentBlockStartEvent.cs -> RawContentBlockStartEvent.cs_docs.md, RawContentBlockStartEvent.cs_kw.md (26 keywords)
+[2025-11-18T23:14:10.838465] [361/438] Processing: ./src/Anthropic/Models/Messages/RawContentBlockStopEvent.cs
+[2025-11-18T23:14:10.843046] DONE: ./src/Anthropic/Models/Messages/RawContentBlockStopEvent.cs -> RawContentBlockStopEvent.cs_docs.md, RawContentBlockStopEvent.cs_kw.md (13 keywords)
+[2025-11-18T23:14:10.843203] [362/438] Processing: ./src/Anthropic/Models/Messages/RawMessageDeltaEvent.cs
+[2025-11-18T23:14:10.850913] DONE: ./src/Anthropic/Models/Messages/RawMessageDeltaEvent.cs -> RawMessageDeltaEvent.cs_docs.md, RawMessageDeltaEvent.cs_kw.md (14 keywords)
+[2025-11-18T23:14:10.851125] [363/438] Processing: ./src/Anthropic/Models/Messages/RawMessageStartEvent.cs
+[2025-11-18T23:14:10.855773] DONE: ./src/Anthropic/Models/Messages/RawMessageStartEvent.cs -> RawMessageStartEvent.cs_docs.md, RawMessageStartEvent.cs_kw.md (13 keywords)
+[2025-11-18T23:14:10.855925] [364/438] Processing: ./src/Anthropic/Models/Messages/RawMessageStopEvent.cs
+[2025-11-18T23:14:10.859307] DONE: ./src/Anthropic/Models/Messages/RawMessageStopEvent.cs -> RawMessageStopEvent.cs_docs.md, RawMessageStopEvent.cs_kw.md (13 keywords)
+[2025-11-18T23:14:10.859497] [365/438] Processing: ./src/Anthropic/Models/Messages/RawMessageStreamEvent.cs
+[2025-11-18T23:14:10.883197] DONE: ./src/Anthropic/Models/Messages/RawMessageStreamEvent.cs -> RawMessageStreamEvent.cs_docs.md, RawMessageStreamEvent.cs_kw.md (22 keywords)
+[2025-11-18T23:14:10.883418] [366/438] Processing: ./src/Anthropic/Models/Messages/RedactedThinkingBlock.cs
+[2025-11-18T23:14:10.887950] DONE: ./src/Anthropic/Models/Messages/RedactedThinkingBlock.cs -> RedactedThinkingBlock.cs_docs.md, RedactedThinkingBlock.cs_kw.md (13 keywords)
+[2025-11-18T23:14:10.888097] [367/438] Processing: ./src/Anthropic/Models/Messages/RedactedThinkingBlockParam.cs
+[2025-11-18T23:14:10.892669] DONE: ./src/Anthropic/Models/Messages/RedactedThinkingBlockParam.cs -> RedactedThinkingBlockParam.cs_docs.md, RedactedThinkingBlockParam.cs_kw.md (13 keywords)
+[2025-11-18T23:14:10.892862] [368/438] Processing: ./src/Anthropic/Models/Messages/SearchResultBlockParam.cs
+[2025-11-18T23:14:10.901001] DONE: ./src/Anthropic/Models/Messages/SearchResultBlockParam.cs -> SearchResultBlockParam.cs_docs.md, SearchResultBlockParam.cs_kw.md (13 keywords)
+[2025-11-18T23:14:10.901163] [369/438] Processing: ./src/Anthropic/Models/Messages/ServerToolUsage.cs
+[2025-11-18T23:14:10.904433] DONE: ./src/Anthropic/Models/Messages/ServerToolUsage.cs -> ServerToolUsage.cs_docs.md, ServerToolUsage.cs_kw.md (12 keywords)
+[2025-11-18T23:14:10.904584] [370/438] Processing: ./src/Anthropic/Models/Messages/ServerToolUseBlock.cs
+[2025-11-18T23:14:10.911385] DONE: ./src/Anthropic/Models/Messages/ServerToolUseBlock.cs -> ServerToolUseBlock.cs_docs.md, ServerToolUseBlock.cs_kw.md (14 keywords)
+[2025-11-18T23:14:10.911542] [371/438] Processing: ./src/Anthropic/Models/Messages/ServerToolUseBlockParam.cs
+[2025-11-18T23:14:10.919090] DONE: ./src/Anthropic/Models/Messages/ServerToolUseBlockParam.cs -> ServerToolUseBlockParam.cs_docs.md, ServerToolUseBlockParam.cs_kw.md (14 keywords)
+[2025-11-18T23:14:10.919282] [372/438] Processing: ./src/Anthropic/Models/Messages/SignatureDelta.cs
+[2025-11-18T23:14:10.923887] DONE: ./src/Anthropic/Models/Messages/SignatureDelta.cs -> SignatureDelta.cs_docs.md, SignatureDelta.cs_kw.md (13 keywords)
+[2025-11-18T23:14:10.924063] [373/438] Processing: ./src/Anthropic/Models/Messages/StopReason.cs
+[2025-11-18T23:14:10.926847] DONE: ./src/Anthropic/Models/Messages/StopReason.cs -> StopReason.cs_docs.md, StopReason.cs_kw.md (9 keywords)
+[2025-11-18T23:14:10.927040] [374/438] Processing: ./src/Anthropic/Models/Messages/TextBlock.cs
+[2025-11-18T23:14:10.932224] DONE: ./src/Anthropic/Models/Messages/TextBlock.cs -> TextBlock.cs_docs.md, TextBlock.cs_kw.md (13 keywords)
+[2025-11-18T23:14:10.932415] [375/438] Processing: ./src/Anthropic/Models/Messages/TextBlockParam.cs
+[2025-11-18T23:14:10.937984] DONE: ./src/Anthropic/Models/Messages/TextBlockParam.cs -> TextBlockParam.cs_docs.md, TextBlockParam.cs_kw.md (13 keywords)
+[2025-11-18T23:14:10.938130] [376/438] Processing: ./src/Anthropic/Models/Messages/TextCitation.cs
+[2025-11-18T23:14:10.967394] DONE: ./src/Anthropic/Models/Messages/TextCitation.cs -> TextCitation.cs_docs.md, TextCitation.cs_kw.md (22 keywords)
+[2025-11-18T23:14:10.967629] [377/438] Processing: ./src/Anthropic/Models/Messages/TextCitationParam.cs
+[2025-11-18T23:14:10.997453] DONE: ./src/Anthropic/Models/Messages/TextCitationParam.cs -> TextCitationParam.cs_docs.md, TextCitationParam.cs_kw.md (22 keywords)
+[2025-11-18T23:14:10.997696] [378/438] Processing: ./src/Anthropic/Models/Messages/TextDelta.cs
+[2025-11-18T23:14:11.002462] DONE: ./src/Anthropic/Models/Messages/TextDelta.cs -> TextDelta.cs_docs.md, TextDelta.cs_kw.md (13 keywords)
+[2025-11-18T23:14:11.002661] [379/438] Processing: ./src/Anthropic/Models/Messages/ThinkingBlock.cs
+[2025-11-18T23:14:11.008218] DONE: ./src/Anthropic/Models/Messages/ThinkingBlock.cs -> ThinkingBlock.cs_docs.md, ThinkingBlock.cs_kw.md (13 keywords)
+[2025-11-18T23:14:11.008466] [380/438] Processing: ./src/Anthropic/Models/Messages/ThinkingBlockParam.cs
+[2025-11-18T23:14:11.014163] DONE: ./src/Anthropic/Models/Messages/ThinkingBlockParam.cs -> ThinkingBlockParam.cs_docs.md, ThinkingBlockParam.cs_kw.md (13 keywords)
+[2025-11-18T23:14:11.014345] [381/438] Processing: ./src/Anthropic/Models/Messages/ThinkingConfigDisabled.cs
+[2025-11-18T23:14:11.017724] DONE: ./src/Anthropic/Models/Messages/ThinkingConfigDisabled.cs -> ThinkingConfigDisabled.cs_docs.md, ThinkingConfigDisabled.cs_kw.md (13 keywords)
+[2025-11-18T23:14:11.017864] [382/438] Processing: ./src/Anthropic/Models/Messages/ThinkingConfigEnabled.cs
+[2025-11-18T23:14:11.023273] DONE: ./src/Anthropic/Models/Messages/ThinkingConfigEnabled.cs -> ThinkingConfigEnabled.cs_docs.md, ThinkingConfigEnabled.cs_kw.md (13 keywords)
+[2025-11-18T23:14:11.023421] [383/438] Processing: ./src/Anthropic/Models/Messages/ThinkingConfigParam.cs
+[2025-11-18T23:14:11.034673] DONE: ./src/Anthropic/Models/Messages/ThinkingConfigParam.cs -> ThinkingConfigParam.cs_docs.md, ThinkingConfigParam.cs_kw.md (18 keywords)
+[2025-11-18T23:14:11.034829] [384/438] Processing: ./src/Anthropic/Models/Messages/ThinkingDelta.cs
+[2025-11-18T23:14:11.039272] DONE: ./src/Anthropic/Models/Messages/ThinkingDelta.cs -> ThinkingDelta.cs_docs.md, ThinkingDelta.cs_kw.md (13 keywords)
+[2025-11-18T23:14:11.039516] [385/438] Processing: ./src/Anthropic/Models/Messages/Tool.cs
+[2025-11-18T23:14:11.053840] DONE: ./src/Anthropic/Models/Messages/Tool.cs -> Tool.cs_docs.md, Tool.cs_kw.md (16 keywords)
+[2025-11-18T23:14:11.054049] [386/438] Processing: ./src/Anthropic/Models/Messages/ToolBash20250124.cs
+[2025-11-18T23:14:11.059475] DONE: ./src/Anthropic/Models/Messages/ToolBash20250124.cs -> ToolBash20250124.cs_docs.md, ToolBash20250124.cs_kw.md (14 keywords)
+[2025-11-18T23:14:11.059669] [387/438] Processing: ./src/Anthropic/Models/Messages/ToolChoice.cs
+[2025-11-18T23:14:11.074748] DONE: ./src/Anthropic/Models/Messages/ToolChoice.cs -> ToolChoice.cs_docs.md, ToolChoice.cs_kw.md (20 keywords)
+[2025-11-18T23:14:11.074979] [388/438] Processing: ./src/Anthropic/Models/Messages/ToolChoiceAny.cs
+[2025-11-18T23:14:11.079199] DONE: ./src/Anthropic/Models/Messages/ToolChoiceAny.cs -> ToolChoiceAny.cs_docs.md, ToolChoiceAny.cs_kw.md (13 keywords)
+[2025-11-18T23:14:11.079403] [389/438] Processing: ./src/Anthropic/Models/Messages/ToolChoiceAuto.cs
+[2025-11-18T23:14:11.083699] DONE: ./src/Anthropic/Models/Messages/ToolChoiceAuto.cs -> ToolChoiceAuto.cs_docs.md, ToolChoiceAuto.cs_kw.md (13 keywords)
+[2025-11-18T23:14:11.083839] [390/438] Processing: ./src/Anthropic/Models/Messages/ToolChoiceNone.cs
+[2025-11-18T23:14:11.087162] DONE: ./src/Anthropic/Models/Messages/ToolChoiceNone.cs -> ToolChoiceNone.cs_docs.md, ToolChoiceNone.cs_kw.md (13 keywords)
+[2025-11-18T23:14:11.087357] [391/438] Processing: ./src/Anthropic/Models/Messages/ToolChoiceTool.cs
+[2025-11-18T23:14:11.092899] DONE: ./src/Anthropic/Models/Messages/ToolChoiceTool.cs -> ToolChoiceTool.cs_docs.md, ToolChoiceTool.cs_kw.md (13 keywords)
+[2025-11-18T23:14:11.093091] [392/438] Processing: ./src/Anthropic/Models/Messages/ToolResultBlockParam.cs
+[2025-11-18T23:14:11.134831] DONE: ./src/Anthropic/Models/Messages/ToolResultBlockParam.cs -> ToolResultBlockParam.cs_docs.md, ToolResultBlockParam.cs_kw.md (29 keywords)
+[2025-11-18T23:14:11.135072] [393/438] Processing: ./src/Anthropic/Models/Messages/ToolTextEditor20250124.cs
+[2025-11-18T23:14:11.140808] DONE: ./src/Anthropic/Models/Messages/ToolTextEditor20250124.cs -> ToolTextEditor20250124.cs_docs.md, ToolTextEditor20250124.cs_kw.md (14 keywords)
+[2025-11-18T23:14:11.140965] [394/438] Processing: ./src/Anthropic/Models/Messages/ToolTextEditor20250429.cs
+[2025-11-18T23:14:11.146437] DONE: ./src/Anthropic/Models/Messages/ToolTextEditor20250429.cs -> ToolTextEditor20250429.cs_docs.md, ToolTextEditor20250429.cs_kw.md (14 keywords)
+[2025-11-18T23:14:11.146604] [395/438] Processing: ./src/Anthropic/Models/Messages/ToolTextEditor20250728.cs
+[2025-11-18T23:14:11.152748] DONE: ./src/Anthropic/Models/Messages/ToolTextEditor20250728.cs -> ToolTextEditor20250728.cs_docs.md, ToolTextEditor20250728.cs_kw.md (14 keywords)
+[2025-11-18T23:14:11.152934] [396/438] Processing: ./src/Anthropic/Models/Messages/ToolUnion.cs
+[2025-11-18T23:14:11.167714] DONE: ./src/Anthropic/Models/Messages/ToolUnion.cs -> ToolUnion.cs_docs.md, ToolUnion.cs_kw.md (21 keywords)
+[2025-11-18T23:14:11.167931] [397/438] Processing: ./src/Anthropic/Models/Messages/ToolUseBlock.cs
+[2025-11-18T23:14:11.174773] DONE: ./src/Anthropic/Models/Messages/ToolUseBlock.cs -> ToolUseBlock.cs_docs.md, ToolUseBlock.cs_kw.md (13 keywords)
+[2025-11-18T23:14:11.174936] [398/438] Processing: ./src/Anthropic/Models/Messages/ToolUseBlockParam.cs
+[2025-11-18T23:14:11.182497] DONE: ./src/Anthropic/Models/Messages/ToolUseBlockParam.cs -> ToolUseBlockParam.cs_docs.md, ToolUseBlockParam.cs_kw.md (13 keywords)
+[2025-11-18T23:14:11.182691] [399/438] Processing: ./src/Anthropic/Models/Messages/URLImageSource.cs
+[2025-11-18T23:14:11.187160] DONE: ./src/Anthropic/Models/Messages/URLImageSource.cs -> URLImageSource.cs_docs.md, URLImageSource.cs_kw.md (13 keywords)
+[2025-11-18T23:14:11.187329] [400/438] Processing: ./src/Anthropic/Models/Messages/URLPDFSource.cs
+[2025-11-18T23:14:11.191702] DONE: ./src/Anthropic/Models/Messages/URLPDFSource.cs -> URLPDFSource.cs_docs.md, URLPDFSource.cs_kw.md (13 keywords)
+[2025-11-18T23:14:11.196687] Progress checkpoint: 400/438 files processed
+[2025-11-18T23:14:11.196889] [401/438] Processing: ./src/Anthropic/Models/Messages/Usage.cs
+[2025-11-18T23:14:11.210409] DONE: ./src/Anthropic/Models/Messages/Usage.cs -> Usage.cs_docs.md, Usage.cs_kw.md (16 keywords)
+[2025-11-18T23:14:11.210617] [402/438] Processing: ./src/Anthropic/Models/Messages/WebSearchResultBlock.cs
+[2025-11-18T23:14:11.218250] DONE: ./src/Anthropic/Models/Messages/WebSearchResultBlock.cs -> WebSearchResultBlock.cs_docs.md, WebSearchResultBlock.cs_kw.md (13 keywords)
+[2025-11-18T23:14:11.218457] [403/438] Processing: ./src/Anthropic/Models/Messages/WebSearchResultBlockParam.cs
+[2025-11-18T23:14:11.226068] DONE: ./src/Anthropic/Models/Messages/WebSearchResultBlockParam.cs -> WebSearchResultBlockParam.cs_docs.md, WebSearchResultBlockParam.cs_kw.md (13 keywords)
+[2025-11-18T23:14:11.226283] [404/438] Processing: ./src/Anthropic/Models/Messages/WebSearchTool20250305.cs
+[2025-11-18T23:14:11.238096] DONE: ./src/Anthropic/Models/Messages/WebSearchTool20250305.cs -> WebSearchTool20250305.cs_docs.md, WebSearchTool20250305.cs_kw.md (15 keywords)
+[2025-11-18T23:14:11.238296] [405/438] Processing: ./src/Anthropic/Models/Messages/WebSearchToolRequestError.cs
+[2025-11-18T23:14:11.246558] DONE: ./src/Anthropic/Models/Messages/WebSearchToolRequestError.cs -> WebSearchToolRequestError.cs_docs.md, WebSearchToolRequestError.cs_kw.md (17 keywords)
+[2025-11-18T23:14:11.246763] [406/438] Processing: ./src/Anthropic/Models/Messages/WebSearchToolResultBlock.cs
+[2025-11-18T23:14:11.252677] DONE: ./src/Anthropic/Models/Messages/WebSearchToolResultBlock.cs -> WebSearchToolResultBlock.cs_docs.md, WebSearchToolResultBlock.cs_kw.md (13 keywords)
+[2025-11-18T23:14:11.252840] [407/438] Processing: ./src/Anthropic/Models/Messages/WebSearchToolResultBlockContent.cs
+[2025-11-18T23:14:11.261559] DONE: ./src/Anthropic/Models/Messages/WebSearchToolResultBlockContent.cs -> WebSearchToolResultBlockContent.cs_docs.md, WebSearchToolResultBlockContent.cs_kw.md (18 keywords)
+[2025-11-18T23:14:11.261739] [408/438] Processing: ./src/Anthropic/Models/Messages/WebSearchToolResultBlockParam.cs
+[2025-11-18T23:14:11.268545] DONE: ./src/Anthropic/Models/Messages/WebSearchToolResultBlockParam.cs -> WebSearchToolResultBlockParam.cs_docs.md, WebSearchToolResultBlockParam.cs_kw.md (13 keywords)
+[2025-11-18T23:14:11.268703] [409/438] Processing: ./src/Anthropic/Models/Messages/WebSearchToolResultBlockParamContent.cs
+[2025-11-18T23:14:11.276646] DONE: ./src/Anthropic/Models/Messages/WebSearchToolResultBlockParamContent.cs -> WebSearchToolResultBlockParamContent.cs_docs.md, WebSearchToolResultBlockParamContent.cs_kw.md (18 keywords)
+[2025-11-18T23:14:11.276836] [410/438] Processing: ./src/Anthropic/Models/Messages/WebSearchToolResultError.cs
+[2025-11-18T23:14:11.285242] DONE: ./src/Anthropic/Models/Messages/WebSearchToolResultError.cs -> WebSearchToolResultError.cs_docs.md, WebSearchToolResultError.cs_kw.md (17 keywords)
+[2025-11-18T23:14:11.285436] [411/438] Processing: ./src/Anthropic/Models/Models/ModelInfo.cs
+[2025-11-18T23:14:11.292047] DONE: ./src/Anthropic/Models/Models/ModelInfo.cs -> ModelInfo.cs_docs.md, ModelInfo.cs_kw.md (13 keywords)
+[2025-11-18T23:14:11.292244] [412/438] Processing: ./src/Anthropic/Models/Models/ModelListPageResponse.cs
+[2025-11-18T23:14:11.297655] DONE: ./src/Anthropic/Models/Models/ModelListPageResponse.cs -> ModelListPageResponse.cs_docs.md, ModelListPageResponse.cs_kw.md (12 keywords)
+[2025-11-18T23:14:11.297872] [413/438] Processing: ./src/Anthropic/Models/Models/ModelListParams.cs
+[2025-11-18T23:14:11.305275] DONE: ./src/Anthropic/Models/Models/ModelListParams.cs -> ModelListParams.cs_docs.md, ModelListParams.cs_kw.md (13 keywords)
+[2025-11-18T23:14:11.305438] [414/438] Processing: ./src/Anthropic/Models/Models/ModelRetrieveParams.cs
+[2025-11-18T23:14:11.309880] DONE: ./src/Anthropic/Models/Models/ModelRetrieveParams.cs -> ModelRetrieveParams.cs_docs.md, ModelRetrieveParams.cs_kw.md (13 keywords)
+[2025-11-18T23:14:11.310008] [415/438] Processing: ./src/Anthropic/Models/NotFoundError.cs
+[2025-11-18T23:14:11.314418] DONE: ./src/Anthropic/Models/NotFoundError.cs -> NotFoundError.cs_docs.md, NotFoundError.cs_kw.md (13 keywords)
+[2025-11-18T23:14:11.314615] [416/438] Processing: ./src/Anthropic/Models/OverloadedError.cs
+[2025-11-18T23:14:11.319291] DONE: ./src/Anthropic/Models/OverloadedError.cs -> OverloadedError.cs_docs.md, OverloadedError.cs_kw.md (13 keywords)
+[2025-11-18T23:14:11.319501] [417/438] Processing: ./src/Anthropic/Models/PermissionError.cs
+[2025-11-18T23:14:11.324025] DONE: ./src/Anthropic/Models/PermissionError.cs -> PermissionError.cs_docs.md, PermissionError.cs_kw.md (13 keywords)
+[2025-11-18T23:14:11.324163] [418/438] Processing: ./src/Anthropic/Models/RateLimitError.cs
+[2025-11-18T23:14:11.328778] DONE: ./src/Anthropic/Models/RateLimitError.cs -> RateLimitError.cs_docs.md, RateLimitError.cs_kw.md (13 keywords)
+[2025-11-18T23:14:11.328949] [419/438] Processing: ./src/Anthropic/Services/Beta/FileService.cs
+[2025-11-18T23:14:11.334251] DONE: ./src/Anthropic/Services/Beta/FileService.cs -> FileService.cs_docs.md, FileService.cs_kw.md (15 keywords)
+[2025-11-18T23:14:11.334420] [420/438] Processing: ./src/Anthropic/Services/Beta/IFileService.cs
+[2025-11-18T23:14:11.336307] DONE: ./src/Anthropic/Services/Beta/IFileService.cs -> IFileService.cs_docs.md, IFileService.cs_kw.md (7 keywords)
+[2025-11-18T23:14:11.336513] [421/438] Processing: ./src/Anthropic/Services/Beta/IMessageService.cs
+[2025-11-18T23:14:11.338944] DONE: ./src/Anthropic/Services/Beta/IMessageService.cs -> IMessageService.cs_docs.md, IMessageService.cs_kw.md (9 keywords)
+[2025-11-18T23:14:11.339097] [422/438] Processing: ./src/Anthropic/Services/Beta/IModelService.cs
+[2025-11-18T23:14:11.341001] DONE: ./src/Anthropic/Services/Beta/IModelService.cs -> IModelService.cs_docs.md, IModelService.cs_kw.md (7 keywords)
+[2025-11-18T23:14:11.341177] [423/438] Processing: ./src/Anthropic/Services/Beta/ISkillService.cs
+[2025-11-18T23:14:11.343202] DONE: ./src/Anthropic/Services/Beta/ISkillService.cs -> ISkillService.cs_docs.md, ISkillService.cs_kw.md (8 keywords)
+[2025-11-18T23:14:11.343354] [424/438] Processing: ./src/Anthropic/Services/Beta/MessageService.cs
+[2025-11-18T23:14:11.349135] DONE: ./src/Anthropic/Services/Beta/MessageService.cs -> MessageService.cs_docs.md, MessageService.cs_kw.md (18 keywords)
+[2025-11-18T23:14:11.349301] [425/438] Processing: ./src/Anthropic/Services/Beta/Messages/BatchService.cs
+[2025-11-18T23:14:11.356832] DONE: ./src/Anthropic/Services/Beta/Messages/BatchService.cs -> BatchService.cs_docs.md, BatchService.cs_kw.md (19 keywords)
+[2025-11-18T23:14:11.357009] [426/438] Processing: ./src/Anthropic/Services/Beta/Messages/IBatchService.cs
+[2025-11-18T23:14:11.360251] DONE: ./src/Anthropic/Services/Beta/Messages/IBatchService.cs -> IBatchService.cs_docs.md, IBatchService.cs_kw.md (8 keywords)
+[2025-11-18T23:14:11.360405] [427/438] Processing: ./src/Anthropic/Services/Beta/ModelService.cs
+[2025-11-18T23:14:11.363371] DONE: ./src/Anthropic/Services/Beta/ModelService.cs -> ModelService.cs_docs.md, ModelService.cs_kw.md (11 keywords)
+[2025-11-18T23:14:11.363544] [428/438] Processing: ./src/Anthropic/Services/Beta/SkillService.cs
+[2025-11-18T23:14:11.369086] DONE: ./src/Anthropic/Services/Beta/SkillService.cs -> SkillService.cs_docs.md, SkillService.cs_kw.md (17 keywords)
+[2025-11-18T23:14:11.369216] [429/438] Processing: ./src/Anthropic/Services/Beta/Skills/IVersionService.cs
+[2025-11-18T23:14:11.371128] DONE: ./src/Anthropic/Services/Beta/Skills/IVersionService.cs -> IVersionService.cs_docs.md, IVersionService.cs_kw.md (7 keywords)
+[2025-11-18T23:14:11.371282] [430/438] Processing: ./src/Anthropic/Services/Beta/Skills/VersionService.cs
+[2025-11-18T23:14:11.376532] DONE: ./src/Anthropic/Services/Beta/Skills/VersionService.cs -> VersionService.cs_docs.md, VersionService.cs_kw.md (15 keywords)
+[2025-11-18T23:14:11.376678] [431/438] Processing: ./src/Anthropic/Services/BetaService.cs
+[2025-11-18T23:14:11.378607] DONE: ./src/Anthropic/Services/BetaService.cs -> BetaService.cs_docs.md, BetaService.cs_kw.md (6 keywords)
+[2025-11-18T23:14:11.378803] [432/438] Processing: ./src/Anthropic/Services/IBetaService.cs
+[2025-11-18T23:14:11.380208] DONE: ./src/Anthropic/Services/IBetaService.cs -> IBetaService.cs_docs.md, IBetaService.cs_kw.md (5 keywords)
+[2025-11-18T23:14:11.380368] [433/438] Processing: ./src/Anthropic/Services/IMessageService.cs
+[2025-11-18T23:14:11.382685] DONE: ./src/Anthropic/Services/IMessageService.cs -> IMessageService.cs_docs.md, IMessageService.cs_kw.md (9 keywords)
+[2025-11-18T23:14:11.382858] [434/438] Processing: ./src/Anthropic/Services/IModelService.cs
+[2025-11-18T23:14:11.384580] DONE: ./src/Anthropic/Services/IModelService.cs -> IModelService.cs_docs.md, IModelService.cs_kw.md (7 keywords)
+[2025-11-18T23:14:11.384722] [435/438] Processing: ./src/Anthropic/Services/MessageService.cs
+[2025-11-18T23:14:11.389995] DONE: ./src/Anthropic/Services/MessageService.cs -> MessageService.cs_docs.md, MessageService.cs_kw.md (19 keywords)
+[2025-11-18T23:14:11.390161] [436/438] Processing: ./src/Anthropic/Services/Messages/BatchService.cs
+[2025-11-18T23:14:11.396657] DONE: ./src/Anthropic/Services/Messages/BatchService.cs -> BatchService.cs_docs.md, BatchService.cs_kw.md (18 keywords)
+[2025-11-18T23:14:11.396844] [437/438] Processing: ./src/Anthropic/Services/Messages/IBatchService.cs
+[2025-11-18T23:14:11.399797] DONE: ./src/Anthropic/Services/Messages/IBatchService.cs -> IBatchService.cs_docs.md, IBatchService.cs_kw.md (8 keywords)
+[2025-11-18T23:14:11.399982] [438/438] Processing: ./src/Anthropic/Services/ModelService.cs
+[2025-11-18T23:14:11.402712] DONE: ./src/Anthropic/Services/ModelService.cs -> ModelService.cs_docs.md, ModelService.cs_kw.md (12 keywords)
+[2025-11-18T23:14:11.407473] Completed! Processed 428 files, created 856 documentation files

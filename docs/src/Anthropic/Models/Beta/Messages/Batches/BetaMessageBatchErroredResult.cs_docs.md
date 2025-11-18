@@ -1,0 +1,200 @@
+# Documentation: BetaMessageBatchErroredResult.cs
+
+## File Metadata
+
+| Property | Value |
+|----------|-------|
+| **Source Path** | `./src/Anthropic/Models/Beta/Messages/Batches/BetaMessageBatchErroredResult.cs` |
+| **File Name** | `BetaMessageBatchErroredResult.cs` |
+| **Extension** | `.cs` |
+| **Size** | 3472 bytes |
+| **Lines** | 114 |
+| **Characters** | 3359 |
+| **Truncated** | No |
+
+---
+
+## Original Source Code
+
+```csharp
+using System;
+using System.Collections.Frozen;
+using System.Collections.Generic;
+using System.Diagnostics.CodeAnalysis;
+using System.Text.Json;
+using System.Text.Json.Serialization;
+using Anthropic.Core;
+using Anthropic.Exceptions;
+
+namespace Anthropic.Models.Beta.Messages.Batches;
+
+[JsonConverter(typeof(ModelConverter<BetaMessageBatchErroredResult>))]
+public sealed record class BetaMessageBatchErroredResult
+    : ModelBase,
+        IFromRaw<BetaMessageBatchErroredResult>
+{
+    public required BetaErrorResponse Error
+    {
+        get
+        {
+            if (!this._properties.TryGetValue("error", out JsonElement element))
+                throw new AnthropicInvalidDataException(
+                    "'error' cannot be null",
+                    new ArgumentOutOfRangeException("error", "Missing required argument")
+                );
+
+            return JsonSerializer.Deserialize<BetaErrorResponse>(
+                    element,
+                    ModelBase.SerializerOptions
+                )
+                ?? throw new AnthropicInvalidDataException(
+                    "'error' cannot be null",
+                    new ArgumentNullException("error")
+                );
+        }
+        init
+        {
+            this._properties["error"] = JsonSerializer.SerializeToElement(
+                value,
+                ModelBase.SerializerOptions
+            );
+        }
+    }
+
+    public JsonElement Type
+    {
+        get
+        {
+            if (!this._properties.TryGetValue("type", out JsonElement element))
+                throw new AnthropicInvalidDataException(
+                    "'type' cannot be null",
+                    new ArgumentOutOfRangeException("type", "Missing required argument")
+                );
+
+            return JsonSerializer.Deserialize<JsonElement>(element, ModelBase.SerializerOptions);
+        }
+        init
+        {
+            this._properties["type"] = JsonSerializer.SerializeToElement(
+                value,
+                ModelBase.SerializerOptions
+            );
+        }
+    }
+
+    public override void Validate()
+    {
+        this.Error.Validate();
+        if (
+            !JsonElement.DeepEquals(
+                this.Type,
+                JsonSerializer.Deserialize<JsonElement>("\"errored\"")
+            )
+        )
+        {
+            throw new AnthropicInvalidDataException("Invalid value given for constant");
+        }
+    }
+
+    public BetaMessageBatchErroredResult()
+    {
+        this.Type = JsonSerializer.Deserialize<JsonElement>("\"errored\"");
+    }
+
+    public BetaMessageBatchErroredResult(IReadOnlyDictionary<string, JsonElement> properties)
+    {
+        this._properties = [.. properties];
+
+        this.Type = JsonSerializer.Deserialize<JsonElement>("\"errored\"");
+    }
+
+#pragma warning disable CS8618
+    [SetsRequiredMembers]
+    BetaMessageBatchErroredResult(FrozenDictionary<string, JsonElement> properties)
+    {
+        this._properties = [.. properties];
+    }
+#pragma warning restore CS8618
+
+    public static BetaMessageBatchErroredResult FromRawUnchecked(
+        IReadOnlyDictionary<string, JsonElement> properties
+    )
+    {
+        return new(FrozenDictionary.ToFrozenDictionary(properties));
+    }
+
+    [SetsRequiredMembers]
+    public BetaMessageBatchErroredResult(BetaErrorResponse error)
+        : this()
+    {
+        this.Error = error;
+    }
+}
+
+```
+
+---
+
+## High-Level Overview
+
+This C# file defines classes that are part of the Anthropic SDK.
+
+Defines exception or error handling logic.
+
+---
+
+## Detailed Analysis
+
+### C# File Structure
+
+**Namespace(s):** Anthropic.Models.Beta.Messages.Batches
+
+**Classes:** BetaMessageBatchErroredResult
+
+**Public Methods (2):** Validate, FromRawUnchecked
+
+
+---
+
+## Related Files
+
+Related files will be linked here based on dependencies and imports.
+
+**Dependencies (using statements):**
+
+- `System`
+- `System.Collections.Frozen`
+- `System.Collections.Generic`
+- `System.Diagnostics.CodeAnalysis`
+- `System.Text.Json`
+- `System.Text.Json.Serialization`
+- `Anthropic.Core`
+- `Anthropic.Exceptions`
+
+
+---
+
+## Usage and Examples
+
+**Public API Methods:**
+
+- `FromRawUnchecked()`
+
+
+---
+
+## Security and Performance Notes
+
+No immediate security concerns identified.
+
+
+---
+
+## Testing
+
+Corresponding test file may be located at: `./src/Anthropic.Tests/Models/Beta/Messages/Batches/BetaMessageBatchErroredResultTest.cs`
+
+
+---
+
+*Documentation generated by World's Best Repo Book Generator v1.0.0*

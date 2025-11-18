@@ -1,0 +1,298 @@
+# Index: Messages
+
+**Path:** `src/Anthropic/Models/Messages`
+
+---
+
+## Overview
+
+This index provides navigation for all documentation in the `Messages` directory.
+
+---
+
+## Files in This Directory
+
+**86 documented files:**
+
+- **Base64ImageSource.cs**
+  - [Documentation](./Base64ImageSource.cs_docs.md)
+  - [Keywords](./Base64ImageSource.cs_kw.md)
+- **Base64PDFSource.cs**
+  - [Documentation](./Base64PDFSource.cs_docs.md)
+  - [Keywords](./Base64PDFSource.cs_kw.md)
+- **CacheControlEphemeral.cs**
+  - [Documentation](./CacheControlEphemeral.cs_docs.md)
+  - [Keywords](./CacheControlEphemeral.cs_kw.md)
+- **CacheCreation.cs**
+  - [Documentation](./CacheCreation.cs_docs.md)
+  - [Keywords](./CacheCreation.cs_kw.md)
+- **CitationCharLocation.cs**
+  - [Documentation](./CitationCharLocation.cs_docs.md)
+  - [Keywords](./CitationCharLocation.cs_kw.md)
+- **CitationCharLocationParam.cs**
+  - [Documentation](./CitationCharLocationParam.cs_docs.md)
+  - [Keywords](./CitationCharLocationParam.cs_kw.md)
+- **CitationContentBlockLocation.cs**
+  - [Documentation](./CitationContentBlockLocation.cs_docs.md)
+  - [Keywords](./CitationContentBlockLocation.cs_kw.md)
+- **CitationContentBlockLocationParam.cs**
+  - [Documentation](./CitationContentBlockLocationParam.cs_docs.md)
+  - [Keywords](./CitationContentBlockLocationParam.cs_kw.md)
+- **CitationPageLocation.cs**
+  - [Documentation](./CitationPageLocation.cs_docs.md)
+  - [Keywords](./CitationPageLocation.cs_kw.md)
+- **CitationPageLocationParam.cs**
+  - [Documentation](./CitationPageLocationParam.cs_docs.md)
+  - [Keywords](./CitationPageLocationParam.cs_kw.md)
+- **CitationSearchResultLocationParam.cs**
+  - [Documentation](./CitationSearchResultLocationParam.cs_docs.md)
+  - [Keywords](./CitationSearchResultLocationParam.cs_kw.md)
+- **CitationWebSearchResultLocationParam.cs**
+  - [Documentation](./CitationWebSearchResultLocationParam.cs_docs.md)
+  - [Keywords](./CitationWebSearchResultLocationParam.cs_kw.md)
+- **CitationsConfigParam.cs**
+  - [Documentation](./CitationsConfigParam.cs_docs.md)
+  - [Keywords](./CitationsConfigParam.cs_kw.md)
+- **CitationsDelta.cs**
+  - [Documentation](./CitationsDelta.cs_docs.md)
+  - [Keywords](./CitationsDelta.cs_kw.md)
+- **CitationsSearchResultLocation.cs**
+  - [Documentation](./CitationsSearchResultLocation.cs_docs.md)
+  - [Keywords](./CitationsSearchResultLocation.cs_kw.md)
+- **CitationsWebSearchResultLocation.cs**
+  - [Documentation](./CitationsWebSearchResultLocation.cs_docs.md)
+  - [Keywords](./CitationsWebSearchResultLocation.cs_kw.md)
+- **ContentBlock.cs**
+  - [Documentation](./ContentBlock.cs_docs.md)
+  - [Keywords](./ContentBlock.cs_kw.md)
+- **ContentBlockParam.cs**
+  - [Documentation](./ContentBlockParam.cs_docs.md)
+  - [Keywords](./ContentBlockParam.cs_kw.md)
+- **ContentBlockSource.cs**
+  - [Documentation](./ContentBlockSource.cs_docs.md)
+  - [Keywords](./ContentBlockSource.cs_kw.md)
+- **ContentBlockSourceContent.cs**
+  - [Documentation](./ContentBlockSourceContent.cs_docs.md)
+  - [Keywords](./ContentBlockSourceContent.cs_kw.md)
+- **DocumentBlockParam.cs**
+  - [Documentation](./DocumentBlockParam.cs_docs.md)
+  - [Keywords](./DocumentBlockParam.cs_kw.md)
+- **ImageBlockParam.cs**
+  - [Documentation](./ImageBlockParam.cs_docs.md)
+  - [Keywords](./ImageBlockParam.cs_kw.md)
+- **InputJSONDelta.cs**
+  - [Documentation](./InputJSONDelta.cs_docs.md)
+  - [Keywords](./InputJSONDelta.cs_kw.md)
+- **Message.cs**
+  - [Documentation](./Message.cs_docs.md)
+  - [Keywords](./Message.cs_kw.md)
+- **MessageCountTokensParams.cs**
+  - [Documentation](./MessageCountTokensParams.cs_docs.md)
+  - [Keywords](./MessageCountTokensParams.cs_kw.md)
+- **MessageCountTokensTool.cs**
+  - [Documentation](./MessageCountTokensTool.cs_docs.md)
+  - [Keywords](./MessageCountTokensTool.cs_kw.md)
+- **MessageCreateParams.cs**
+  - [Documentation](./MessageCreateParams.cs_docs.md)
+  - [Keywords](./MessageCreateParams.cs_kw.md)
+- **MessageDeltaUsage.cs**
+  - [Documentation](./MessageDeltaUsage.cs_docs.md)
+  - [Keywords](./MessageDeltaUsage.cs_kw.md)
+- **MessageParam.cs**
+  - [Documentation](./MessageParam.cs_docs.md)
+  - [Keywords](./MessageParam.cs_kw.md)
+- **MessageTokensCount.cs**
+  - [Documentation](./MessageTokensCount.cs_docs.md)
+  - [Keywords](./MessageTokensCount.cs_kw.md)
+- **Metadata.cs**
+  - [Documentation](./Metadata.cs_docs.md)
+  - [Keywords](./Metadata.cs_kw.md)
+- **Model.cs**
+  - [Documentation](./Model.cs_docs.md)
+  - [Keywords](./Model.cs_kw.md)
+- **PlainTextSource.cs**
+  - [Documentation](./PlainTextSource.cs_docs.md)
+  - [Keywords](./PlainTextSource.cs_kw.md)
+- **RawContentBlockDelta.cs**
+  - [Documentation](./RawContentBlockDelta.cs_docs.md)
+  - [Keywords](./RawContentBlockDelta.cs_kw.md)
+- **RawContentBlockDeltaEvent.cs**
+  - [Documentation](./RawContentBlockDeltaEvent.cs_docs.md)
+  - [Keywords](./RawContentBlockDeltaEvent.cs_kw.md)
+- **RawContentBlockStartEvent.cs**
+  - [Documentation](./RawContentBlockStartEvent.cs_docs.md)
+  - [Keywords](./RawContentBlockStartEvent.cs_kw.md)
+- **RawContentBlockStopEvent.cs**
+  - [Documentation](./RawContentBlockStopEvent.cs_docs.md)
+  - [Keywords](./RawContentBlockStopEvent.cs_kw.md)
+- **RawMessageDeltaEvent.cs**
+  - [Documentation](./RawMessageDeltaEvent.cs_docs.md)
+  - [Keywords](./RawMessageDeltaEvent.cs_kw.md)
+- **RawMessageStartEvent.cs**
+  - [Documentation](./RawMessageStartEvent.cs_docs.md)
+  - [Keywords](./RawMessageStartEvent.cs_kw.md)
+- **RawMessageStopEvent.cs**
+  - [Documentation](./RawMessageStopEvent.cs_docs.md)
+  - [Keywords](./RawMessageStopEvent.cs_kw.md)
+- **RawMessageStreamEvent.cs**
+  - [Documentation](./RawMessageStreamEvent.cs_docs.md)
+  - [Keywords](./RawMessageStreamEvent.cs_kw.md)
+- **RedactedThinkingBlock.cs**
+  - [Documentation](./RedactedThinkingBlock.cs_docs.md)
+  - [Keywords](./RedactedThinkingBlock.cs_kw.md)
+- **RedactedThinkingBlockParam.cs**
+  - [Documentation](./RedactedThinkingBlockParam.cs_docs.md)
+  - [Keywords](./RedactedThinkingBlockParam.cs_kw.md)
+- **SearchResultBlockParam.cs**
+  - [Documentation](./SearchResultBlockParam.cs_docs.md)
+  - [Keywords](./SearchResultBlockParam.cs_kw.md)
+- **ServerToolUsage.cs**
+  - [Documentation](./ServerToolUsage.cs_docs.md)
+  - [Keywords](./ServerToolUsage.cs_kw.md)
+- **ServerToolUseBlock.cs**
+  - [Documentation](./ServerToolUseBlock.cs_docs.md)
+  - [Keywords](./ServerToolUseBlock.cs_kw.md)
+- **ServerToolUseBlockParam.cs**
+  - [Documentation](./ServerToolUseBlockParam.cs_docs.md)
+  - [Keywords](./ServerToolUseBlockParam.cs_kw.md)
+- **SignatureDelta.cs**
+  - [Documentation](./SignatureDelta.cs_docs.md)
+  - [Keywords](./SignatureDelta.cs_kw.md)
+- **StopReason.cs**
+  - [Documentation](./StopReason.cs_docs.md)
+  - [Keywords](./StopReason.cs_kw.md)
+- **TextBlock.cs**
+  - [Documentation](./TextBlock.cs_docs.md)
+  - [Keywords](./TextBlock.cs_kw.md)
+- **TextBlockParam.cs**
+  - [Documentation](./TextBlockParam.cs_docs.md)
+  - [Keywords](./TextBlockParam.cs_kw.md)
+- **TextCitation.cs**
+  - [Documentation](./TextCitation.cs_docs.md)
+  - [Keywords](./TextCitation.cs_kw.md)
+- **TextCitationParam.cs**
+  - [Documentation](./TextCitationParam.cs_docs.md)
+  - [Keywords](./TextCitationParam.cs_kw.md)
+- **TextDelta.cs**
+  - [Documentation](./TextDelta.cs_docs.md)
+  - [Keywords](./TextDelta.cs_kw.md)
+- **ThinkingBlock.cs**
+  - [Documentation](./ThinkingBlock.cs_docs.md)
+  - [Keywords](./ThinkingBlock.cs_kw.md)
+- **ThinkingBlockParam.cs**
+  - [Documentation](./ThinkingBlockParam.cs_docs.md)
+  - [Keywords](./ThinkingBlockParam.cs_kw.md)
+- **ThinkingConfigDisabled.cs**
+  - [Documentation](./ThinkingConfigDisabled.cs_docs.md)
+  - [Keywords](./ThinkingConfigDisabled.cs_kw.md)
+- **ThinkingConfigEnabled.cs**
+  - [Documentation](./ThinkingConfigEnabled.cs_docs.md)
+  - [Keywords](./ThinkingConfigEnabled.cs_kw.md)
+- **ThinkingConfigParam.cs**
+  - [Documentation](./ThinkingConfigParam.cs_docs.md)
+  - [Keywords](./ThinkingConfigParam.cs_kw.md)
+- **ThinkingDelta.cs**
+  - [Documentation](./ThinkingDelta.cs_docs.md)
+  - [Keywords](./ThinkingDelta.cs_kw.md)
+- **Tool.cs**
+  - [Documentation](./Tool.cs_docs.md)
+  - [Keywords](./Tool.cs_kw.md)
+- **ToolBash20250124.cs**
+  - [Documentation](./ToolBash20250124.cs_docs.md)
+  - [Keywords](./ToolBash20250124.cs_kw.md)
+- **ToolChoice.cs**
+  - [Documentation](./ToolChoice.cs_docs.md)
+  - [Keywords](./ToolChoice.cs_kw.md)
+- **ToolChoiceAny.cs**
+  - [Documentation](./ToolChoiceAny.cs_docs.md)
+  - [Keywords](./ToolChoiceAny.cs_kw.md)
+- **ToolChoiceAuto.cs**
+  - [Documentation](./ToolChoiceAuto.cs_docs.md)
+  - [Keywords](./ToolChoiceAuto.cs_kw.md)
+- **ToolChoiceNone.cs**
+  - [Documentation](./ToolChoiceNone.cs_docs.md)
+  - [Keywords](./ToolChoiceNone.cs_kw.md)
+- **ToolChoiceTool.cs**
+  - [Documentation](./ToolChoiceTool.cs_docs.md)
+  - [Keywords](./ToolChoiceTool.cs_kw.md)
+- **ToolResultBlockParam.cs**
+  - [Documentation](./ToolResultBlockParam.cs_docs.md)
+  - [Keywords](./ToolResultBlockParam.cs_kw.md)
+- **ToolTextEditor20250124.cs**
+  - [Documentation](./ToolTextEditor20250124.cs_docs.md)
+  - [Keywords](./ToolTextEditor20250124.cs_kw.md)
+- **ToolTextEditor20250429.cs**
+  - [Documentation](./ToolTextEditor20250429.cs_docs.md)
+  - [Keywords](./ToolTextEditor20250429.cs_kw.md)
+- **ToolTextEditor20250728.cs**
+  - [Documentation](./ToolTextEditor20250728.cs_docs.md)
+  - [Keywords](./ToolTextEditor20250728.cs_kw.md)
+- **ToolUnion.cs**
+  - [Documentation](./ToolUnion.cs_docs.md)
+  - [Keywords](./ToolUnion.cs_kw.md)
+- **ToolUseBlock.cs**
+  - [Documentation](./ToolUseBlock.cs_docs.md)
+  - [Keywords](./ToolUseBlock.cs_kw.md)
+- **ToolUseBlockParam.cs**
+  - [Documentation](./ToolUseBlockParam.cs_docs.md)
+  - [Keywords](./ToolUseBlockParam.cs_kw.md)
+- **URLImageSource.cs**
+  - [Documentation](./URLImageSource.cs_docs.md)
+  - [Keywords](./URLImageSource.cs_kw.md)
+- **URLPDFSource.cs**
+  - [Documentation](./URLPDFSource.cs_docs.md)
+  - [Keywords](./URLPDFSource.cs_kw.md)
+- **Usage.cs**
+  - [Documentation](./Usage.cs_docs.md)
+  - [Keywords](./Usage.cs_kw.md)
+- **WebSearchResultBlock.cs**
+  - [Documentation](./WebSearchResultBlock.cs_docs.md)
+  - [Keywords](./WebSearchResultBlock.cs_kw.md)
+- **WebSearchResultBlockParam.cs**
+  - [Documentation](./WebSearchResultBlockParam.cs_docs.md)
+  - [Keywords](./WebSearchResultBlockParam.cs_kw.md)
+- **WebSearchTool20250305.cs**
+  - [Documentation](./WebSearchTool20250305.cs_docs.md)
+  - [Keywords](./WebSearchTool20250305.cs_kw.md)
+- **WebSearchToolRequestError.cs**
+  - [Documentation](./WebSearchToolRequestError.cs_docs.md)
+  - [Keywords](./WebSearchToolRequestError.cs_kw.md)
+- **WebSearchToolResultBlock.cs**
+  - [Documentation](./WebSearchToolResultBlock.cs_docs.md)
+  - [Keywords](./WebSearchToolResultBlock.cs_kw.md)
+- **WebSearchToolResultBlockContent.cs**
+  - [Documentation](./WebSearchToolResultBlockContent.cs_docs.md)
+  - [Keywords](./WebSearchToolResultBlockContent.cs_kw.md)
+- **WebSearchToolResultBlockParam.cs**
+  - [Documentation](./WebSearchToolResultBlockParam.cs_docs.md)
+  - [Keywords](./WebSearchToolResultBlockParam.cs_kw.md)
+- **WebSearchToolResultBlockParamContent.cs**
+  - [Documentation](./WebSearchToolResultBlockParamContent.cs_docs.md)
+  - [Keywords](./WebSearchToolResultBlockParamContent.cs_kw.md)
+- **WebSearchToolResultError.cs**
+  - [Documentation](./WebSearchToolResultError.cs_docs.md)
+  - [Keywords](./WebSearchToolResultError.cs_kw.md)
+
+---
+
+## Subdirectories
+
+- [Batches/](./Batches/index.md)
+
+---
+
+## Related Documentation
+
+- [Folder Overview](./doc.md)
+- [Keyword Index](./sub.md)
+
+---
+
+## Navigation
+
+- [↑ Parent: Models](../index.md)
+- [🏠 Documentation Home](../../index.md)
+
+---
+
+*Generated by World's Best Repo Book Generator v1.0.0*

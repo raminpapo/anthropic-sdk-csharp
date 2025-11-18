@@ -1,0 +1,538 @@
+# Index: Messages
+
+**Path:** `src/Anthropic/Models/Beta/Messages`
+
+---
+
+## Overview
+
+This index provides navigation for all documentation in the `Messages` directory.
+
+---
+
+## Files in This Directory
+
+**166 documented files:**
+
+- **BetaAllThinkingTurns.cs**
+  - [Documentation](./BetaAllThinkingTurns.cs_docs.md)
+  - [Keywords](./BetaAllThinkingTurns.cs_kw.md)
+- **BetaBase64ImageSource.cs**
+  - [Documentation](./BetaBase64ImageSource.cs_docs.md)
+  - [Keywords](./BetaBase64ImageSource.cs_kw.md)
+- **BetaBase64PDFSource.cs**
+  - [Documentation](./BetaBase64PDFSource.cs_docs.md)
+  - [Keywords](./BetaBase64PDFSource.cs_kw.md)
+- **BetaBashCodeExecutionOutputBlock.cs**
+  - [Documentation](./BetaBashCodeExecutionOutputBlock.cs_docs.md)
+  - [Keywords](./BetaBashCodeExecutionOutputBlock.cs_kw.md)
+- **BetaBashCodeExecutionOutputBlockParam.cs**
+  - [Documentation](./BetaBashCodeExecutionOutputBlockParam.cs_docs.md)
+  - [Keywords](./BetaBashCodeExecutionOutputBlockParam.cs_kw.md)
+- **BetaBashCodeExecutionResultBlock.cs**
+  - [Documentation](./BetaBashCodeExecutionResultBlock.cs_docs.md)
+  - [Keywords](./BetaBashCodeExecutionResultBlock.cs_kw.md)
+- **BetaBashCodeExecutionResultBlockParam.cs**
+  - [Documentation](./BetaBashCodeExecutionResultBlockParam.cs_docs.md)
+  - [Keywords](./BetaBashCodeExecutionResultBlockParam.cs_kw.md)
+- **BetaBashCodeExecutionToolResultBlock.cs**
+  - [Documentation](./BetaBashCodeExecutionToolResultBlock.cs_docs.md)
+  - [Keywords](./BetaBashCodeExecutionToolResultBlock.cs_kw.md)
+- **BetaBashCodeExecutionToolResultBlockParam.cs**
+  - [Documentation](./BetaBashCodeExecutionToolResultBlockParam.cs_docs.md)
+  - [Keywords](./BetaBashCodeExecutionToolResultBlockParam.cs_kw.md)
+- **BetaBashCodeExecutionToolResultError.cs**
+  - [Documentation](./BetaBashCodeExecutionToolResultError.cs_docs.md)
+  - [Keywords](./BetaBashCodeExecutionToolResultError.cs_kw.md)
+- **BetaBashCodeExecutionToolResultErrorParam.cs**
+  - [Documentation](./BetaBashCodeExecutionToolResultErrorParam.cs_docs.md)
+  - [Keywords](./BetaBashCodeExecutionToolResultErrorParam.cs_kw.md)
+- **BetaCacheControlEphemeral.cs**
+  - [Documentation](./BetaCacheControlEphemeral.cs_docs.md)
+  - [Keywords](./BetaCacheControlEphemeral.cs_kw.md)
+- **BetaCacheCreation.cs**
+  - [Documentation](./BetaCacheCreation.cs_docs.md)
+  - [Keywords](./BetaCacheCreation.cs_kw.md)
+- **BetaCitationCharLocation.cs**
+  - [Documentation](./BetaCitationCharLocation.cs_docs.md)
+  - [Keywords](./BetaCitationCharLocation.cs_kw.md)
+- **BetaCitationCharLocationParam.cs**
+  - [Documentation](./BetaCitationCharLocationParam.cs_docs.md)
+  - [Keywords](./BetaCitationCharLocationParam.cs_kw.md)
+- **BetaCitationConfig.cs**
+  - [Documentation](./BetaCitationConfig.cs_docs.md)
+  - [Keywords](./BetaCitationConfig.cs_kw.md)
+- **BetaCitationContentBlockLocation.cs**
+  - [Documentation](./BetaCitationContentBlockLocation.cs_docs.md)
+  - [Keywords](./BetaCitationContentBlockLocation.cs_kw.md)
+- **BetaCitationContentBlockLocationParam.cs**
+  - [Documentation](./BetaCitationContentBlockLocationParam.cs_docs.md)
+  - [Keywords](./BetaCitationContentBlockLocationParam.cs_kw.md)
+- **BetaCitationPageLocation.cs**
+  - [Documentation](./BetaCitationPageLocation.cs_docs.md)
+  - [Keywords](./BetaCitationPageLocation.cs_kw.md)
+- **BetaCitationPageLocationParam.cs**
+  - [Documentation](./BetaCitationPageLocationParam.cs_docs.md)
+  - [Keywords](./BetaCitationPageLocationParam.cs_kw.md)
+- **BetaCitationSearchResultLocation.cs**
+  - [Documentation](./BetaCitationSearchResultLocation.cs_docs.md)
+  - [Keywords](./BetaCitationSearchResultLocation.cs_kw.md)
+- **BetaCitationSearchResultLocationParam.cs**
+  - [Documentation](./BetaCitationSearchResultLocationParam.cs_docs.md)
+  - [Keywords](./BetaCitationSearchResultLocationParam.cs_kw.md)
+- **BetaCitationWebSearchResultLocationParam.cs**
+  - [Documentation](./BetaCitationWebSearchResultLocationParam.cs_docs.md)
+  - [Keywords](./BetaCitationWebSearchResultLocationParam.cs_kw.md)
+- **BetaCitationsConfigParam.cs**
+  - [Documentation](./BetaCitationsConfigParam.cs_docs.md)
+  - [Keywords](./BetaCitationsConfigParam.cs_kw.md)
+- **BetaCitationsDelta.cs**
+  - [Documentation](./BetaCitationsDelta.cs_docs.md)
+  - [Keywords](./BetaCitationsDelta.cs_kw.md)
+- **BetaCitationsWebSearchResultLocation.cs**
+  - [Documentation](./BetaCitationsWebSearchResultLocation.cs_docs.md)
+  - [Keywords](./BetaCitationsWebSearchResultLocation.cs_kw.md)
+- **BetaClearThinking20251015Edit.cs**
+  - [Documentation](./BetaClearThinking20251015Edit.cs_docs.md)
+  - [Keywords](./BetaClearThinking20251015Edit.cs_kw.md)
+- **BetaClearThinking20251015EditResponse.cs**
+  - [Documentation](./BetaClearThinking20251015EditResponse.cs_docs.md)
+  - [Keywords](./BetaClearThinking20251015EditResponse.cs_kw.md)
+- **BetaClearToolUses20250919Edit.cs**
+  - [Documentation](./BetaClearToolUses20250919Edit.cs_docs.md)
+  - [Keywords](./BetaClearToolUses20250919Edit.cs_kw.md)
+- **BetaClearToolUses20250919EditResponse.cs**
+  - [Documentation](./BetaClearToolUses20250919EditResponse.cs_docs.md)
+  - [Keywords](./BetaClearToolUses20250919EditResponse.cs_kw.md)
+- **BetaCodeExecutionOutputBlock.cs**
+  - [Documentation](./BetaCodeExecutionOutputBlock.cs_docs.md)
+  - [Keywords](./BetaCodeExecutionOutputBlock.cs_kw.md)
+- **BetaCodeExecutionOutputBlockParam.cs**
+  - [Documentation](./BetaCodeExecutionOutputBlockParam.cs_docs.md)
+  - [Keywords](./BetaCodeExecutionOutputBlockParam.cs_kw.md)
+- **BetaCodeExecutionResultBlock.cs**
+  - [Documentation](./BetaCodeExecutionResultBlock.cs_docs.md)
+  - [Keywords](./BetaCodeExecutionResultBlock.cs_kw.md)
+- **BetaCodeExecutionResultBlockParam.cs**
+  - [Documentation](./BetaCodeExecutionResultBlockParam.cs_docs.md)
+  - [Keywords](./BetaCodeExecutionResultBlockParam.cs_kw.md)
+- **BetaCodeExecutionTool20250522.cs**
+  - [Documentation](./BetaCodeExecutionTool20250522.cs_docs.md)
+  - [Keywords](./BetaCodeExecutionTool20250522.cs_kw.md)
+- **BetaCodeExecutionTool20250825.cs**
+  - [Documentation](./BetaCodeExecutionTool20250825.cs_docs.md)
+  - [Keywords](./BetaCodeExecutionTool20250825.cs_kw.md)
+- **BetaCodeExecutionToolResultBlock.cs**
+  - [Documentation](./BetaCodeExecutionToolResultBlock.cs_docs.md)
+  - [Keywords](./BetaCodeExecutionToolResultBlock.cs_kw.md)
+- **BetaCodeExecutionToolResultBlockContent.cs**
+  - [Documentation](./BetaCodeExecutionToolResultBlockContent.cs_docs.md)
+  - [Keywords](./BetaCodeExecutionToolResultBlockContent.cs_kw.md)
+- **BetaCodeExecutionToolResultBlockParam.cs**
+  - [Documentation](./BetaCodeExecutionToolResultBlockParam.cs_docs.md)
+  - [Keywords](./BetaCodeExecutionToolResultBlockParam.cs_kw.md)
+- **BetaCodeExecutionToolResultBlockParamContent.cs**
+  - [Documentation](./BetaCodeExecutionToolResultBlockParamContent.cs_docs.md)
+  - [Keywords](./BetaCodeExecutionToolResultBlockParamContent.cs_kw.md)
+- **BetaCodeExecutionToolResultError.cs**
+  - [Documentation](./BetaCodeExecutionToolResultError.cs_docs.md)
+  - [Keywords](./BetaCodeExecutionToolResultError.cs_kw.md)
+- **BetaCodeExecutionToolResultErrorCode.cs**
+  - [Documentation](./BetaCodeExecutionToolResultErrorCode.cs_docs.md)
+  - [Keywords](./BetaCodeExecutionToolResultErrorCode.cs_kw.md)
+- **BetaCodeExecutionToolResultErrorParam.cs**
+  - [Documentation](./BetaCodeExecutionToolResultErrorParam.cs_docs.md)
+  - [Keywords](./BetaCodeExecutionToolResultErrorParam.cs_kw.md)
+- **BetaContainer.cs**
+  - [Documentation](./BetaContainer.cs_docs.md)
+  - [Keywords](./BetaContainer.cs_kw.md)
+- **BetaContainerParams.cs**
+  - [Documentation](./BetaContainerParams.cs_docs.md)
+  - [Keywords](./BetaContainerParams.cs_kw.md)
+- **BetaContainerUploadBlock.cs**
+  - [Documentation](./BetaContainerUploadBlock.cs_docs.md)
+  - [Keywords](./BetaContainerUploadBlock.cs_kw.md)
+- **BetaContainerUploadBlockParam.cs**
+  - [Documentation](./BetaContainerUploadBlockParam.cs_docs.md)
+  - [Keywords](./BetaContainerUploadBlockParam.cs_kw.md)
+- **BetaContentBlock.cs**
+  - [Documentation](./BetaContentBlock.cs_docs.md)
+  - [Keywords](./BetaContentBlock.cs_kw.md)
+- **BetaContentBlockParam.cs**
+  - [Documentation](./BetaContentBlockParam.cs_docs.md)
+  - [Keywords](./BetaContentBlockParam.cs_kw.md)
+- **BetaContentBlockSource.cs**
+  - [Documentation](./BetaContentBlockSource.cs_docs.md)
+  - [Keywords](./BetaContentBlockSource.cs_kw.md)
+- **BetaContextManagementConfig.cs**
+  - [Documentation](./BetaContextManagementConfig.cs_docs.md)
+  - [Keywords](./BetaContextManagementConfig.cs_kw.md)
+- **BetaContextManagementResponse.cs**
+  - [Documentation](./BetaContextManagementResponse.cs_docs.md)
+  - [Keywords](./BetaContextManagementResponse.cs_kw.md)
+- **BetaCountTokensContextManagementResponse.cs**
+  - [Documentation](./BetaCountTokensContextManagementResponse.cs_docs.md)
+  - [Keywords](./BetaCountTokensContextManagementResponse.cs_kw.md)
+- **BetaDocumentBlock.cs**
+  - [Documentation](./BetaDocumentBlock.cs_docs.md)
+  - [Keywords](./BetaDocumentBlock.cs_kw.md)
+- **BetaFileDocumentSource.cs**
+  - [Documentation](./BetaFileDocumentSource.cs_docs.md)
+  - [Keywords](./BetaFileDocumentSource.cs_kw.md)
+- **BetaFileImageSource.cs**
+  - [Documentation](./BetaFileImageSource.cs_docs.md)
+  - [Keywords](./BetaFileImageSource.cs_kw.md)
+- **BetaImageBlockParam.cs**
+  - [Documentation](./BetaImageBlockParam.cs_docs.md)
+  - [Keywords](./BetaImageBlockParam.cs_kw.md)
+- **BetaInputJSONDelta.cs**
+  - [Documentation](./BetaInputJSONDelta.cs_docs.md)
+  - [Keywords](./BetaInputJSONDelta.cs_kw.md)
+- **BetaInputTokensClearAtLeast.cs**
+  - [Documentation](./BetaInputTokensClearAtLeast.cs_docs.md)
+  - [Keywords](./BetaInputTokensClearAtLeast.cs_kw.md)
+- **BetaInputTokensTrigger.cs**
+  - [Documentation](./BetaInputTokensTrigger.cs_docs.md)
+  - [Keywords](./BetaInputTokensTrigger.cs_kw.md)
+- **BetaJSONOutputFormat.cs**
+  - [Documentation](./BetaJSONOutputFormat.cs_docs.md)
+  - [Keywords](./BetaJSONOutputFormat.cs_kw.md)
+- **BetaMCPToolResultBlock.cs**
+  - [Documentation](./BetaMCPToolResultBlock.cs_docs.md)
+  - [Keywords](./BetaMCPToolResultBlock.cs_kw.md)
+- **BetaMCPToolUseBlock.cs**
+  - [Documentation](./BetaMCPToolUseBlock.cs_docs.md)
+  - [Keywords](./BetaMCPToolUseBlock.cs_kw.md)
+- **BetaMCPToolUseBlockParam.cs**
+  - [Documentation](./BetaMCPToolUseBlockParam.cs_docs.md)
+  - [Keywords](./BetaMCPToolUseBlockParam.cs_kw.md)
+- **BetaMemoryTool20250818.cs**
+  - [Documentation](./BetaMemoryTool20250818.cs_docs.md)
+  - [Keywords](./BetaMemoryTool20250818.cs_kw.md)
+- **BetaMemoryTool20250818Command.cs**
+  - [Documentation](./BetaMemoryTool20250818Command.cs_docs.md)
+  - [Keywords](./BetaMemoryTool20250818Command.cs_kw.md)
+- **BetaMemoryTool20250818CreateCommand.cs**
+  - [Documentation](./BetaMemoryTool20250818CreateCommand.cs_docs.md)
+  - [Keywords](./BetaMemoryTool20250818CreateCommand.cs_kw.md)
+- **BetaMemoryTool20250818DeleteCommand.cs**
+  - [Documentation](./BetaMemoryTool20250818DeleteCommand.cs_docs.md)
+  - [Keywords](./BetaMemoryTool20250818DeleteCommand.cs_kw.md)
+- **BetaMemoryTool20250818InsertCommand.cs**
+  - [Documentation](./BetaMemoryTool20250818InsertCommand.cs_docs.md)
+  - [Keywords](./BetaMemoryTool20250818InsertCommand.cs_kw.md)
+- **BetaMemoryTool20250818RenameCommand.cs**
+  - [Documentation](./BetaMemoryTool20250818RenameCommand.cs_docs.md)
+  - [Keywords](./BetaMemoryTool20250818RenameCommand.cs_kw.md)
+- **BetaMemoryTool20250818StrReplaceCommand.cs**
+  - [Documentation](./BetaMemoryTool20250818StrReplaceCommand.cs_docs.md)
+  - [Keywords](./BetaMemoryTool20250818StrReplaceCommand.cs_kw.md)
+- **BetaMemoryTool20250818ViewCommand.cs**
+  - [Documentation](./BetaMemoryTool20250818ViewCommand.cs_docs.md)
+  - [Keywords](./BetaMemoryTool20250818ViewCommand.cs_kw.md)
+- **BetaMessage.cs**
+  - [Documentation](./BetaMessage.cs_docs.md)
+  - [Keywords](./BetaMessage.cs_kw.md)
+- **BetaMessageDeltaUsage.cs**
+  - [Documentation](./BetaMessageDeltaUsage.cs_docs.md)
+  - [Keywords](./BetaMessageDeltaUsage.cs_kw.md)
+- **BetaMessageParam.cs**
+  - [Documentation](./BetaMessageParam.cs_docs.md)
+  - [Keywords](./BetaMessageParam.cs_kw.md)
+- **BetaMessageTokensCount.cs**
+  - [Documentation](./BetaMessageTokensCount.cs_docs.md)
+  - [Keywords](./BetaMessageTokensCount.cs_kw.md)
+- **BetaMetadata.cs**
+  - [Documentation](./BetaMetadata.cs_docs.md)
+  - [Keywords](./BetaMetadata.cs_kw.md)
+- **BetaPlainTextSource.cs**
+  - [Documentation](./BetaPlainTextSource.cs_docs.md)
+  - [Keywords](./BetaPlainTextSource.cs_kw.md)
+- **BetaRawContentBlockDelta.cs**
+  - [Documentation](./BetaRawContentBlockDelta.cs_docs.md)
+  - [Keywords](./BetaRawContentBlockDelta.cs_kw.md)
+- **BetaRawContentBlockDeltaEvent.cs**
+  - [Documentation](./BetaRawContentBlockDeltaEvent.cs_docs.md)
+  - [Keywords](./BetaRawContentBlockDeltaEvent.cs_kw.md)
+- **BetaRawContentBlockStartEvent.cs**
+  - [Documentation](./BetaRawContentBlockStartEvent.cs_docs.md)
+  - [Keywords](./BetaRawContentBlockStartEvent.cs_kw.md)
+- **BetaRawContentBlockStopEvent.cs**
+  - [Documentation](./BetaRawContentBlockStopEvent.cs_docs.md)
+  - [Keywords](./BetaRawContentBlockStopEvent.cs_kw.md)
+- **BetaRawMessageDeltaEvent.cs**
+  - [Documentation](./BetaRawMessageDeltaEvent.cs_docs.md)
+  - [Keywords](./BetaRawMessageDeltaEvent.cs_kw.md)
+- **BetaRawMessageStartEvent.cs**
+  - [Documentation](./BetaRawMessageStartEvent.cs_docs.md)
+  - [Keywords](./BetaRawMessageStartEvent.cs_kw.md)
+- **BetaRawMessageStopEvent.cs**
+  - [Documentation](./BetaRawMessageStopEvent.cs_docs.md)
+  - [Keywords](./BetaRawMessageStopEvent.cs_kw.md)
+- **BetaRawMessageStreamEvent.cs**
+  - [Documentation](./BetaRawMessageStreamEvent.cs_docs.md)
+  - [Keywords](./BetaRawMessageStreamEvent.cs_kw.md)
+- **BetaRedactedThinkingBlock.cs**
+  - [Documentation](./BetaRedactedThinkingBlock.cs_docs.md)
+  - [Keywords](./BetaRedactedThinkingBlock.cs_kw.md)
+- **BetaRedactedThinkingBlockParam.cs**
+  - [Documentation](./BetaRedactedThinkingBlockParam.cs_docs.md)
+  - [Keywords](./BetaRedactedThinkingBlockParam.cs_kw.md)
+- **BetaRequestDocumentBlock.cs**
+  - [Documentation](./BetaRequestDocumentBlock.cs_docs.md)
+  - [Keywords](./BetaRequestDocumentBlock.cs_kw.md)
+- **BetaRequestMCPServerToolConfiguration.cs**
+  - [Documentation](./BetaRequestMCPServerToolConfiguration.cs_docs.md)
+  - [Keywords](./BetaRequestMCPServerToolConfiguration.cs_kw.md)
+- **BetaRequestMCPServerURLDefinition.cs**
+  - [Documentation](./BetaRequestMCPServerURLDefinition.cs_docs.md)
+  - [Keywords](./BetaRequestMCPServerURLDefinition.cs_kw.md)
+- **BetaRequestMCPToolResultBlockParam.cs**
+  - [Documentation](./BetaRequestMCPToolResultBlockParam.cs_docs.md)
+  - [Keywords](./BetaRequestMCPToolResultBlockParam.cs_kw.md)
+- **BetaSearchResultBlockParam.cs**
+  - [Documentation](./BetaSearchResultBlockParam.cs_docs.md)
+  - [Keywords](./BetaSearchResultBlockParam.cs_kw.md)
+- **BetaServerToolUsage.cs**
+  - [Documentation](./BetaServerToolUsage.cs_docs.md)
+  - [Keywords](./BetaServerToolUsage.cs_kw.md)
+- **BetaServerToolUseBlock.cs**
+  - [Documentation](./BetaServerToolUseBlock.cs_docs.md)
+  - [Keywords](./BetaServerToolUseBlock.cs_kw.md)
+- **BetaServerToolUseBlockParam.cs**
+  - [Documentation](./BetaServerToolUseBlockParam.cs_docs.md)
+  - [Keywords](./BetaServerToolUseBlockParam.cs_kw.md)
+- **BetaSignatureDelta.cs**
+  - [Documentation](./BetaSignatureDelta.cs_docs.md)
+  - [Keywords](./BetaSignatureDelta.cs_kw.md)
+- **BetaSkill.cs**
+  - [Documentation](./BetaSkill.cs_docs.md)
+  - [Keywords](./BetaSkill.cs_kw.md)
+- **BetaSkillParams.cs**
+  - [Documentation](./BetaSkillParams.cs_docs.md)
+  - [Keywords](./BetaSkillParams.cs_kw.md)
+- **BetaStopReason.cs**
+  - [Documentation](./BetaStopReason.cs_docs.md)
+  - [Keywords](./BetaStopReason.cs_kw.md)
+- **BetaTextBlock.cs**
+  - [Documentation](./BetaTextBlock.cs_docs.md)
+  - [Keywords](./BetaTextBlock.cs_kw.md)
+- **BetaTextBlockParam.cs**
+  - [Documentation](./BetaTextBlockParam.cs_docs.md)
+  - [Keywords](./BetaTextBlockParam.cs_kw.md)
+- **BetaTextCitation.cs**
+  - [Documentation](./BetaTextCitation.cs_docs.md)
+  - [Keywords](./BetaTextCitation.cs_kw.md)
+- **BetaTextCitationParam.cs**
+  - [Documentation](./BetaTextCitationParam.cs_docs.md)
+  - [Keywords](./BetaTextCitationParam.cs_kw.md)
+- **BetaTextDelta.cs**
+  - [Documentation](./BetaTextDelta.cs_docs.md)
+  - [Keywords](./BetaTextDelta.cs_kw.md)
+- **BetaTextEditorCodeExecutionCreateResultBlock.cs**
+  - [Documentation](./BetaTextEditorCodeExecutionCreateResultBlock.cs_docs.md)
+  - [Keywords](./BetaTextEditorCodeExecutionCreateResultBlock.cs_kw.md)
+- **BetaTextEditorCodeExecutionCreateResultBlockParam.cs**
+  - [Documentation](./BetaTextEditorCodeExecutionCreateResultBlockParam.cs_docs.md)
+  - [Keywords](./BetaTextEditorCodeExecutionCreateResultBlockParam.cs_kw.md)
+- **BetaTextEditorCodeExecutionStrReplaceResultBlock.cs**
+  - [Documentation](./BetaTextEditorCodeExecutionStrReplaceResultBlock.cs_docs.md)
+  - [Keywords](./BetaTextEditorCodeExecutionStrReplaceResultBlock.cs_kw.md)
+- **BetaTextEditorCodeExecutionStrReplaceResultBlockParam.cs**
+  - [Documentation](./BetaTextEditorCodeExecutionStrReplaceResultBlockParam.cs_docs.md)
+  - [Keywords](./BetaTextEditorCodeExecutionStrReplaceResultBlockParam.cs_kw.md)
+- **BetaTextEditorCodeExecutionToolResultBlock.cs**
+  - [Documentation](./BetaTextEditorCodeExecutionToolResultBlock.cs_docs.md)
+  - [Keywords](./BetaTextEditorCodeExecutionToolResultBlock.cs_kw.md)
+- **BetaTextEditorCodeExecutionToolResultBlockParam.cs**
+  - [Documentation](./BetaTextEditorCodeExecutionToolResultBlockParam.cs_docs.md)
+  - [Keywords](./BetaTextEditorCodeExecutionToolResultBlockParam.cs_kw.md)
+- **BetaTextEditorCodeExecutionToolResultError.cs**
+  - [Documentation](./BetaTextEditorCodeExecutionToolResultError.cs_docs.md)
+  - [Keywords](./BetaTextEditorCodeExecutionToolResultError.cs_kw.md)
+- **BetaTextEditorCodeExecutionToolResultErrorParam.cs**
+  - [Documentation](./BetaTextEditorCodeExecutionToolResultErrorParam.cs_docs.md)
+  - [Keywords](./BetaTextEditorCodeExecutionToolResultErrorParam.cs_kw.md)
+- **BetaTextEditorCodeExecutionViewResultBlock.cs**
+  - [Documentation](./BetaTextEditorCodeExecutionViewResultBlock.cs_docs.md)
+  - [Keywords](./BetaTextEditorCodeExecutionViewResultBlock.cs_kw.md)
+- **BetaTextEditorCodeExecutionViewResultBlockParam.cs**
+  - [Documentation](./BetaTextEditorCodeExecutionViewResultBlockParam.cs_docs.md)
+  - [Keywords](./BetaTextEditorCodeExecutionViewResultBlockParam.cs_kw.md)
+- **BetaThinkingBlock.cs**
+  - [Documentation](./BetaThinkingBlock.cs_docs.md)
+  - [Keywords](./BetaThinkingBlock.cs_kw.md)
+- **BetaThinkingBlockParam.cs**
+  - [Documentation](./BetaThinkingBlockParam.cs_docs.md)
+  - [Keywords](./BetaThinkingBlockParam.cs_kw.md)
+- **BetaThinkingConfigDisabled.cs**
+  - [Documentation](./BetaThinkingConfigDisabled.cs_docs.md)
+  - [Keywords](./BetaThinkingConfigDisabled.cs_kw.md)
+- **BetaThinkingConfigEnabled.cs**
+  - [Documentation](./BetaThinkingConfigEnabled.cs_docs.md)
+  - [Keywords](./BetaThinkingConfigEnabled.cs_kw.md)
+- **BetaThinkingConfigParam.cs**
+  - [Documentation](./BetaThinkingConfigParam.cs_docs.md)
+  - [Keywords](./BetaThinkingConfigParam.cs_kw.md)
+- **BetaThinkingDelta.cs**
+  - [Documentation](./BetaThinkingDelta.cs_docs.md)
+  - [Keywords](./BetaThinkingDelta.cs_kw.md)
+- **BetaThinkingTurns.cs**
+  - [Documentation](./BetaThinkingTurns.cs_docs.md)
+  - [Keywords](./BetaThinkingTurns.cs_kw.md)
+- **BetaTool.cs**
+  - [Documentation](./BetaTool.cs_docs.md)
+  - [Keywords](./BetaTool.cs_kw.md)
+- **BetaToolBash20241022.cs**
+  - [Documentation](./BetaToolBash20241022.cs_docs.md)
+  - [Keywords](./BetaToolBash20241022.cs_kw.md)
+- **BetaToolBash20250124.cs**
+  - [Documentation](./BetaToolBash20250124.cs_docs.md)
+  - [Keywords](./BetaToolBash20250124.cs_kw.md)
+- **BetaToolChoice.cs**
+  - [Documentation](./BetaToolChoice.cs_docs.md)
+  - [Keywords](./BetaToolChoice.cs_kw.md)
+- **BetaToolChoiceAny.cs**
+  - [Documentation](./BetaToolChoiceAny.cs_docs.md)
+  - [Keywords](./BetaToolChoiceAny.cs_kw.md)
+- **BetaToolChoiceAuto.cs**
+  - [Documentation](./BetaToolChoiceAuto.cs_docs.md)
+  - [Keywords](./BetaToolChoiceAuto.cs_kw.md)
+- **BetaToolChoiceNone.cs**
+  - [Documentation](./BetaToolChoiceNone.cs_docs.md)
+  - [Keywords](./BetaToolChoiceNone.cs_kw.md)
+- **BetaToolChoiceTool.cs**
+  - [Documentation](./BetaToolChoiceTool.cs_docs.md)
+  - [Keywords](./BetaToolChoiceTool.cs_kw.md)
+- **BetaToolComputerUse20241022.cs**
+  - [Documentation](./BetaToolComputerUse20241022.cs_docs.md)
+  - [Keywords](./BetaToolComputerUse20241022.cs_kw.md)
+- **BetaToolComputerUse20250124.cs**
+  - [Documentation](./BetaToolComputerUse20250124.cs_docs.md)
+  - [Keywords](./BetaToolComputerUse20250124.cs_kw.md)
+- **BetaToolResultBlockParam.cs**
+  - [Documentation](./BetaToolResultBlockParam.cs_docs.md)
+  - [Keywords](./BetaToolResultBlockParam.cs_kw.md)
+- **BetaToolTextEditor20241022.cs**
+  - [Documentation](./BetaToolTextEditor20241022.cs_docs.md)
+  - [Keywords](./BetaToolTextEditor20241022.cs_kw.md)
+- **BetaToolTextEditor20250124.cs**
+  - [Documentation](./BetaToolTextEditor20250124.cs_docs.md)
+  - [Keywords](./BetaToolTextEditor20250124.cs_kw.md)
+- **BetaToolTextEditor20250429.cs**
+  - [Documentation](./BetaToolTextEditor20250429.cs_docs.md)
+  - [Keywords](./BetaToolTextEditor20250429.cs_kw.md)
+- **BetaToolTextEditor20250728.cs**
+  - [Documentation](./BetaToolTextEditor20250728.cs_docs.md)
+  - [Keywords](./BetaToolTextEditor20250728.cs_kw.md)
+- **BetaToolUnion.cs**
+  - [Documentation](./BetaToolUnion.cs_docs.md)
+  - [Keywords](./BetaToolUnion.cs_kw.md)
+- **BetaToolUseBlock.cs**
+  - [Documentation](./BetaToolUseBlock.cs_docs.md)
+  - [Keywords](./BetaToolUseBlock.cs_kw.md)
+- **BetaToolUseBlockParam.cs**
+  - [Documentation](./BetaToolUseBlockParam.cs_docs.md)
+  - [Keywords](./BetaToolUseBlockParam.cs_kw.md)
+- **BetaToolUsesKeep.cs**
+  - [Documentation](./BetaToolUsesKeep.cs_docs.md)
+  - [Keywords](./BetaToolUsesKeep.cs_kw.md)
+- **BetaToolUsesTrigger.cs**
+  - [Documentation](./BetaToolUsesTrigger.cs_docs.md)
+  - [Keywords](./BetaToolUsesTrigger.cs_kw.md)
+- **BetaURLImageSource.cs**
+  - [Documentation](./BetaURLImageSource.cs_docs.md)
+  - [Keywords](./BetaURLImageSource.cs_kw.md)
+- **BetaURLPDFSource.cs**
+  - [Documentation](./BetaURLPDFSource.cs_docs.md)
+  - [Keywords](./BetaURLPDFSource.cs_kw.md)
+- **BetaUsage.cs**
+  - [Documentation](./BetaUsage.cs_docs.md)
+  - [Keywords](./BetaUsage.cs_kw.md)
+- **BetaWebFetchBlock.cs**
+  - [Documentation](./BetaWebFetchBlock.cs_docs.md)
+  - [Keywords](./BetaWebFetchBlock.cs_kw.md)
+- **BetaWebFetchBlockParam.cs**
+  - [Documentation](./BetaWebFetchBlockParam.cs_docs.md)
+  - [Keywords](./BetaWebFetchBlockParam.cs_kw.md)
+- **BetaWebFetchTool20250910.cs**
+  - [Documentation](./BetaWebFetchTool20250910.cs_docs.md)
+  - [Keywords](./BetaWebFetchTool20250910.cs_kw.md)
+- **BetaWebFetchToolResultBlock.cs**
+  - [Documentation](./BetaWebFetchToolResultBlock.cs_docs.md)
+  - [Keywords](./BetaWebFetchToolResultBlock.cs_kw.md)
+- **BetaWebFetchToolResultBlockParam.cs**
+  - [Documentation](./BetaWebFetchToolResultBlockParam.cs_docs.md)
+  - [Keywords](./BetaWebFetchToolResultBlockParam.cs_kw.md)
+- **BetaWebFetchToolResultErrorBlock.cs**
+  - [Documentation](./BetaWebFetchToolResultErrorBlock.cs_docs.md)
+  - [Keywords](./BetaWebFetchToolResultErrorBlock.cs_kw.md)
+- **BetaWebFetchToolResultErrorBlockParam.cs**
+  - [Documentation](./BetaWebFetchToolResultErrorBlockParam.cs_docs.md)
+  - [Keywords](./BetaWebFetchToolResultErrorBlockParam.cs_kw.md)
+- **BetaWebFetchToolResultErrorCode.cs**
+  - [Documentation](./BetaWebFetchToolResultErrorCode.cs_docs.md)
+  - [Keywords](./BetaWebFetchToolResultErrorCode.cs_kw.md)
+- **BetaWebSearchResultBlock.cs**
+  - [Documentation](./BetaWebSearchResultBlock.cs_docs.md)
+  - [Keywords](./BetaWebSearchResultBlock.cs_kw.md)
+- **BetaWebSearchResultBlockParam.cs**
+  - [Documentation](./BetaWebSearchResultBlockParam.cs_docs.md)
+  - [Keywords](./BetaWebSearchResultBlockParam.cs_kw.md)
+- **BetaWebSearchTool20250305.cs**
+  - [Documentation](./BetaWebSearchTool20250305.cs_docs.md)
+  - [Keywords](./BetaWebSearchTool20250305.cs_kw.md)
+- **BetaWebSearchToolRequestError.cs**
+  - [Documentation](./BetaWebSearchToolRequestError.cs_docs.md)
+  - [Keywords](./BetaWebSearchToolRequestError.cs_kw.md)
+- **BetaWebSearchToolResultBlock.cs**
+  - [Documentation](./BetaWebSearchToolResultBlock.cs_docs.md)
+  - [Keywords](./BetaWebSearchToolResultBlock.cs_kw.md)
+- **BetaWebSearchToolResultBlockContent.cs**
+  - [Documentation](./BetaWebSearchToolResultBlockContent.cs_docs.md)
+  - [Keywords](./BetaWebSearchToolResultBlockContent.cs_kw.md)
+- **BetaWebSearchToolResultBlockParam.cs**
+  - [Documentation](./BetaWebSearchToolResultBlockParam.cs_docs.md)
+  - [Keywords](./BetaWebSearchToolResultBlockParam.cs_kw.md)
+- **BetaWebSearchToolResultBlockParamContent.cs**
+  - [Documentation](./BetaWebSearchToolResultBlockParamContent.cs_docs.md)
+  - [Keywords](./BetaWebSearchToolResultBlockParamContent.cs_kw.md)
+- **BetaWebSearchToolResultError.cs**
+  - [Documentation](./BetaWebSearchToolResultError.cs_docs.md)
+  - [Keywords](./BetaWebSearchToolResultError.cs_kw.md)
+- **BetaWebSearchToolResultErrorCode.cs**
+  - [Documentation](./BetaWebSearchToolResultErrorCode.cs_docs.md)
+  - [Keywords](./BetaWebSearchToolResultErrorCode.cs_kw.md)
+- **MessageBetaContentBlockSourceContent.cs**
+  - [Documentation](./MessageBetaContentBlockSourceContent.cs_docs.md)
+  - [Keywords](./MessageBetaContentBlockSourceContent.cs_kw.md)
+- **MessageCountTokensParams.cs**
+  - [Documentation](./MessageCountTokensParams.cs_docs.md)
+  - [Keywords](./MessageCountTokensParams.cs_kw.md)
+- **MessageCreateParams.cs**
+  - [Documentation](./MessageCreateParams.cs_docs.md)
+  - [Keywords](./MessageCreateParams.cs_kw.md)
+
+---
+
+## Subdirectories
+
+- [Batches/](./Batches/index.md)
+
+---
+
+## Related Documentation
+
+- [Folder Overview](./doc.md)
+- [Keyword Index](./sub.md)
+
+---
+
+## Navigation
+
+- [↑ Parent: Beta](../index.md)
+- [🏠 Documentation Home](../../index.md)
+
+---
+
+*Generated by World's Best Repo Book Generator v1.0.0*

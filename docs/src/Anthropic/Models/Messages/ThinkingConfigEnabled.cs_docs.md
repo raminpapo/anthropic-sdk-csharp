@@ -1,0 +1,201 @@
+# Documentation: ThinkingConfigEnabled.cs
+
+## File Metadata
+
+| Property | Value |
+|----------|-------|
+| **Source Path** | `./src/Anthropic/Models/Messages/ThinkingConfigEnabled.cs` |
+| **File Name** | `ThinkingConfigEnabled.cs` |
+| **Extension** | `.cs` |
+| **Size** | 3622 bytes |
+| **Lines** | 115 |
+| **Characters** | 3506 |
+| **Truncated** | No |
+
+---
+
+## Original Source Code
+
+```csharp
+using System;
+using System.Collections.Frozen;
+using System.Collections.Generic;
+using System.Diagnostics.CodeAnalysis;
+using System.Text.Json;
+using System.Text.Json.Serialization;
+using Anthropic.Core;
+using Anthropic.Exceptions;
+
+namespace Anthropic.Models.Messages;
+
+[JsonConverter(typeof(ModelConverter<ThinkingConfigEnabled>))]
+public sealed record class ThinkingConfigEnabled : ModelBase, IFromRaw<ThinkingConfigEnabled>
+{
+    /// <summary>
+    /// Determines how many tokens Claude can use for its internal reasoning process.
+    /// Larger budgets can enable more thorough analysis for complex problems, improving
+    /// response quality.
+    ///
+    /// <para>Must be ≥1024 and less than `max_tokens`.</para>
+    ///
+    /// <para>See [extended thinking](https://docs.claude.com/en/docs/build-with-claude/extended-thinking)
+    /// for details.</para>
+    /// </summary>
+    public required long BudgetTokens
+    {
+        get
+        {
+            if (!this._properties.TryGetValue("budget_tokens", out JsonElement element))
+                throw new AnthropicInvalidDataException(
+                    "'budget_tokens' cannot be null",
+                    new ArgumentOutOfRangeException("budget_tokens", "Missing required argument")
+                );
+
+            return JsonSerializer.Deserialize<long>(element, ModelBase.SerializerOptions);
+        }
+        init
+        {
+            this._properties["budget_tokens"] = JsonSerializer.SerializeToElement(
+                value,
+                ModelBase.SerializerOptions
+            );
+        }
+    }
+
+    public JsonElement Type
+    {
+        get
+        {
+            if (!this._properties.TryGetValue("type", out JsonElement element))
+                throw new AnthropicInvalidDataException(
+                    "'type' cannot be null",
+                    new ArgumentOutOfRangeException("type", "Missing required argument")
+                );
+
+            return JsonSerializer.Deserialize<JsonElement>(element, ModelBase.SerializerOptions);
+        }
+        init
+        {
+            this._properties["type"] = JsonSerializer.SerializeToElement(
+                value,
+                ModelBase.SerializerOptions
+            );
+        }
+    }
+
+    public override void Validate()
+    {
+        _ = this.BudgetTokens;
+        if (
+            !JsonElement.DeepEquals(
+                this.Type,
+                JsonSerializer.Deserialize<JsonElement>("\"enabled\"")
+            )
+        )
+        {
+            throw new AnthropicInvalidDataException("Invalid value given for constant");
+        }
+    }
+
+    public ThinkingConfigEnabled()
+    {
+        this.Type = JsonSerializer.Deserialize<JsonElement>("\"enabled\"");
+    }
+
+    public ThinkingConfigEnabled(IReadOnlyDictionary<string, JsonElement> properties)
+    {
+        this._properties = [.. properties];
+
+        this.Type = JsonSerializer.Deserialize<JsonElement>("\"enabled\"");
+    }
+
+#pragma warning disable CS8618
+    [SetsRequiredMembers]
+    ThinkingConfigEnabled(FrozenDictionary<string, JsonElement> properties)
+    {
+        this._properties = [.. properties];
+    }
+#pragma warning restore CS8618
+
+    public static ThinkingConfigEnabled FromRawUnchecked(
+        IReadOnlyDictionary<string, JsonElement> properties
+    )
+    {
+        return new(FrozenDictionary.ToFrozenDictionary(properties));
+    }
+
+    [SetsRequiredMembers]
+    public ThinkingConfigEnabled(long budgetTokens)
+        : this()
+    {
+        this.BudgetTokens = budgetTokens;
+    }
+}
+
+```
+
+---
+
+## High-Level Overview
+
+This C# file defines classes that are part of the Anthropic SDK.
+
+Defines exception or error handling logic.
+
+---
+
+## Detailed Analysis
+
+### C# File Structure
+
+**Namespace(s):** Anthropic.Models.Messages
+
+**Classes:** ThinkingConfigEnabled
+
+**Public Methods (2):** Validate, FromRawUnchecked
+
+
+---
+
+## Related Files
+
+Related files will be linked here based on dependencies and imports.
+
+**Dependencies (using statements):**
+
+- `System`
+- `System.Collections.Frozen`
+- `System.Collections.Generic`
+- `System.Diagnostics.CodeAnalysis`
+- `System.Text.Json`
+- `System.Text.Json.Serialization`
+- `Anthropic.Core`
+- `Anthropic.Exceptions`
+
+
+---
+
+## Usage and Examples
+
+**Public API Methods:**
+
+- `FromRawUnchecked()`
+
+
+---
+
+## Security and Performance Notes
+
+No immediate security concerns identified.
+
+
+---
+
+## Testing
+
+Corresponding test file may be located at: `./src/Anthropic.Tests/Models/Messages/ThinkingConfigEnabledTest.cs`
+
+
+---
+
+*Documentation generated by World's Best Repo Book Generator v1.0.0*

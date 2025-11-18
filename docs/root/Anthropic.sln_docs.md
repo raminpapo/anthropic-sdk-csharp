@@ -1,0 +1,136 @@
+# Documentation: Anthropic.sln
+
+## File Metadata
+
+| Property | Value |
+|----------|-------|
+| **Source Path** | `./Anthropic.sln` |
+| **File Name** | `Anthropic.sln` |
+| **Extension** | `.sln` |
+| **Size** | 4224 bytes |
+| **Lines** | 68 |
+| **Characters** | 4222 |
+| **Truncated** | No |
+
+---
+
+## Original Source Code
+
+```text
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Anthropic", "src\Anthropic\Anthropic.csproj", "{5816A0C1-3BA1-454E-8D08-85B23DEF309D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Anthropic.Tests", "src\Anthropic.Tests\Anthropic.Tests.csproj", "{0732C8A6-7313-4C33-AE2E-FFAA82EFB481}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{827E0CD3-B72D-47B6-A68D-7590B98EB39B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Anthropic.Foundry", "src\Anthropic.Foundry\Anthropic.Foundry.csproj", "{DD0E539D-6D5F-45EB-A807-01BE0A443604}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|Any CPU = Release|Any CPU
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{5816A0C1-3BA1-454E-8D08-85B23DEF309D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5816A0C1-3BA1-454E-8D08-85B23DEF309D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5816A0C1-3BA1-454E-8D08-85B23DEF309D}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{5816A0C1-3BA1-454E-8D08-85B23DEF309D}.Debug|x64.Build.0 = Debug|Any CPU
+		{5816A0C1-3BA1-454E-8D08-85B23DEF309D}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{5816A0C1-3BA1-454E-8D08-85B23DEF309D}.Debug|x86.Build.0 = Debug|Any CPU
+		{5816A0C1-3BA1-454E-8D08-85B23DEF309D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5816A0C1-3BA1-454E-8D08-85B23DEF309D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5816A0C1-3BA1-454E-8D08-85B23DEF309D}.Release|x64.ActiveCfg = Release|Any CPU
+		{5816A0C1-3BA1-454E-8D08-85B23DEF309D}.Release|x64.Build.0 = Release|Any CPU
+		{5816A0C1-3BA1-454E-8D08-85B23DEF309D}.Release|x86.ActiveCfg = Release|Any CPU
+		{5816A0C1-3BA1-454E-8D08-85B23DEF309D}.Release|x86.Build.0 = Release|Any CPU
+		{0732C8A6-7313-4C33-AE2E-FFAA82EFB481}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0732C8A6-7313-4C33-AE2E-FFAA82EFB481}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0732C8A6-7313-4C33-AE2E-FFAA82EFB481}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{0732C8A6-7313-4C33-AE2E-FFAA82EFB481}.Debug|x64.Build.0 = Debug|Any CPU
+		{0732C8A6-7313-4C33-AE2E-FFAA82EFB481}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{0732C8A6-7313-4C33-AE2E-FFAA82EFB481}.Debug|x86.Build.0 = Debug|Any CPU
+		{0732C8A6-7313-4C33-AE2E-FFAA82EFB481}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0732C8A6-7313-4C33-AE2E-FFAA82EFB481}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0732C8A6-7313-4C33-AE2E-FFAA82EFB481}.Release|x64.ActiveCfg = Release|Any CPU
+		{0732C8A6-7313-4C33-AE2E-FFAA82EFB481}.Release|x64.Build.0 = Release|Any CPU
+		{0732C8A6-7313-4C33-AE2E-FFAA82EFB481}.Release|x86.ActiveCfg = Release|Any CPU
+		{0732C8A6-7313-4C33-AE2E-FFAA82EFB481}.Release|x86.Build.0 = Release|Any CPU
+		{DD0E539D-6D5F-45EB-A807-01BE0A443604}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DD0E539D-6D5F-45EB-A807-01BE0A443604}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DD0E539D-6D5F-45EB-A807-01BE0A443604}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{DD0E539D-6D5F-45EB-A807-01BE0A443604}.Debug|x64.Build.0 = Debug|Any CPU
+		{DD0E539D-6D5F-45EB-A807-01BE0A443604}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{DD0E539D-6D5F-45EB-A807-01BE0A443604}.Debug|x86.Build.0 = Debug|Any CPU
+		{DD0E539D-6D5F-45EB-A807-01BE0A443604}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DD0E539D-6D5F-45EB-A807-01BE0A443604}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DD0E539D-6D5F-45EB-A807-01BE0A443604}.Release|x64.ActiveCfg = Release|Any CPU
+		{DD0E539D-6D5F-45EB-A807-01BE0A443604}.Release|x64.Build.0 = Release|Any CPU
+		{DD0E539D-6D5F-45EB-A807-01BE0A443604}.Release|x86.ActiveCfg = Release|Any CPU
+		{DD0E539D-6D5F-45EB-A807-01BE0A443604}.Release|x86.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{DD0E539D-6D5F-45EB-A807-01BE0A443604} = {827E0CD3-B72D-47B6-A68D-7590B98EB39B}
+	EndGlobalSection
+EndGlobal
+
+```
+
+---
+
+## High-Level Overview
+
+This is a .sln file in the repository.
+
+---
+
+## Detailed Analysis
+
+- Total lines: 68
+- Blank lines: 1
+- Comment lines: 1
+- Code lines (estimate): 66
+
+
+---
+
+## Related Files
+
+Related files will be linked here based on dependencies and imports.
+
+
+---
+
+## Usage and Examples
+
+Usage examples will be documented here.
+
+
+---
+
+## Security and Performance Notes
+
+No immediate security concerns identified.
+
+
+---
+
+## Testing
+
+Corresponding test file may be located at: `./Anthropic.sln`
+
+
+---
+
+*Documentation generated by World's Best Repo Book Generator v1.0.0*
